@@ -700,28 +700,31 @@
             // 
             // pictureBox17
             // 
+            this.pictureBox17.Image = global::smartOrchard_view.Properties.Resources.土地;
             this.pictureBox17.Location = new System.Drawing.Point(1179, 543);
             this.pictureBox17.Name = "pictureBox17";
             this.pictureBox17.Size = new System.Drawing.Size(355, 175);
-            this.pictureBox17.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox17.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox17.TabIndex = 16;
             this.pictureBox17.TabStop = false;
             // 
             // pictureBox11
             // 
+            this.pictureBox11.Image = global::smartOrchard_view.Properties.Resources.土地;
             this.pictureBox11.Location = new System.Drawing.Point(703, 543);
             this.pictureBox11.Name = "pictureBox11";
             this.pictureBox11.Size = new System.Drawing.Size(355, 175);
-            this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox11.TabIndex = 15;
             this.pictureBox11.TabStop = false;
             // 
             // pictureBox18
             // 
+            this.pictureBox18.Image = global::smartOrchard_view.Properties.Resources.土地;
             this.pictureBox18.Location = new System.Drawing.Point(224, 543);
             this.pictureBox18.Name = "pictureBox18";
             this.pictureBox18.Size = new System.Drawing.Size(355, 175);
-            this.pictureBox18.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.pictureBox18.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox18.TabIndex = 18;
             this.pictureBox18.TabStop = false;
             // 
@@ -920,6 +923,7 @@
             this.Controls.Add(this.pictureBox14);
             this.Name = "FormCombined";
             this.Text = "FormCombined";
+            this.Initialize += new System.EventHandler(this.FormCombined_Initialize);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();

@@ -18,5 +18,9 @@ namespace smartOrchard_view
             InitializeComponent();
         }
 
+        private void FormCombined_Initialize(object sender, EventArgs e)
+        {
+
+        }
     }
 }
