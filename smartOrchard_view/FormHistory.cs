@@ -7,10 +7,11 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Sunny.UI;
 
 namespace smartOrchard_view
 {
-    public partial class FormHistory : Form
+    public partial class FormHistory : UIPage
     {
         public FormHistory()
         {
