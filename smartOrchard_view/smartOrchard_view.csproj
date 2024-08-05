@@ -199,6 +199,9 @@
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
     </Compile>
     <Compile Include="WindowManager.cs" />
+    <EmbeddedResource Include="FormCombined.resx">
+      <DependentUpon>FormCombined.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -359,6 +362,12 @@
     <Folder Include="Models\" />
   </ItemGroup>
   <ItemGroup>
+    <None Include="Resources\叠片过滤器.png" />
+    <None Include="Resources\控制中心.png" />
+    <None Include="Resources\沙石过滤器.png" />
+    <None Include="Resources\水肥一体机.png" />
+    <None Include="Resources\土地.png" />
+    <None Include="Resources\气象站.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
   </ItemGroup>

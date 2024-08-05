@@ -7,14 +7,16 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using Sunny.UI;
 
 namespace smartOrchard_view
 {
-    public partial class FormCombined : Form
+    public partial class FormCombined : UIPage
     {
         public FormCombined()
         {
             InitializeComponent();
         }
+
     }
 }
