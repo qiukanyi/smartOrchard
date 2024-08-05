@@ -56,7 +56,7 @@
             this.label17 = new AntdUI.Label();
             this.label6 = new AntdUI.Label();
             this.label13 = new AntdUI.Label();
-            this.label15 = new AntdUI.Label();
+            this.lightTb = new AntdUI.Label();
             this.label11 = new AntdUI.Label();
             this.label12 = new AntdUI.Label();
             this.label10 = new AntdUI.Label();
@@ -450,15 +450,15 @@
             this.label13.Text = "0";
             this.label13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label15
+            // lightTb
             // 
-            this.label15.Location = new System.Drawing.Point(53, 265);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(72, 33);
-            this.label15.Suffix = "Lux";
-            this.label15.TabIndex = 32;
-            this.label15.Text = "0";
-            this.label15.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.lightTb.Location = new System.Drawing.Point(53, 265);
+            this.lightTb.Name = "lightTb";
+            this.lightTb.Size = new System.Drawing.Size(72, 33);
+            this.lightTb.Suffix = "Lux";
+            this.lightTb.TabIndex = 32;
+            this.lightTb.Text = "0";
+            this.lightTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // label11
             // 
@@ -885,7 +885,7 @@
             this.Controls.Add(this.label17);
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label13);
-            this.Controls.Add(this.label15);
+            this.Controls.Add(this.lightTb);
             this.Controls.Add(this.label21);
             this.Controls.Add(this.label19);
             this.Controls.Add(this.label14);
@@ -974,7 +974,7 @@
         private AntdUI.Label label17;
         private AntdUI.Label label6;
         private AntdUI.Label label13;
-        private AntdUI.Label label15;
+        private AntdUI.Label lightTb;
         private AntdUI.Label label11;
         private AntdUI.Label label12;
         private AntdUI.Label label10;
