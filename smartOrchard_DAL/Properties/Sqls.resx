@@ -117,6 +117,16 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="DDL_ALARM_HISTORY" xml:space="preserve">
+    <value>create table if not exists alarm_history(
+    id integer primary key autoincrement,
+    variable_code text not null, -- 变量的唯一标识
+    alarm_type integer not null, -- 报警类型,0:高限报警,1:高高限报警,2:低限报警,3:低低限报警
+    alarm_value real not null, -- 报警值
+    alarm_time text not null -- 报警时间
+)</value>
+    <comment>警报历史记录表</comment>
+  </data>
   <data name="DDL_USER_INFO" xml:space="preserve">
     <value>create table if not exists user_info(
     id integer primary key autoincrement,
@@ -126,5 +136,36 @@
     slat text not null
 )</value>
     <comment>用户表建表SQL</comment>
+  </data>
+  <data name="DDL_VAIABLE_HISTORY" xml:space="preserve">
+    <value>create table if not exists VARIABLE_HISTORY(
+    id integer primary key autoincrement,
+    variable_code text not null, -- 变量的唯一标识
+    old_value text not null, -- 变量的旧值
+    value text not null, -- 变量的值
+    time text not null -- 记录时间
+)</value>
+    <comment>历史记录表</comment>
+  </data>
+  <data name="DDL_VARIABLE_INFO" xml:space="preserve">
+    <value>create table if not exists VARIABLE_INFO(
+    code text primary key , -- 变量的唯一标识,一般存放与控件的Tag属性中
+    name text not null, -- 变量的名称,用于显示
+    type integer not null default 0,-- 变量的类型,0:寄存器,1:线圈
+    high_limit real not null, -- 变量的高限
+    high_high_limit real not null, -- 变量的高高限
+    low_limit real not null, -- 变量的低限
+    low_low_limit real not null -- 变量的低低限
+)</value>
+    <comment>创建变量信息表(一个变量表示一个控件)</comment>
+  </data>
+  <data name="DDL_VARIABLE_TAGS_MAPPING" xml:space="preserve">
+    <value>create table if not exists VARIABLE_TAGS_MAPPING(
+    tag_id text primary key, -- OPC的ItemName
+    variable_code text not null, -- 变量的唯一标识
+    tag_name text not null, -- 标签的名称,用于显示
+    tag_type integer not null default 0 -- 标签的类型,0:开启 ,1:关闭 2: 状态
+)</value>
+    <comment>变量与OPC标记的映射信息表</comment>
   </data>
 </root>

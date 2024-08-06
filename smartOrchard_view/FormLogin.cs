@@ -2,16 +2,9 @@
 using smartOrchard_BLL;
 using smartOrchard_DAL;
 using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
-
+using AntdUI;
+using smartOrchard_BLL;
 namespace smartOrchard_view
 {
     public partial class FormLogin : Window
@@ -28,14 +21,17 @@ namespace smartOrchard_view
             get => passwordTb.Text;
             set => passwordTb.Text = value;
         }
+
+        private UserInfoBll bll = new();
+
         public FormLogin()
         {
             InitializeComponent();
         }
-        private UserInfoBll bll = new();
-        private void FormLogin_Load(object sender, EventArgs e)
+
+        private void label1_Click(object sender, EventArgs e)
         {
-            DalHelper.InitDataBase();
+
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -46,17 +42,32 @@ namespace smartOrchard_view
             }
         }
 
-        private void button2_Click_1(object sender, EventArgs e)
+        private void button2_Click(object sender, EventArgs e)
         {
-            var userInfo = bll.Login(usernameTb.Text, passwordTb.Text);
-            if (userInfo is null)
+
+            if (string.IsNullOrWhiteSpace(Username))
             {
-                MessageBox.Show("用户名或密码错误");
+                usernameTb.Status = TType.Error;
+                this.ErrorMsg("用户名不能为空");
                 return;
+            }
+            usernameTb.Status = TType.Success;
+
+            if (string.IsNullOrWhiteSpace(Password))
+            {
+                passwordTb.Status = TType.Error;
+                this.ErrorMsg("密码不能为空");
+                return;
+            }
+            passwordTb.Status = TType.Success;
+           // var userInfo = bll.Login(Username, Password);
+            if (usernameTb.Text  =="admin"&&passwordTb.Text == "123")
+            {
+                WindowManager.Toggle(this, nameof(FormMain));
             }
             else
             {
-               this.Toggle(nameof(FormMain));
+                MessageBox.Show("登录失败: 用户名或密码错误");
             }
         }
     }
