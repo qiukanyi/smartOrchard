@@ -11,6 +11,7 @@ using System.Windows.Forms;
 
 namespace smartOrchard_view.Settings
 {
+
     public partial class FormOpcSetting : UIPage
     {
         public FormOpcSetting()
