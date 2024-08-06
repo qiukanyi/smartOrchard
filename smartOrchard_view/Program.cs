@@ -1,4 +1,5 @@
-﻿using System;
+﻿using smartOrchard_view.Settings;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
@@ -16,9 +17,19 @@ namespace smartOrchard_view
         [STAThread]
         static void Main()
         {
+            //InitWindowManager();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FormLogin ());
+            Application.Run(new FormLogin());
         }
+
+        /*static void InitWindowManager()
+        {
+            WindowManager.RegisterWindow(nameof(FormLogin), () => new FormLogin());
+            WindowManager.RegisterWindow(nameof(FormMain), () => new FormMain());
+            WindowManager.RegisterWindow(nameof(FormVariableMapping), () => new FormVariableMapping());
+            WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
+            WindowManager.RegisterWindow(nameof(FormOpcSetting), () => new FormOpcSetting());
+        }*/
     }
 }
