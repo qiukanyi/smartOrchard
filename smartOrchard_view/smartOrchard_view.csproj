@@ -200,6 +200,9 @@
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
     </Compile>
     <Compile Include="WindowManager.cs" />
+    <EmbeddedResource Include="FormAlarm.resx">
+      <DependentUpon>FormAlarm.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormCombined.resx">
       <DependentUpon>FormCombined.cs</DependentUpon>
     </EmbeddedResource>

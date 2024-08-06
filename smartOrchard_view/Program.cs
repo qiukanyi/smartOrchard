@@ -283,6 +283,8 @@ namespace smartOrchard_view
         [STAThread]
         static void Main()
         {
+
+            //自己写了哪个方法，自己解封
             //InitDataBase();
             InitWindowManager();
             //InitVariable();

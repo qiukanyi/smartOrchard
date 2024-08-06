@@ -27,10 +27,10 @@ namespace smartOrchard_DAL
             return DalHelper.Helper.InsertSelective(alarmHistory) > 0;
         }
 
-        public List<AlarmHistory> GetAlarmHistory()
+     /*   public List<AlarmHistory> GetAlarmHistory()
         {
             var sql = "select * from alarm_history order by Alarm_Time desc";
             return DalHelper.Helper.ExecuteQueryList(sql, ResultHandler);
-        }
+        }*/
     }
 }
