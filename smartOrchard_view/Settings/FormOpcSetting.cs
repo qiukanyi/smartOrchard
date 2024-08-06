@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Sunny.UI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -10,7 +11,8 @@ using System.Windows.Forms;
 
 namespace smartOrchard_view.Settings
 {
-    public partial class FormOpcSetting : Form
+
+    public partial class FormOpcSetting : UIPage
     {
         public FormOpcSetting()
         {
