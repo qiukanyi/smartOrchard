@@ -422,6 +422,16 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap 叠片过滤器 {
+            get {
+                object obj = ResourceManager.GetObject("叠片过滤器", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap 喷头关闭 {
             get {
                 object obj = ResourceManager.GetObject("喷头关闭", resourceCulture);
@@ -442,6 +452,26 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap 土地 {
+            get {
+                object obj = ResourceManager.GetObject("土地", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 控制中心 {
+            get {
+                object obj = ResourceManager.GetObject("控制中心", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap 气象信息采集点 {
             get {
                 object obj = ResourceManager.GetObject("气象信息采集点", resourceCulture);
@@ -452,9 +482,39 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap 气象站 {
+            get {
+                object obj = ResourceManager.GetObject("气象站", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap 水井房 {
             get {
                 object obj = ResourceManager.GetObject("水井房", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 水肥一体机 {
+            get {
+                object obj = ResourceManager.GetObject("水肥一体机", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 沙石过滤器 {
+            get {
+                object obj = ResourceManager.GetObject("沙石过滤器", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

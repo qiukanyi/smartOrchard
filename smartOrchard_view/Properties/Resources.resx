@@ -226,17 +226,35 @@
   <data name="压力泵打开" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\压力泵打开.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="叠片过滤器" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\叠片过滤器.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="喷头关闭" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\喷头关闭.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="喷头打开" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\喷头打开.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="土地" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\土地.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="控制中心" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\控制中心.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="气象信息采集点" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\气象信息采集点.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="气象站" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\气象站.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
   <data name="水井房" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\水井房.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="水肥一体机" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\水肥一体机.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="沙石过滤器" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\沙石过滤器.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="虫情测报灯" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\虫情测报灯.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
