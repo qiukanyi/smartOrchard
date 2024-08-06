@@ -206,6 +206,12 @@
     <EmbeddedResource Include="FormHistory.resx">
       <DependentUpon>FormHistory.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormLogin.resx">
+      <DependentUpon>FormLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormMain.resx">
+      <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -229,6 +235,7 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="ssql.db" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
@@ -377,6 +384,20 @@
     <None Include="Resources\气象站.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\smartOrchard_BLL\smartOrchard_BLL.csproj">
+      <Project>{67137d67-cec8-4c0a-8e59-fa53bb4dff12}</Project>
+      <Name>smartOrchard_BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\smartOrchard_DAL\smartOrchard_DAL.csproj">
+      <Project>{A8EEB9AF-9D7B-4DD5-909C-7A793618E043}</Project>
+      <Name>smartOrchard_DAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\smartOrchard_Model\smartOrchard_Model.csproj">
+      <Project>{CE5E0737-17A1-49F1-942E-753864039656}</Project>
+      <Name>smartOrchard_Model</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">

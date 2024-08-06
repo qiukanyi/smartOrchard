@@ -59,5 +59,81 @@ namespace smartOrchard_DAL.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists alarm_history(
+        ///    id integer primary key autoincrement,
+        ///    variable_code text not null, -- 变量的唯一标识
+        ///    alarm_type integer not null, -- 报警类型,0:高限报警,1:高高限报警,2:低限报警,3:低低限报警
+        ///    alarm_value real not null, -- 报警值
+        ///    alarm_time text not null -- 报警时间
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_ALARM_HISTORY {
+            get {
+                return ResourceManager.GetString("DDL_ALARM_HISTORY", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists user_info(
+        ///    id integer primary key autoincrement,
+        ///    username text not null,
+        ///    password text not null,
+        ///    nick_name text not null,
+        ///    slat text not null
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_USER_INFO {
+            get {
+                return ResourceManager.GetString("DDL_USER_INFO", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists VARIABLE_HISTORY(
+        ///    id integer primary key autoincrement,
+        ///    variable_code text not null, -- 变量的唯一标识
+        ///    old_value text not null, -- 变量的旧值
+        ///    value text not null, -- 变量的值
+        ///    time text not null -- 记录时间
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_VAIABLE_HISTORY {
+            get {
+                return ResourceManager.GetString("DDL_VAIABLE_HISTORY", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists VARIABLE_INFO(
+        ///    code text primary key , -- 变量的唯一标识,一般存放与控件的Tag属性中
+        ///    name text not null, -- 变量的名称,用于显示
+        ///    type integer not null default 0,-- 变量的类型,0:寄存器,1:线圈
+        ///    high_limit real not null, -- 变量的高限
+        ///    high_high_limit real not null, -- 变量的高高限
+        ///    low_limit real not null, -- 变量的低限
+        ///    low_low_limit real not null -- 变量的低低限
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_VARIABLE_INFO {
+            get {
+                return ResourceManager.GetString("DDL_VARIABLE_INFO", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists VARIABLE_TAGS_MAPPING(
+        ///    tag_id text primary key, -- OPC的ItemName
+        ///    variable_code text not null, -- 变量的唯一标识
+        ///    tag_name text not null, -- 标签的名称,用于显示
+        ///    tag_type integer not null default 0 -- 标签的类型,0:开启 ,1:关闭 2: 状态
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_VARIABLE_TAGS_MAPPING {
+            get {
+                return ResourceManager.GetString("DDL_VARIABLE_TAGS_MAPPING", resourceCulture);
+            }
+        }
     }
 }

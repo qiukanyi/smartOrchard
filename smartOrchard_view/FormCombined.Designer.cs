@@ -97,6 +97,7 @@
             this.label14 = new AntdUI.Label();
             this.label19 = new AntdUI.Label();
             this.label21 = new AntdUI.Label();
+            this.label15 = new AntdUI.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -127,7 +128,7 @@
             this.ucConduit12.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit12.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit12.LiquidSpeed = 100;
-            this.ucConduit12.Location = new System.Drawing.Point(354, 484);
+            this.ucConduit12.Location = new System.Drawing.Point(323, 464);
             this.ucConduit12.Name = "ucConduit12";
             this.ucConduit12.Size = new System.Drawing.Size(12, 60);
             this.ucConduit12.TabIndex = 60;
@@ -140,7 +141,7 @@
             this.ucConduit20.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit20.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit20.LiquidSpeed = 100;
-            this.ucConduit20.Location = new System.Drawing.Point(1281, 429);
+            this.ucConduit20.Location = new System.Drawing.Point(1250, 409);
             this.ucConduit20.Name = "ucConduit20";
             this.ucConduit20.Size = new System.Drawing.Size(12, 81);
             this.ucConduit20.TabIndex = 40;
@@ -153,7 +154,7 @@
             this.ucConduit1.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit1.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit1.LiquidSpeed = 100;
-            this.ucConduit1.Location = new System.Drawing.Point(342, 162);
+            this.ucConduit1.Location = new System.Drawing.Point(311, 142);
             this.ucConduit1.Name = "ucConduit1";
             this.ucConduit1.Size = new System.Drawing.Size(12, 91);
             this.ucConduit1.TabIndex = 41;
@@ -166,7 +167,7 @@
             this.ucConduit15.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit15.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit15.LiquidSpeed = 100;
-            this.ucConduit15.Location = new System.Drawing.Point(783, 429);
+            this.ucConduit15.Location = new System.Drawing.Point(752, 409);
             this.ucConduit15.Name = "ucConduit15";
             this.ucConduit15.Size = new System.Drawing.Size(12, 81);
             this.ucConduit15.TabIndex = 42;
@@ -179,7 +180,7 @@
             this.ucConduit10.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit10.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit10.LiquidSpeed = 100;
-            this.ucConduit10.Location = new System.Drawing.Point(259, 416);
+            this.ucConduit10.Location = new System.Drawing.Point(228, 396);
             this.ucConduit10.Name = "ucConduit10";
             this.ucConduit10.Size = new System.Drawing.Size(12, 81);
             this.ucConduit10.TabIndex = 43;
@@ -192,7 +193,7 @@
             this.ucConduit7.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit7.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit7.LiquidSpeed = 100;
-            this.ucConduit7.Location = new System.Drawing.Point(1390, 337);
+            this.ucConduit7.Location = new System.Drawing.Point(1359, 317);
             this.ucConduit7.Name = "ucConduit7";
             this.ucConduit7.Size = new System.Drawing.Size(12, 93);
             this.ucConduit7.TabIndex = 44;
@@ -205,7 +206,7 @@
             this.ucConduit6.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit6.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Backward;
             this.ucConduit6.LiquidSpeed = 100;
-            this.ucConduit6.Location = new System.Drawing.Point(1240, 162);
+            this.ucConduit6.Location = new System.Drawing.Point(1209, 142);
             this.ucConduit6.Name = "ucConduit6";
             this.ucConduit6.Size = new System.Drawing.Size(12, 174);
             this.ucConduit6.TabIndex = 45;
@@ -218,7 +219,7 @@
             this.ucConduit5.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit5.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit5.LiquidSpeed = 100;
-            this.ucConduit5.Location = new System.Drawing.Point(1336, 188);
+            this.ucConduit5.Location = new System.Drawing.Point(1305, 168);
             this.ucConduit5.Name = "ucConduit5";
             this.ucConduit5.Size = new System.Drawing.Size(12, 149);
             this.ucConduit5.TabIndex = 46;
@@ -231,7 +232,7 @@
             this.ucConduit19.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit19.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Backward;
             this.ucConduit19.LiquidSpeed = 100;
-            this.ucConduit19.Location = new System.Drawing.Point(262, 163);
+            this.ucConduit19.Location = new System.Drawing.Point(231, 143);
             this.ucConduit19.Name = "ucConduit19";
             this.ucConduit19.Size = new System.Drawing.Size(80, 12);
             this.ucConduit19.TabIndex = 47;
@@ -244,7 +245,7 @@
             this.ucConduit8.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit8.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Backward;
             this.ucConduit8.LiquidSpeed = 100;
-            this.ucConduit8.Location = new System.Drawing.Point(271, 417);
+            this.ucConduit8.Location = new System.Drawing.Point(240, 397);
             this.ucConduit8.Name = "ucConduit8";
             this.ucConduit8.Size = new System.Drawing.Size(1119, 12);
             this.ucConduit8.TabIndex = 48;
@@ -257,7 +258,7 @@
             this.ucConduit22.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit22.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit22.LiquidSpeed = 100;
-            this.ucConduit22.Location = new System.Drawing.Point(1312, 337);
+            this.ucConduit22.Location = new System.Drawing.Point(1281, 317);
             this.ucConduit22.Name = "ucConduit22";
             this.ucConduit22.Size = new System.Drawing.Size(79, 12);
             this.ucConduit22.TabIndex = 59;
@@ -270,7 +271,7 @@
             this.ucConduit23.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit23.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit23.LiquidSpeed = 100;
-            this.ucConduit23.Location = new System.Drawing.Point(685, 323);
+            this.ucConduit23.Location = new System.Drawing.Point(654, 303);
             this.ucConduit23.Name = "ucConduit23";
             this.ucConduit23.Size = new System.Drawing.Size(58, 12);
             this.ucConduit23.TabIndex = 50;
@@ -283,7 +284,7 @@
             this.ucConduit4.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit4.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit4.LiquidSpeed = 100;
-            this.ucConduit4.Location = new System.Drawing.Point(828, 336);
+            this.ucConduit4.Location = new System.Drawing.Point(797, 316);
             this.ucConduit4.Name = "ucConduit4";
             this.ucConduit4.Size = new System.Drawing.Size(453, 12);
             this.ucConduit4.TabIndex = 51;
@@ -296,7 +297,7 @@
             this.ucConduit3.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit3.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit3.LiquidSpeed = 100;
-            this.ucConduit3.Location = new System.Drawing.Point(477, 245);
+            this.ucConduit3.Location = new System.Drawing.Point(446, 225);
             this.ucConduit3.Name = "ucConduit3";
             this.ucConduit3.Size = new System.Drawing.Size(81, 12);
             this.ucConduit3.TabIndex = 49;
@@ -309,7 +310,7 @@
             this.ucConduit18.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit18.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit18.LiquidSpeed = 100;
-            this.ucConduit18.Location = new System.Drawing.Point(1349, 498);
+            this.ucConduit18.Location = new System.Drawing.Point(1318, 478);
             this.ucConduit18.Name = "ucConduit18";
             this.ucConduit18.Size = new System.Drawing.Size(27, 12);
             this.ucConduit18.TabIndex = 52;
@@ -322,7 +323,7 @@
             this.ucConduit14.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit14.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit14.LiquidSpeed = 100;
-            this.ucConduit14.Location = new System.Drawing.Point(851, 498);
+            this.ucConduit14.Location = new System.Drawing.Point(820, 478);
             this.ucConduit14.Name = "ucConduit14";
             this.ucConduit14.Size = new System.Drawing.Size(27, 12);
             this.ucConduit14.TabIndex = 53;
@@ -335,7 +336,7 @@
             this.ucConduit11.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit11.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit11.LiquidSpeed = 100;
-            this.ucConduit11.Location = new System.Drawing.Point(327, 485);
+            this.ucConduit11.Location = new System.Drawing.Point(296, 465);
             this.ucConduit11.Name = "ucConduit11";
             this.ucConduit11.Size = new System.Drawing.Size(27, 12);
             this.ucConduit11.TabIndex = 54;
@@ -348,7 +349,7 @@
             this.ucConduit17.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit17.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit17.LiquidSpeed = 100;
-            this.ucConduit17.Location = new System.Drawing.Point(1293, 498);
+            this.ucConduit17.Location = new System.Drawing.Point(1262, 478);
             this.ucConduit17.Name = "ucConduit17";
             this.ucConduit17.Size = new System.Drawing.Size(27, 12);
             this.ucConduit17.TabIndex = 55;
@@ -361,7 +362,7 @@
             this.ucConduit13.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit13.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit13.LiquidSpeed = 100;
-            this.ucConduit13.Location = new System.Drawing.Point(795, 498);
+            this.ucConduit13.Location = new System.Drawing.Point(764, 478);
             this.ucConduit13.Name = "ucConduit13";
             this.ucConduit13.Size = new System.Drawing.Size(27, 12);
             this.ucConduit13.TabIndex = 56;
@@ -374,7 +375,7 @@
             this.ucConduit9.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit9.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit9.LiquidSpeed = 100;
-            this.ucConduit9.Location = new System.Drawing.Point(271, 485);
+            this.ucConduit9.Location = new System.Drawing.Point(240, 465);
             this.ucConduit9.Name = "ucConduit9";
             this.ucConduit9.Size = new System.Drawing.Size(27, 12);
             this.ucConduit9.TabIndex = 57;
@@ -387,14 +388,14 @@
             this.ucConduit2.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit2.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit2.LiquidSpeed = 100;
-            this.ucConduit2.Location = new System.Drawing.Point(354, 241);
+            this.ucConduit2.Location = new System.Drawing.Point(323, 221);
             this.ucConduit2.Name = "ucConduit2";
             this.ucConduit2.Size = new System.Drawing.Size(74, 12);
             this.ucConduit2.TabIndex = 58;
             // 
             // label20
             // 
-            this.label20.Location = new System.Drawing.Point(733, 234);
+            this.label20.Location = new System.Drawing.Point(702, 214);
             this.label20.Name = "label20";
             this.label20.Size = new System.Drawing.Size(133, 33);
             this.label20.TabIndex = 38;
@@ -402,7 +403,7 @@
             // 
             // label3
             // 
-            this.label3.Location = new System.Drawing.Point(509, 178);
+            this.label3.Location = new System.Drawing.Point(478, 158);
             this.label3.Name = "label3";
             this.label3.Size = new System.Drawing.Size(133, 33);
             this.label3.TabIndex = 37;
@@ -410,7 +411,7 @@
             // 
             // label16
             // 
-            this.label16.Location = new System.Drawing.Point(1573, 511);
+            this.label16.Location = new System.Drawing.Point(1201, 695);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(34, 151);
             this.label16.TabIndex = 36;
@@ -418,7 +419,7 @@
             // 
             // label7
             // 
-            this.label7.Location = new System.Drawing.Point(1101, 511);
+            this.label7.Location = new System.Drawing.Point(729, 697);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(34, 151);
             this.label7.TabIndex = 35;
@@ -426,7 +427,7 @@
             // 
             // label17
             // 
-            this.label17.Location = new System.Drawing.Point(620, 511);
+            this.label17.Location = new System.Drawing.Point(248, 698);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(34, 151);
             this.label17.TabIndex = 34;
@@ -434,7 +435,7 @@
             // 
             // label6
             // 
-            this.label6.Location = new System.Drawing.Point(53, 365);
+            this.label6.Location = new System.Drawing.Point(22, 345);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(29, 99);
             this.label6.TabIndex = 33;
@@ -442,7 +443,7 @@
             // 
             // label13
             // 
-            this.label13.Location = new System.Drawing.Point(122, 301);
+            this.label13.Location = new System.Drawing.Point(91, 281);
             this.label13.Name = "label13";
             this.label13.Size = new System.Drawing.Size(72, 33);
             this.label13.Suffix = "%RH";
@@ -452,7 +453,7 @@
             // 
             // lightTb
             // 
-            this.lightTb.Location = new System.Drawing.Point(53, 265);
+            this.lightTb.Location = new System.Drawing.Point(22, 245);
             this.lightTb.Name = "lightTb";
             this.lightTb.Size = new System.Drawing.Size(72, 33);
             this.lightTb.Suffix = "Lux";
@@ -462,7 +463,7 @@
             // 
             // label11
             // 
-            this.label11.Location = new System.Drawing.Point(121, 580);
+            this.label11.Location = new System.Drawing.Point(90, 560);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(72, 33);
             this.label11.Suffix = "%RH";
@@ -472,7 +473,7 @@
             // 
             // label12
             // 
-            this.label12.Location = new System.Drawing.Point(44, 301);
+            this.label12.Location = new System.Drawing.Point(13, 281);
             this.label12.Name = "label12";
             this.label12.Size = new System.Drawing.Size(72, 33);
             this.label12.Suffix = "℃";
@@ -482,7 +483,7 @@
             // 
             // label10
             // 
-            this.label10.Location = new System.Drawing.Point(44, 580);
+            this.label10.Location = new System.Drawing.Point(13, 560);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(72, 33);
             this.label10.Suffix = "℃";
@@ -492,7 +493,7 @@
             // 
             // label5
             // 
-            this.label5.Location = new System.Drawing.Point(1394, 507);
+            this.label5.Location = new System.Drawing.Point(1363, 487);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(72, 33);
             this.label5.TabIndex = 28;
@@ -500,7 +501,7 @@
             // 
             // label4
             // 
-            this.label4.Location = new System.Drawing.Point(898, 506);
+            this.label4.Location = new System.Drawing.Point(867, 486);
             this.label4.Name = "label4";
             this.label4.Size = new System.Drawing.Size(72, 33);
             this.label4.TabIndex = 27;
@@ -508,7 +509,7 @@
             // 
             // label9
             // 
-            this.label9.Location = new System.Drawing.Point(768, 148);
+            this.label9.Location = new System.Drawing.Point(702, 124);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(106, 33);
             this.label9.TabIndex = 26;
@@ -516,7 +517,7 @@
             // 
             // label8
             // 
-            this.label8.Location = new System.Drawing.Point(372, 503);
+            this.label8.Location = new System.Drawing.Point(341, 483);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(72, 33);
             this.label8.TabIndex = 25;
@@ -524,7 +525,7 @@
             // 
             // label2
             // 
-            this.label2.Location = new System.Drawing.Point(390, 195);
+            this.label2.Location = new System.Drawing.Point(359, 175);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(91, 36);
             this.label2.TabIndex = 24;
@@ -532,7 +533,7 @@
             // 
             // label1
             // 
-            this.label1.Location = new System.Drawing.Point(53, 47);
+            this.label1.Location = new System.Drawing.Point(22, 27);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(31, 72);
             this.label1.TabIndex = 31;
@@ -541,7 +542,7 @@
             // pictureBox7
             // 
             this.pictureBox7.Image = global::smartOrchard_view.Properties.Resources.压力泵打开;
-            this.pictureBox7.Location = new System.Drawing.Point(390, 232);
+            this.pictureBox7.Location = new System.Drawing.Point(359, 212);
             this.pictureBox7.Name = "pictureBox7";
             this.pictureBox7.Size = new System.Drawing.Size(143, 81);
             this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -551,7 +552,7 @@
             // pictureBox6
             // 
             this.pictureBox6.Image = global::smartOrchard_view.Properties.Resources.水井房;
-            this.pictureBox6.Location = new System.Drawing.Point(90, 47);
+            this.pictureBox6.Location = new System.Drawing.Point(59, 27);
             this.pictureBox6.Name = "pictureBox6";
             this.pictureBox6.Size = new System.Drawing.Size(190, 128);
             this.pictureBox6.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -561,7 +562,7 @@
             // pictureBox2
             // 
             this.pictureBox2.Image = global::smartOrchard_view.Properties.Resources.水肥一体机;
-            this.pictureBox2.Location = new System.Drawing.Point(980, 21);
+            this.pictureBox2.Location = new System.Drawing.Point(949, 1);
             this.pictureBox2.Name = "pictureBox2";
             this.pictureBox2.Size = new System.Drawing.Size(449, 217);
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -571,7 +572,7 @@
             // pictureBox23
             // 
             this.pictureBox23.Image = global::smartOrchard_view.Properties.Resources.叠片过滤器;
-            this.pictureBox23.Location = new System.Drawing.Point(691, 269);
+            this.pictureBox23.Location = new System.Drawing.Point(660, 249);
             this.pictureBox23.Name = "pictureBox23";
             this.pictureBox23.Size = new System.Drawing.Size(175, 102);
             this.pictureBox23.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -581,7 +582,7 @@
             // pictureBox1
             // 
             this.pictureBox1.Image = global::smartOrchard_view.Properties.Resources.沙石过滤器;
-            this.pictureBox1.Location = new System.Drawing.Point(509, 214);
+            this.pictureBox1.Location = new System.Drawing.Point(478, 194);
             this.pictureBox1.Name = "pictureBox1";
             this.pictureBox1.Size = new System.Drawing.Size(225, 133);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -591,7 +592,7 @@
             // pictureBox5
             // 
             this.pictureBox5.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox5.Location = new System.Drawing.Point(1284, 462);
+            this.pictureBox5.Location = new System.Drawing.Point(1253, 442);
             this.pictureBox5.Name = "pictureBox5";
             this.pictureBox5.Size = new System.Drawing.Size(106, 54);
             this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -601,7 +602,7 @@
             // pictureBox13
             // 
             this.pictureBox13.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox13.Location = new System.Drawing.Point(1246, 301);
+            this.pictureBox13.Location = new System.Drawing.Point(1215, 281);
             this.pictureBox13.Name = "pictureBox13";
             this.pictureBox13.Size = new System.Drawing.Size(106, 54);
             this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -611,7 +612,7 @@
             // pictureBox4
             // 
             this.pictureBox4.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox4.Location = new System.Drawing.Point(786, 462);
+            this.pictureBox4.Location = new System.Drawing.Point(755, 442);
             this.pictureBox4.Name = "pictureBox4";
             this.pictureBox4.Size = new System.Drawing.Size(106, 54);
             this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -621,7 +622,7 @@
             // pictureBox3
             // 
             this.pictureBox3.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox3.Location = new System.Drawing.Point(262, 449);
+            this.pictureBox3.Location = new System.Drawing.Point(231, 429);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(106, 54);
             this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -631,7 +632,7 @@
             // pictureBox12
             // 
             this.pictureBox12.Image = global::smartOrchard_view.Properties.Resources.气象站;
-            this.pictureBox12.Location = new System.Drawing.Point(25, 125);
+            this.pictureBox12.Location = new System.Drawing.Point(-6, 105);
             this.pictureBox12.Name = "pictureBox12";
             this.pictureBox12.Size = new System.Drawing.Size(193, 616);
             this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -641,7 +642,7 @@
             // pictureBox20
             // 
             this.pictureBox20.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox20.Location = new System.Drawing.Point(1520, 555);
+            this.pictureBox20.Location = new System.Drawing.Point(1148, 739);
             this.pictureBox20.Name = "pictureBox20";
             this.pictureBox20.Size = new System.Drawing.Size(69, 92);
             this.pictureBox20.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -651,7 +652,7 @@
             // pictureBox16
             // 
             this.pictureBox16.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox16.Location = new System.Drawing.Point(1044, 555);
+            this.pictureBox16.Location = new System.Drawing.Point(672, 741);
             this.pictureBox16.Name = "pictureBox16";
             this.pictureBox16.Size = new System.Drawing.Size(69, 92);
             this.pictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -661,7 +662,7 @@
             // pictureBox19
             // 
             this.pictureBox19.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox19.Location = new System.Drawing.Point(565, 555);
+            this.pictureBox19.Location = new System.Drawing.Point(193, 742);
             this.pictureBox19.Name = "pictureBox19";
             this.pictureBox19.Size = new System.Drawing.Size(69, 92);
             this.pictureBox19.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -671,7 +672,7 @@
             // pictureBox10
             // 
             this.pictureBox10.Image = global::smartOrchard_view.Properties.Resources.喷头打开;
-            this.pictureBox10.Location = new System.Drawing.Point(1328, 543);
+            this.pictureBox10.Location = new System.Drawing.Point(1297, 523);
             this.pictureBox10.Name = "pictureBox10";
             this.pictureBox10.Size = new System.Drawing.Size(106, 54);
             this.pictureBox10.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -681,7 +682,7 @@
             // pictureBox8
             // 
             this.pictureBox8.Image = global::smartOrchard_view.Properties.Resources.喷头打开;
-            this.pictureBox8.Location = new System.Drawing.Point(306, 540);
+            this.pictureBox8.Location = new System.Drawing.Point(275, 520);
             this.pictureBox8.Name = "pictureBox8";
             this.pictureBox8.Size = new System.Drawing.Size(106, 54);
             this.pictureBox8.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -691,7 +692,7 @@
             // pictureBox9
             // 
             this.pictureBox9.Image = global::smartOrchard_view.Properties.Resources.喷头打开;
-            this.pictureBox9.Location = new System.Drawing.Point(831, 543);
+            this.pictureBox9.Location = new System.Drawing.Point(800, 523);
             this.pictureBox9.Name = "pictureBox9";
             this.pictureBox9.Size = new System.Drawing.Size(106, 54);
             this.pictureBox9.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -701,7 +702,7 @@
             // pictureBox17
             // 
             this.pictureBox17.Image = global::smartOrchard_view.Properties.Resources.土地;
-            this.pictureBox17.Location = new System.Drawing.Point(1179, 543);
+            this.pictureBox17.Location = new System.Drawing.Point(1148, 523);
             this.pictureBox17.Name = "pictureBox17";
             this.pictureBox17.Size = new System.Drawing.Size(355, 175);
             this.pictureBox17.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -711,7 +712,7 @@
             // pictureBox11
             // 
             this.pictureBox11.Image = global::smartOrchard_view.Properties.Resources.土地;
-            this.pictureBox11.Location = new System.Drawing.Point(703, 543);
+            this.pictureBox11.Location = new System.Drawing.Point(672, 523);
             this.pictureBox11.Name = "pictureBox11";
             this.pictureBox11.Size = new System.Drawing.Size(355, 175);
             this.pictureBox11.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -721,7 +722,7 @@
             // pictureBox18
             // 
             this.pictureBox18.Image = global::smartOrchard_view.Properties.Resources.土地;
-            this.pictureBox18.Location = new System.Drawing.Point(224, 543);
+            this.pictureBox18.Location = new System.Drawing.Point(193, 523);
             this.pictureBox18.Name = "pictureBox18";
             this.pictureBox18.Size = new System.Drawing.Size(355, 175);
             this.pictureBox18.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
@@ -731,7 +732,7 @@
             // pictureBox14
             // 
             this.pictureBox14.Image = global::smartOrchard_view.Properties.Resources.控制中心;
-            this.pictureBox14.Location = new System.Drawing.Point(768, 36);
+            this.pictureBox14.Location = new System.Drawing.Point(702, 12);
             this.pictureBox14.Name = "pictureBox14";
             this.pictureBox14.Size = new System.Drawing.Size(169, 106);
             this.pictureBox14.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -746,7 +747,7 @@
             this.ucConduit16.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit16.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit16.LiquidSpeed = 100;
-            this.ucConduit16.Location = new System.Drawing.Point(878, 497);
+            this.ucConduit16.Location = new System.Drawing.Point(847, 477);
             this.ucConduit16.Name = "ucConduit16";
             this.ucConduit16.Size = new System.Drawing.Size(12, 53);
             this.ucConduit16.TabIndex = 60;
@@ -759,14 +760,14 @@
             this.ucConduit21.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
             this.ucConduit21.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
             this.ucConduit21.LiquidSpeed = 100;
-            this.ucConduit21.Location = new System.Drawing.Point(1376, 498);
+            this.ucConduit21.Location = new System.Drawing.Point(1345, 478);
             this.ucConduit21.Name = "ucConduit21";
             this.ucConduit21.Size = new System.Drawing.Size(12, 53);
             this.ucConduit21.TabIndex = 60;
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(1044, 518);
+            this.button1.Location = new System.Drawing.Point(672, 704);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(56, 40);
             this.button1.TabIndex = 61;
@@ -775,7 +776,7 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(565, 517);
+            this.button2.Location = new System.Drawing.Point(193, 704);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(56, 40);
             this.button2.TabIndex = 61;
@@ -784,7 +785,7 @@
             // 
             // button3
             // 
-            this.button3.Location = new System.Drawing.Point(1520, 520);
+            this.button3.Location = new System.Drawing.Point(1148, 704);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(56, 40);
             this.button3.TabIndex = 61;
@@ -793,7 +794,7 @@
             // 
             // button4
             // 
-            this.button4.Location = new System.Drawing.Point(665, 213);
+            this.button4.Location = new System.Drawing.Point(634, 193);
             this.button4.Name = "button4";
             this.button4.Size = new System.Drawing.Size(56, 40);
             this.button4.TabIndex = 61;
@@ -802,7 +803,7 @@
             // 
             // button5
             // 
-            this.button5.Location = new System.Drawing.Point(812, 265);
+            this.button5.Location = new System.Drawing.Point(781, 245);
             this.button5.Name = "button5";
             this.button5.Size = new System.Drawing.Size(56, 40);
             this.button5.TabIndex = 61;
@@ -811,7 +812,7 @@
             // 
             // button6
             // 
-            this.button6.Location = new System.Drawing.Point(980, 21);
+            this.button6.Location = new System.Drawing.Point(949, 1);
             this.button6.Name = "button6";
             this.button6.Size = new System.Drawing.Size(56, 40);
             this.button6.TabIndex = 61;
@@ -820,7 +821,7 @@
             // 
             // label14
             // 
-            this.label14.Location = new System.Drawing.Point(565, 658);
+            this.label14.Location = new System.Drawing.Point(193, 845);
             this.label14.Name = "label14";
             this.label14.Size = new System.Drawing.Size(72, 33);
             this.label14.Suffix = "只";
@@ -830,7 +831,7 @@
             // 
             // label19
             // 
-            this.label19.Location = new System.Drawing.Point(1044, 658);
+            this.label19.Location = new System.Drawing.Point(672, 844);
             this.label19.Name = "label19";
             this.label19.Size = new System.Drawing.Size(72, 33);
             this.label19.Suffix = "只";
@@ -840,7 +841,7 @@
             // 
             // label21
             // 
-            this.label21.Location = new System.Drawing.Point(1520, 658);
+            this.label21.Location = new System.Drawing.Point(1148, 842);
             this.label21.Name = "label21";
             this.label21.Size = new System.Drawing.Size(72, 33);
             this.label21.Suffix = "只";
@@ -848,10 +849,18 @@
             this.label21.Text = "0";
             this.label21.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
+            // label15
+            // 
+            this.label15.Location = new System.Drawing.Point(1404, 40);
+            this.label15.Name = "label15";
+            this.label15.Size = new System.Drawing.Size(133, 33);
+            this.label15.TabIndex = 38;
+            this.label15.Text = "水肥一体机";
+            // 
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1651, 769);
+            this.ClientSize = new System.Drawing.Size(1590, 897);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.button6);
@@ -881,6 +890,7 @@
             this.Controls.Add(this.ucConduit13);
             this.Controls.Add(this.ucConduit9);
             this.Controls.Add(this.ucConduit2);
+            this.Controls.Add(this.label15);
             this.Controls.Add(this.label20);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label16);
@@ -1019,5 +1029,6 @@
         private AntdUI.Label label14;
         private AntdUI.Label label19;
         private AntdUI.Label label21;
+        private AntdUI.Label label15;
     }
 }
