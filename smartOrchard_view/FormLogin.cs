@@ -1,5 +1,6 @@
 ﻿using AntdUI;
 using smartOrchard_BLL;
+using smartOrchard_DAL;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -34,7 +35,7 @@ namespace smartOrchard_view
         private UserInfoBll bll = new();
         private void FormLogin_Load(object sender, EventArgs e)
         {
-
+            DalHelper.InitDataBase();
         }
 
         private void button1_Click(object sender, EventArgs e)
@@ -44,8 +45,6 @@ namespace smartOrchard_view
                 Application.Exit();
             }
         }
-
-       
 
         private void button2_Click_1(object sender, EventArgs e)
         {
