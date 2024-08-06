@@ -178,6 +178,10 @@
     </Compile>
     <Compile Include="LabelExtension.cs" />
     <Compile Include="MessageExtension.cs" />
+    <Compile Include="Models\AbstractSwitch.cs" />
+    <Compile Include="Models\Environment.cs" />
+    <Compile Include="Models\Lamp.cs" />
+    <Compile Include="Models\Valve.cs" />
     <Compile Include="OpcHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -362,9 +366,7 @@
   <ItemGroup>
     <None Include="Resources\Resources.bmp" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Models\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <None Include="Resources\叠片过滤器.png" />
     <None Include="Resources\控制中心.png" />
@@ -374,6 +376,23 @@
     <None Include="Resources\气象站.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\smartOrchard_BLL\smartOrchard_BLL.csproj">
+      <Project>{67137d67-cec8-4c0a-8e59-fa53bb4dff12}</Project>
+      <Name>smartOrchard_BLL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\smartOrchard_DAL\smartOrchard_DAL.csproj">
+      <Project>{A8EEB9AF-9D7B-4DD5-909C-7A793618E043}</Project>
+      <Name>smartOrchard_DAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\smartOrchard_Model\smartOrchard_Model.csproj">
+      <Project>{ce5e0737-17a1-49f1-942e-753864039656}</Project>
+      <Name>smartOrchard_Model</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
   <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
