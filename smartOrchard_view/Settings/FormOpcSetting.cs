@@ -10,6 +10,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using Sunny.UI;
 using AntdUI;
+using OpcDemo;
 
 namespace smartOrchard_view.Settings
 {
@@ -79,7 +80,7 @@ namespace smartOrchard_view.Settings
 
         private void button2_Click(object sender, EventArgs e)
         {
-            //OpcHelper.Connected(Host, ProgId);
+            OpcHelper.Connected(Host, ProgId);
         }
 
         private void FormOpcSetting_Initialize(object sender, EventArgs e)
