@@ -8,5 +8,6 @@ namespace smartOrchard_view.Models
 {
     internal class Lamp
     {
+
     }
 }

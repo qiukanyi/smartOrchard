@@ -1,4 +1,5 @@
-﻿using smartOrchard_BLL;
+﻿using OpcDemo;
+using smartOrchard_BLL;
 using smartOrchard_DAL;
 using smartOrchard_Model;
 using smartOrchard_view.Properties;
@@ -10,7 +11,7 @@ using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
-
+using HmExtension.Commons.Extensions;
 namespace smartOrchard_view
 {
 
@@ -88,6 +89,146 @@ namespace smartOrchard_view
         }
 
 
+        private static void InitVariableHistory()
+        {
+            // 实例化业务逻辑类
+            VariableTagsMappingBll vtmb = new VariableTagsMappingBll();
+            VariableHistoryBll vhb = new VariableHistoryBll();
+            VariableInfoBll vib = new VariableInfoBll();
+
+            // 获取所有变量标签映射关系
+            var variableTagsMappings = vtmb.FindAll();
+
+            // 创建变量标签与变量代码的映射字典
+            var propertyItemMapping = new Dictionary<string, string>();
+
+            foreach (var vtm in variableTagsMappings)
+            {
+                propertyItemMapping[vtm.TagId] = vtm.VariableCode;
+            }
+
+            // 监听 OPC 数据变化事件
+            OpcHelper.OnDataChanged += item =>
+            {
+                // 根据变量名查找对应的变量代码
+                if (propertyItemMapping.TryGetValue(item.ItemName, out var variableCode))
+                {
+                    // 插入变量历史记录
+                    vhb.Insert(variableCode, $"{item.OldValue?.Value}", $"{item.Value?.Value}");
+
+                    // 解析旧值和新值
+                    double.TryParse($"{item.OldValue?.Value}", out var oldValue);
+                    double.TryParse($"{item.Value?.Value}", out var newValue);
+
+                    // 如果旧值和新值都为零，则不处理
+                    if (oldValue == 0 && newValue == 0)
+                    {
+                        return;
+                    }
+
+                    // 获取变量信息
+                    var variableInfo = vib.Get(variableCode);
+                    if (variableInfo == null) return;
+
+                    // 判断变化趋势，并触发相应的报警
+                    if (oldValue == 0 || oldValue < newValue)
+                    {
+                        // 上升趋势
+                        if (newValue > variableInfo.HighHighLimit)
+                        {
+                            // 触发高高限报警
+                            SendAlarm(new AlarmHistory()
+                            {
+                                VariableCode = variableCode,
+                                AlarmValue = newValue,
+                                AlarmType = AlarmType.HighHighLimit,
+                                AlarmTime = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
+                            });
+                        }
+                        else if (newValue > variableInfo.HighLimit)
+                        {
+                            // 触发高限报警
+                            SendAlarm(new AlarmHistory()
+                            {
+                                VariableCode = variableCode,
+                                AlarmValue = newValue,
+                                AlarmType = AlarmType.HighLimit,
+                                AlarmTime = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
+                            });
+                        }
+                    }
+                    else if (oldValue > newValue)
+                    {
+                        // 下降趋势
+                        if (newValue < variableInfo.LowLowLimit)
+                        {
+                            // 触发低低限报警
+                            SendAlarm(new AlarmHistory()
+                            {
+                                VariableCode = variableCode,
+                                AlarmValue = newValue,
+                                AlarmType = AlarmType.LowLowLimit,
+                                AlarmTime = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
+                            });
+                        }
+                        else if (newValue < variableInfo.LowLimit)
+                        {
+                            // 触发低限报警
+                            SendAlarm(new AlarmHistory()
+                            {
+                                VariableCode = variableCode,
+                                AlarmValue = newValue,
+                                AlarmType = AlarmType.LowLimit,
+                                AlarmTime = DateTime.Now.ToString("yyyy-MM-dd HH:mm:ss")
+                            });
+                        }
+                    }
+                }
+            };
+        }
+
+
+
+
+        /// <summary>
+        /// 
+        /// </summary>
+        /// 这里面的Setting要写一下相关属性，有那个之后可以解开
+        //public static void InitOpc()
+        //{
+        //    // 检查必要的配置项是否存在(主机,服务名,组名,标记名)
+        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
+        //    {
+        //        return;
+        //    }
+
+        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_PROGID))
+        //    {
+        //        return;
+        //    }
+
+        //    // 当 OPC 连接状态改变时的事件处理
+        //    OpcHelper.OnConnectedChange += conn =>
+        //    {
+        //        if (conn)
+        //        {
+        //            // 获取 OPC 数据节点
+        //            var propertyItems = OpcHelper.GetNodes();
+
+        //            // 获取配置的标签列表
+        //            var tags = Properties.Settings.Default.OPC_TAGS.Split(',').ToList();
+
+        //            // 设置订阅标记
+        //            foreach (var item in propertyItems)
+        //            {
+        //                item.IsSubscribed = tags.Contains(item.ItemName);
+        //            }
+        //        }
+        //    };
+
+        //    // 连接 OPC 服务器
+        //    OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
+        //}
 
 
 
