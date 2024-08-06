@@ -136,6 +136,7 @@
             this.tree1.Size = new System.Drawing.Size(604, 312);
             this.tree1.TabIndex = 0;
             this.tree1.Text = "tree1";
+            this.tree1.SelectChanged += new AntdUI.Tree.SelectEventHandler(this.tree1_SelectChanged);
             // 
             // groupBox3
             // 

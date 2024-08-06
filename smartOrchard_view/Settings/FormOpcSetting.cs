@@ -122,5 +122,16 @@ namespace smartOrchard_view.Settings
             }
             return treeItem;
         }
+
+        private void tree1_SelectChanged(object sender, MouseEventArgs args, TreeItem item, Rectangle rect)
+        {
+            if (item?.Tag is PropertyItem { IsLeaf: true } propertyItem)
+            {
+                nameTb.Text = propertyItem.Name;
+                idTb.Text = propertyItem.ItemName;
+                pathTb.Text = propertyItem.Path;
+                subscribedCb.Checked = item.Checked;
+            }
+        }
     }
 }

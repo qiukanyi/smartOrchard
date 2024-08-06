@@ -218,45 +218,45 @@ namespace smartOrchard_view
                 }
             };
         }
-        ///// <summary>
-        ///// 初始化OPC
-        ///// </summary>
-        //public static void InitOpc()
-        //{
-        //    // 检查必要的配置项是否存在(主机,服务名,组名,标记名)
-        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
-        //    {
-        //        return; // 如果主机名为空或空白，直接返回，不执行后续操作
-        //    }
+        /// <summary>
+        /// 初始化OPC
+        /// </summary>
+        public static void InitOpc()
+        {
+            // 检查必要的配置项是否存在(主机,服务名,组名,标记名)
+            if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
+            {
+                return; // 如果主机名为空或空白，直接返回，不执行后续操作
+            }
 
-        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_PROGID))
-        //    {
-        //        return; // 如果服务名为空或空白，直接返回，不执行后续操作
-        //    }
+            if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_PROGID))
+            {
+                return; // 如果服务名为空或空白，直接返回，不执行后续操作
+            }
 
-        //    // 当连接状态改变时的回调函数
-        //    OpcHelper.OnConnectedChange += conn =>
-        //    {
-        //        if (conn)
-        //        {
-        //            // 获取所有的属性项
-        //            var propertyItems = OpcHelper.GetNodes();
+            // 当连接状态改变时的回调函数
+            OpcHelper.OnConnectedChange += conn =>
+            {
+                if (conn)
+                {
+                    // 获取所有的属性项
+                    var propertyItems = OpcHelper.GetNodes();
 
-        //            // 获取配置文件中的标记列表并转换为列表
-        //            var tags = Properties.Settings.Default.OPC_TAGS.Split(',').ToList();
+                    // 获取配置文件中的标记列表并转换为列表
+                    var tags = Properties.Settings.Default.OPC_TAGS.Split(',').ToList();
 
-        //            // 遍历所有的属性项
-        //            foreach (var item in propertyItems)
-        //            {
-        //                // 如果标记列表包含当前项的名称，则订阅该项
-        //                item.IsSubscribed = tags.Contains(item.ItemName);
-        //            }
-        //        }
-        //    };
+                    // 遍历所有的属性项
+                    foreach (var item in propertyItems)
+                    {
+                        // 如果标记列表包含当前项的名称，则订阅该项
+                        item.IsSubscribed = tags.Contains(item.ItemName);
+                    }
+                }
+            };
 
-        //    // 使用配置文件中的主机和服务名进行连接
-        //    OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
-        //}
+            // 使用配置文件中的主机和服务名进行连接
+            OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
+        }
 
 
         ///<summary>
@@ -283,10 +283,10 @@ namespace smartOrchard_view
         [STAThread]
         static void Main()
         {
-            InitDataBase();
+            //InitDataBase();
             InitWindowManager();
             //InitVariable();
-            InitVariableHistory();
+            //InitVariableHistory();
             //InitOpc()
             InitWindowManager();
             //CreatDB();
