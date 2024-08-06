@@ -17,6 +17,35 @@ namespace smartOrchard_view
 
     internal static class Program
     {
+        static void CreatDB()
+        {
+            var dbName = "sqq1.db";//ConfigurationManager.AppSettings["data_base"];
+
+            // AppDomain.CurrentDomain.BaseDirectory => 得到当前应用程序的基目录
+            // Environment.CurrentDirectory => 获取或设置当前工作目录的完全限定路径
+
+            var path = Path.Combine(Environment.CurrentDirectory, "config");
+
+            if (!Directory.Exists(path))
+            {
+                Directory.CreateDirectory(path);
+            }
+            path = Path.Combine(path, dbName);
+
+            DalHelper.Init(path);
+
+        }
+
+
+
+
+
+
+
+
+
+
+
         /// <summary>
         /// 数据库
         /// </summary>
@@ -230,9 +259,7 @@ namespace smartOrchard_view
         //    OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
         //}
 
-
-
-
+     
 
 
 
@@ -242,6 +269,8 @@ namespace smartOrchard_view
         [STAThread]
         static void Main()
         {
+            InitWindowManager();
+            //CreatDB();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new FormLogin ());
