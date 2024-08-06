@@ -59,5 +59,20 @@ namespace smartOrchard_DAL.Properties {
                 resourceCulture = value;
             }
         }
+        
+        /// <summary>
+        ///   查找类似 create table if not exists user_info(
+        ///    id integer primary key autoincrement,
+        ///    username text not null,
+        ///    password text not null,
+        ///    nick_name text not null,
+        ///    slat text not null
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_USER_INFO {
+            get {
+                return ResourceManager.GetString("DDL_USER_INFO", resourceCulture);
+            }
+        }
     }
 }

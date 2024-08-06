@@ -9,6 +9,7 @@ namespace smartOrchard_DAL
     public  class DalHelper
     {
         public static DBHelper Helper { get; private set; }
+
         public static void Init(string dataBaseName)
         {
             var connectionString = new SQLiteConnectionStringBuilder()
@@ -29,6 +30,7 @@ namespace smartOrchard_DAL
             {
                 Helper.ExecuteNonQuery(entry.Value.ToString());
             }
+
         }
     }
 }
