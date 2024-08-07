@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Sunny.UI;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -10,11 +11,16 @@ using System.Windows.Forms;
 
 namespace smartOrchard_view.Settings
 {
-    public partial class FormLimitSetting : Form
+    public partial class FormLimitSetting : UIForm
     {
         public FormLimitSetting()
         {
             InitializeComponent();
+        }
+
+        private void FormLimitSetting_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }

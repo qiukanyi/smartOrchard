@@ -55,11 +55,11 @@
             this.label7 = new AntdUI.Label();
             this.label17 = new AntdUI.Label();
             this.label6 = new AntdUI.Label();
-            this.label13 = new AntdUI.Label();
-            this.lightTb = new AntdUI.Label();
-            this.label11 = new AntdUI.Label();
-            this.label12 = new AntdUI.Label();
-            this.label10 = new AntdUI.Label();
+            this.EnviromentHumTB = new AntdUI.Label();
+            this.EnviromentlightTb = new AntdUI.Label();
+            this.SoilHumTb = new AntdUI.Label();
+            this.EnviromentTemTB = new AntdUI.Label();
+            this.SoilTemTB = new AntdUI.Label();
             this.label5 = new AntdUI.Label();
             this.label4 = new AntdUI.Label();
             this.label9 = new AntdUI.Label();
@@ -94,10 +94,6 @@
             this.button4 = new AntdUI.Button();
             this.button5 = new AntdUI.Button();
             this.button6 = new AntdUI.Button();
-            this.label14 = new AntdUI.Label();
-            this.label19 = new AntdUI.Label();
-            this.label21 = new AntdUI.Label();
-            this.label15 = new AntdUI.Label();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -441,55 +437,56 @@
             this.label6.TabIndex = 33;
             this.label6.Text = "气象站";
             // 
-            // label13
+            // EnviromentHumTB
             // 
-            this.label13.Location = new System.Drawing.Point(91, 281);
-            this.label13.Name = "label13";
-            this.label13.Size = new System.Drawing.Size(72, 33);
-            this.label13.Suffix = "%RH";
-            this.label13.TabIndex = 39;
-            this.label13.Text = "0";
-            this.label13.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.EnviromentHumTB.Location = new System.Drawing.Point(122, 301);
+            this.EnviromentHumTB.Name = "EnviromentHumTB";
+            this.EnviromentHumTB.Size = new System.Drawing.Size(72, 33);
+            this.EnviromentHumTB.Suffix = "%RH";
+            this.EnviromentHumTB.TabIndex = 39;
+            this.EnviromentHumTB.Text = "0";
+            this.EnviromentHumTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // lightTb
+            // EnviromentlightTb
             // 
-            this.lightTb.Location = new System.Drawing.Point(22, 245);
-            this.lightTb.Name = "lightTb";
-            this.lightTb.Size = new System.Drawing.Size(72, 33);
-            this.lightTb.Suffix = "Lux";
-            this.lightTb.TabIndex = 32;
-            this.lightTb.Text = "0";
-            this.lightTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.EnviromentlightTb.Location = new System.Drawing.Point(53, 265);
+            this.EnviromentlightTb.Name = "EnviromentlightTb";
+            this.EnviromentlightTb.Size = new System.Drawing.Size(72, 33);
+            this.EnviromentlightTb.Suffix = "Lux";
+            this.EnviromentlightTb.TabIndex = 32;
+            this.EnviromentlightTb.Text = "0";
+            this.EnviromentlightTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.EnviromentlightTb.Click += new System.EventHandler(this.EnviromentlightTb_Click);
             // 
-            // label11
+            // SoilHumTb
             // 
-            this.label11.Location = new System.Drawing.Point(90, 560);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(72, 33);
-            this.label11.Suffix = "%RH";
-            this.label11.TabIndex = 23;
-            this.label11.Text = "0";
-            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.SoilHumTb.Location = new System.Drawing.Point(121, 580);
+            this.SoilHumTb.Name = "SoilHumTb";
+            this.SoilHumTb.Size = new System.Drawing.Size(72, 33);
+            this.SoilHumTb.Suffix = "%RH";
+            this.SoilHumTb.TabIndex = 23;
+            this.SoilHumTb.Text = "0";
+            this.SoilHumTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label12
+            // EnviromentTemTB
             // 
-            this.label12.Location = new System.Drawing.Point(13, 281);
-            this.label12.Name = "label12";
-            this.label12.Size = new System.Drawing.Size(72, 33);
-            this.label12.Suffix = "℃";
-            this.label12.TabIndex = 30;
-            this.label12.Text = "0";
-            this.label12.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.EnviromentTemTB.Location = new System.Drawing.Point(44, 301);
+            this.EnviromentTemTB.Name = "EnviromentTemTB";
+            this.EnviromentTemTB.Size = new System.Drawing.Size(72, 33);
+            this.EnviromentTemTB.Suffix = "℃";
+            this.EnviromentTemTB.TabIndex = 30;
+            this.EnviromentTemTB.Text = "0";
+            this.EnviromentTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label10
+            // SoilTemTB
             // 
-            this.label10.Location = new System.Drawing.Point(13, 560);
-            this.label10.Name = "label10";
-            this.label10.Size = new System.Drawing.Size(72, 33);
-            this.label10.Suffix = "℃";
-            this.label10.TabIndex = 29;
-            this.label10.Text = "0";
-            this.label10.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.SoilTemTB.Location = new System.Drawing.Point(44, 580);
+            this.SoilTemTB.Name = "SoilTemTB";
+            this.SoilTemTB.Size = new System.Drawing.Size(72, 33);
+            this.SoilTemTB.Suffix = "℃";
+            this.SoilTemTB.TabIndex = 29;
+            this.SoilTemTB.Text = "0";
+            this.SoilTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // label5
             // 
@@ -819,48 +816,10 @@
             this.button6.Text = "开启";
             this.button6.Type = AntdUI.TTypeMini.Success;
             // 
-            // label14
-            // 
-            this.label14.Location = new System.Drawing.Point(193, 845);
-            this.label14.Name = "label14";
-            this.label14.Size = new System.Drawing.Size(72, 33);
-            this.label14.Suffix = "只";
-            this.label14.TabIndex = 23;
-            this.label14.Text = "0";
-            this.label14.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label19
-            // 
-            this.label19.Location = new System.Drawing.Point(672, 844);
-            this.label19.Name = "label19";
-            this.label19.Size = new System.Drawing.Size(72, 33);
-            this.label19.Suffix = "只";
-            this.label19.TabIndex = 23;
-            this.label19.Text = "0";
-            this.label19.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label21
-            // 
-            this.label21.Location = new System.Drawing.Point(1148, 842);
-            this.label21.Name = "label21";
-            this.label21.Size = new System.Drawing.Size(72, 33);
-            this.label21.Suffix = "只";
-            this.label21.TabIndex = 23;
-            this.label21.Text = "0";
-            this.label21.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
-            // 
-            // label15
-            // 
-            this.label15.Location = new System.Drawing.Point(1404, 40);
-            this.label15.Name = "label15";
-            this.label15.Size = new System.Drawing.Size(133, 33);
-            this.label15.TabIndex = 38;
-            this.label15.Text = "水肥一体机";
-            // 
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1590, 897);
+            this.ClientSize = new System.Drawing.Size(1636, 902);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.button6);
@@ -890,21 +849,17 @@
             this.Controls.Add(this.ucConduit13);
             this.Controls.Add(this.ucConduit9);
             this.Controls.Add(this.ucConduit2);
-            this.Controls.Add(this.label15);
             this.Controls.Add(this.label20);
             this.Controls.Add(this.label3);
             this.Controls.Add(this.label16);
             this.Controls.Add(this.label7);
             this.Controls.Add(this.label17);
             this.Controls.Add(this.label6);
-            this.Controls.Add(this.label13);
-            this.Controls.Add(this.lightTb);
-            this.Controls.Add(this.label21);
-            this.Controls.Add(this.label19);
-            this.Controls.Add(this.label14);
-            this.Controls.Add(this.label11);
-            this.Controls.Add(this.label12);
-            this.Controls.Add(this.label10);
+            this.Controls.Add(this.EnviromentHumTB);
+            this.Controls.Add(this.EnviromentlightTb);
+            this.Controls.Add(this.SoilHumTb);
+            this.Controls.Add(this.EnviromentTemTB);
+            this.Controls.Add(this.SoilTemTB);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
             this.Controls.Add(this.label9);
@@ -987,11 +942,11 @@
         private AntdUI.Label label7;
         private AntdUI.Label label17;
         private AntdUI.Label label6;
-        private AntdUI.Label label13;
-        private AntdUI.Label lightTb;
-        private AntdUI.Label label11;
-        private AntdUI.Label label12;
-        private AntdUI.Label label10;
+        private AntdUI.Label EnviromentHumTB;
+        private AntdUI.Label EnviromentlightTb;
+        private AntdUI.Label SoilHumTb;
+        private AntdUI.Label EnviromentTemTB;
+        private AntdUI.Label SoilTemTB;
         private AntdUI.Label label5;
         private AntdUI.Label label4;
         private AntdUI.Label label9;
@@ -1029,6 +984,5 @@
         private AntdUI.Label label14;
         private AntdUI.Label label19;
         private AntdUI.Label label21;
-        private AntdUI.Label label15;
     }
 }

@@ -17,6 +17,7 @@ namespace smartOrchard_view
 
     internal static class Program
     {
+        //还没用上
         static void CreatDB()
         {
             var dbName = "sqq1.db";//ConfigurationManager.AppSettings["data_base"];
@@ -36,18 +37,8 @@ namespace smartOrchard_view
 
         }
 
-
-
-
-
-
-
-
-
-
-
         /// <summary>
-        /// 数据库
+        /// 初始化数据库
         /// </summary>
         /// 主要功能：
         //从配置中获取数据库名称。
@@ -79,8 +70,8 @@ namespace smartOrchard_view
                 // 使用文件流创建数据库文件，并写入初始化数据
                 using (FileStream fs = new FileStream(path, FileMode.Create))
                 {
-                    //fs.Write(Resources., 0, Resources.igss.Length);//这个地方记得加点东西--到时候应该会自动生成那个资源文件，生成之后再解开注释，没有就自己加
-                   // fs.Flush(true);
+                    fs.Write(Resources.ssql, 0, Resources.ssql.Length);//这个地方记得加点东西--到时候应该会自动生成那个资源文件，生成之后再解开注释，没有就自己加
+                   fs.Flush(true);
                 }
             }
 
@@ -88,6 +79,10 @@ namespace smartOrchard_view
             DalHelper.Init(path);
         }
 
+
+        /// <summary>
+        /// 用来注册窗口
+        /// </summary>
         static void InitWindowManager()
         {
             // 注册登录窗口，当需要时创建新的 FormLogin 实例
@@ -103,7 +98,10 @@ namespace smartOrchard_view
             WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
         }
 
-
+        /// <summary>
+        /// 显示报警历史记录
+        /// </summary>
+        /// <param name="alarmHistory"></param>
         static void SendAlarm(AlarmHistory alarmHistory)
         {
             // 创建 AlarmHistoryBll 实例
@@ -117,7 +115,12 @@ namespace smartOrchard_view
             WindowManager.SetParameter("alarm", "addAlarm", alarmHistory);
         }
 
-
+        /// <summary>
+        /// 通过监听 OPC 数据变化事件，
+        /// 记录变量的历史数据，
+        /// 并根据设定的阈值判断和处理变量的变化趋势，
+        /// 实现了对变量状态变化的监控和报警功能。
+        /// </summary>
         private static void InitVariableHistory()
         {
             // 实例化业务逻辑类
@@ -215,51 +218,62 @@ namespace smartOrchard_view
                 }
             };
         }
-
-
-
-
         /// <summary>
-        /// 
+        /// 初始化OPC
         /// </summary>
-        /// 这里面的Setting要写一下相关属性，有那个之后可以解开
-        //public static void InitOpc()
+        public static void InitOpc()
+        {
+            // 检查必要的配置项是否存在(主机,服务名,组名,标记名)
+            if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
+            {
+                return; // 如果主机名为空或空白，直接返回，不执行后续操作
+            }
+
+            if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_PROGID))
+            {
+                return; // 如果服务名为空或空白，直接返回，不执行后续操作
+            }
+
+            // 当连接状态改变时的回调函数
+            OpcHelper.OnConnectedChange += conn =>
+            {
+                if (conn)
+                {
+                    // 获取所有的属性项
+                    var propertyItems = OpcHelper.GetNodes();
+
+                    // 获取配置文件中的标记列表并转换为列表
+                    var tags = Properties.Settings.Default.OPC_TAGS.Split(',').ToList();
+
+                    // 遍历所有的属性项
+                    foreach (var item in propertyItems)
+                    {
+                        // 如果标记列表包含当前项的名称，则订阅该项
+                        item.IsSubscribed = tags.Contains(item.ItemName);
+                    }
+                }
+            };
+
+            // 使用配置文件中的主机和服务名进行连接
+            OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
+        }
+
+
+        ///<summary>
+        /// 变量那个Resoyrces写好就可以解开
+        /// </summary>
+        //private static void InitVariable()
         //{
-        //    // 检查必要的配置项是否存在(主机,服务名,组名,标记名)
-        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
+        //    var variableInfos = Resources.VARIABLE_INFOS.FromJson<VariableInfo[]>();
+        //    var variableInfoBll = new VariableInfoBll();
+        //    foreach (var variableInfo in variableInfos)
         //    {
-        //        return;
+        //        variableInfoBll.Save(variableInfo);
         //    }
-
-        //    if (string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_PROGID))
-        //    {
-        //        return;
-        //    }
-
-        //    // 当 OPC 连接状态改变时的事件处理
-        //    OpcHelper.OnConnectedChange += conn =>
-        //    {
-        //        if (conn)
-        //        {
-        //            // 获取 OPC 数据节点
-        //            var propertyItems = OpcHelper.GetNodes();
-
-        //            // 获取配置的标签列表
-        //            var tags = Properties.Settings.Default.OPC_TAGS.Split(',').ToList();
-
-        //            // 设置订阅标记
-        //            foreach (var item in propertyItems)
-        //            {
-        //                item.IsSubscribed = tags.Contains(item.ItemName);
-        //            }
-        //        }
-        //    };
-
-        //    // 连接 OPC 服务器
-        //    OpcHelper.Connected(Properties.Settings.Default.OPC_HOST, Properties.Settings.Default.OPC_PROGID);
         //}
 
-     
+
+
 
 
 
@@ -269,11 +283,27 @@ namespace smartOrchard_view
         [STAThread]
         static void Main()
         {
+
+            //自己写了哪个方法，自己解封
+            InitDataBase();
+            InitWindowManager();
+            //InitVariable();
+            //InitVariableHistory();
+            //InitOpc()
             InitWindowManager();
             //CreatDB();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
-            Application.Run(new FormLogin ());
+            Application.Run(new FormLogin());
         }
+
+        /*static void InitWindowManager()
+        {
+            WindowManager.RegisterWindow(nameof(FormLogin), () => new FormLogin());
+            WindowManager.RegisterWindow(nameof(FormMain), () => new FormMain());
+            WindowManager.RegisterWindow(nameof(FormVariableMapping), () => new FormVariableMapping());
+            WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
+            WindowManager.RegisterWindow(nameof(FormOpcSetting), () => new FormOpcSetting());
+        }*/
     }
 }

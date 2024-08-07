@@ -1,12 +1,11 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using System.Windows.Forms;
 
-namespace smartOrchard_view.Models
-{
-    internal class Valve
-    {
-    }
-}
+namespace smartOrchard_view.Models;
+public class Valve(int id, PictureBox pictureBox, Image onImage, Image offImage)
+    : AbstractSwitch(pictureBox, offImage, onImage, id);

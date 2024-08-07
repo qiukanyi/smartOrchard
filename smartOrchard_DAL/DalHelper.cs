@@ -28,7 +28,8 @@ namespace smartOrchard_DAL
         {
             var connectionString = new SQLiteConnectionStringBuilder()
             {
-                DataSource = dataBaseName
+                DataSource = dataBaseName,
+                
             }.ConnectionString;
             Helper = new DBHelper(() => new SQLiteConnection(connectionString),
                 (name, value) => new SQLiteParameter(name, value))

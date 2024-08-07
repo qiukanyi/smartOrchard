@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace smartOrchard_BLL
 {
-    public  class AlarmHistoryBll
+    public class AlarmHistoryBll
     {
         private AlarmHistoryDal _dal = new AlarmHistoryDal();
 
@@ -17,9 +17,10 @@ namespace smartOrchard_BLL
             return _dal.Save(alarmHistory);
         }
 
-        public List<AlarmHistory> GetAlarmHistory()
-        {
-            return _dal.GetAlarmHistory();
-        }
+        /*  public List<AlarmHistory> GetAlarmHistory()
+          {
+              return _dal.GetAlarmHistory();
+          }
+      }*/
     }
 }
