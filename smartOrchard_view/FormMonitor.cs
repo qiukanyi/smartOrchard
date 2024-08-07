@@ -27,11 +27,12 @@ namespace smartOrchard_view
             VariableInfoBll vtb = new();
             var mappings = vtmb.FindAll();
             flowPanel1.Controls.Clear();
-            foreach (var VariableTagsMapping in mappings) {
+            foreach (var VariableTagsMapping in mappings)
+            {
                 if (VariableTagsMapping.TagId?.Any() ?? false)
                 {
                     var propertyItem = OpcHelper.Properties[VariableTagsMapping.TagId];
-                    if (propertyItem.IsSubscribed && VariableTagsMapping.TagType ==TagType.REGISTER)//是否订阅了
+                    if (propertyItem.IsSubscribed && VariableTagsMapping.TagType == TagType.REGISTER)//是否订阅了
                     {
                         var variableInfo = vtb.Get(VariableTagsMapping.VariableCode);
                         var cb = new CheckBox()
@@ -41,13 +42,15 @@ namespace smartOrchard_view
                         cb.CheckedChanged += CbOnChekedChanged;
                         flowPanel1.Controls.Add(cb);
                     }
-                  
+
                 }
                 flowPanel1.Refresh();
             }
         }
 
-      void CbOnChekedChanged(object sender, EventArgs eventArgs) {
-            
+        void CbOnChekedChanged(object sender, EventArgs eventArgs)
+        {
+
+        }
     }
 }
