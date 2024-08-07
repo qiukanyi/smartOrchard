@@ -319,16 +319,17 @@ namespace smartOrchard_view.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
-        internal static System.Drawing.Bitmap GetResources()
-        {
-            object obj = ResourceManager.GetObject("Resources", resourceCulture);
-            return ((System.Drawing.Bitmap)(obj));
+        internal static System.Drawing.Bitmap Resources {
+            get {
+                object obj = ResourceManager.GetObject("Resources", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
