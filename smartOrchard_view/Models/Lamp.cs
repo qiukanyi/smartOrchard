@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 namespace smartOrchard_view.Models;
 public class Lamp(int id,Label Count)
 {
-        private readonly int Id=id;
+        public readonly int Id=id;
     private readonly Label _Count=Count;
     public float Count
     {

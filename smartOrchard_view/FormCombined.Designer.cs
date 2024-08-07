@@ -72,10 +72,10 @@
             this.pictureBox2 = new System.Windows.Forms.PictureBox();
             this.pictureBox23 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
-            this.pictureBox5 = new System.Windows.Forms.PictureBox();
+            this.valve3 = new System.Windows.Forms.PictureBox();
             this.pictureBox13 = new System.Windows.Forms.PictureBox();
-            this.pictureBox4 = new System.Windows.Forms.PictureBox();
-            this.pictureBox3 = new System.Windows.Forms.PictureBox();
+            this.valve2 = new System.Windows.Forms.PictureBox();
+            this.valve1 = new System.Windows.Forms.PictureBox();
             this.pictureBox12 = new System.Windows.Forms.PictureBox();
             this.pictureBox20 = new System.Windows.Forms.PictureBox();
             this.pictureBox16 = new System.Windows.Forms.PictureBox();
@@ -97,15 +97,20 @@
             this.button6 = new AntdUI.Button();
             this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.上下限设置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.Count1 = new AntdUI.Label();
+            this.Count2 = new AntdUI.Label();
+            this.Count3 = new AntdUI.Label();
+            this.映射配置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.uiSwitch1 = new Sunny.UI.UISwitch();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox23)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox20)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox16)).BeginInit();
@@ -590,15 +595,15 @@
             this.pictureBox1.TabIndex = 12;
             this.pictureBox1.TabStop = false;
             // 
-            // pictureBox5
+            // valve3
             // 
-            this.pictureBox5.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox5.Location = new System.Drawing.Point(1253, 442);
-            this.pictureBox5.Name = "pictureBox5";
-            this.pictureBox5.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox5.TabIndex = 8;
-            this.pictureBox5.TabStop = false;
+            this.valve3.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve3.Location = new System.Drawing.Point(1253, 442);
+            this.valve3.Name = "valve3";
+            this.valve3.Size = new System.Drawing.Size(106, 54);
+            this.valve3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve3.TabIndex = 8;
+            this.valve3.TabStop = false;
             // 
             // pictureBox13
             // 
@@ -610,25 +615,25 @@
             this.pictureBox13.TabIndex = 9;
             this.pictureBox13.TabStop = false;
             // 
-            // pictureBox4
+            // valve2
             // 
-            this.pictureBox4.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox4.Location = new System.Drawing.Point(755, 442);
-            this.pictureBox4.Name = "pictureBox4";
-            this.pictureBox4.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox4.TabIndex = 10;
-            this.pictureBox4.TabStop = false;
+            this.valve2.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve2.Location = new System.Drawing.Point(755, 442);
+            this.valve2.Name = "valve2";
+            this.valve2.Size = new System.Drawing.Size(106, 54);
+            this.valve2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve2.TabIndex = 10;
+            this.valve2.TabStop = false;
             // 
-            // pictureBox3
+            // valve1
             // 
-            this.pictureBox3.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox3.Location = new System.Drawing.Point(231, 429);
-            this.pictureBox3.Name = "pictureBox3";
-            this.pictureBox3.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox3.TabIndex = 11;
-            this.pictureBox3.TabStop = false;
+            this.valve1.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve1.Location = new System.Drawing.Point(231, 429);
+            this.valve1.Name = "valve1";
+            this.valve1.Size = new System.Drawing.Size(106, 54);
+            this.valve1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve1.TabIndex = 11;
+            this.valve1.TabStop = false;
             // 
             // pictureBox12
             // 
@@ -824,9 +829,10 @@
             // 
             this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.上下限设置ToolStripMenuItem});
+            this.上下限设置ToolStripMenuItem,
+            this.映射配置ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(211, 56);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(154, 52);
             // 
             // 上下限设置ToolStripMenuItem
             // 
@@ -835,10 +841,62 @@
             this.上下限设置ToolStripMenuItem.Text = "上下限设置";
             this.上下限设置ToolStripMenuItem.Click += new System.EventHandler(this.上下限设置ToolStripMenuItem_Click);
             // 
+            // Count1
+            // 
+            this.Count1.Location = new System.Drawing.Point(275, 739);
+            this.Count1.Name = "Count1";
+            this.Count1.Size = new System.Drawing.Size(72, 33);
+            this.Count1.Suffix = "只";
+            this.Count1.TabIndex = 29;
+            this.Count1.Text = "0";
+            this.Count1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // Count2
+            // 
+            this.Count2.Location = new System.Drawing.Point(755, 742);
+            this.Count2.Name = "Count2";
+            this.Count2.Size = new System.Drawing.Size(72, 33);
+            this.Count2.Suffix = "只";
+            this.Count2.TabIndex = 29;
+            this.Count2.Text = "0";
+            this.Count2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            // 
+            // Count3
+            // 
+            this.Count3.Location = new System.Drawing.Point(1223, 742);
+            this.Count3.Name = "Count3";
+            this.Count3.Size = new System.Drawing.Size(72, 33);
+            this.Count3.Suffix = "只";
+            this.Count3.TabIndex = 29;
+            this.Count3.Text = "0";
+            this.Count3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.Count3.Click += new System.EventHandler(this.Count3_Click);
+            // 
+            // 映射配置ToolStripMenuItem
+            // 
+            this.映射配置ToolStripMenuItem.Name = "映射配置ToolStripMenuItem";
+            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.映射配置ToolStripMenuItem.Text = "映射配置";
+            this.映射配置ToolStripMenuItem.Click += new System.EventHandler(this.映射配置ToolStripMenuItem_Click);
+            // 
+            // uiSwitch1
+            // 
+            this.uiSwitch1.ActiveText = "自动";
+            this.uiSwitch1.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSwitch1.InActiveText = "手动";
+            this.uiSwitch1.Location = new System.Drawing.Point(529, 40);
+            this.uiSwitch1.MinimumSize = new System.Drawing.Size(1, 1);
+            this.uiSwitch1.Name = "uiSwitch1";
+            this.uiSwitch1.Size = new System.Drawing.Size(161, 40);
+            this.uiSwitch1.TabIndex = 62;
+            this.uiSwitch1.Text = "uiSwitch1";
+            this.uiSwitch1.ValueChanged += new Sunny.UI.UISwitch.OnValueChanged(this.uiSwitch1_ValueChanged);
+            // 
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.ClientSize = new System.Drawing.Size(1636, 902);
+            this.Controls.Add(this.uiSwitch1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button5);
             this.Controls.Add(this.button6);
@@ -878,6 +936,9 @@
             this.Controls.Add(this.EnviromentlightTb);
             this.Controls.Add(this.SoilHumTb);
             this.Controls.Add(this.EnviromentTemTB);
+            this.Controls.Add(this.Count3);
+            this.Controls.Add(this.Count2);
+            this.Controls.Add(this.Count1);
             this.Controls.Add(this.SoilTemTB);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label4);
@@ -890,10 +951,10 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox23);
             this.Controls.Add(this.pictureBox1);
-            this.Controls.Add(this.pictureBox5);
+            this.Controls.Add(this.valve3);
             this.Controls.Add(this.pictureBox13);
-            this.Controls.Add(this.pictureBox4);
-            this.Controls.Add(this.pictureBox3);
+            this.Controls.Add(this.valve2);
+            this.Controls.Add(this.valve1);
             this.Controls.Add(this.pictureBox12);
             this.Controls.Add(this.pictureBox20);
             this.Controls.Add(this.pictureBox16);
@@ -908,15 +969,16 @@
             this.Name = "FormCombined";
             this.Text = "FormCombined";
             this.Initialize += new System.EventHandler(this.FormCombined_Initialize);
+            this.Load += new System.EventHandler(this.FormCombined_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox23)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox4)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox20)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox16)).EndInit();
@@ -978,10 +1040,10 @@
         private System.Windows.Forms.PictureBox pictureBox2;
         private System.Windows.Forms.PictureBox pictureBox23;
         private System.Windows.Forms.PictureBox pictureBox1;
-        private System.Windows.Forms.PictureBox pictureBox5;
+        private System.Windows.Forms.PictureBox valve3;
         private System.Windows.Forms.PictureBox pictureBox13;
-        private System.Windows.Forms.PictureBox pictureBox4;
-        private System.Windows.Forms.PictureBox pictureBox3;
+        private System.Windows.Forms.PictureBox valve2;
+        private System.Windows.Forms.PictureBox valve1;
         private System.Windows.Forms.PictureBox pictureBox12;
         private System.Windows.Forms.PictureBox pictureBox20;
         private System.Windows.Forms.PictureBox pictureBox16;
@@ -1006,5 +1068,10 @@
         private AntdUI.Label label21;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.ToolStripMenuItem 上下限设置ToolStripMenuItem;
+        private AntdUI.Label Count1;
+        private AntdUI.Label Count2;
+        private AntdUI.Label Count3;
+        private System.Windows.Forms.ToolStripMenuItem 映射配置ToolStripMenuItem;
+        private Sunny.UI.UISwitch uiSwitch1;
     }
 }
