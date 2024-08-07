@@ -12,7 +12,7 @@ namespace smartOrchard_view.Properties {
     
     
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "17.10.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("Microsoft.VisualStudio.Editors.SettingsDesigner.SettingsSingleFileGenerator", "17.9.0.0")]
     internal sealed partial class Settings : global::System.Configuration.ApplicationSettingsBase {
         
         private static Settings defaultInstance = ((Settings)(global::System.Configuration.ApplicationSettingsBase.Synchronized(new Settings())));
@@ -25,13 +25,37 @@ namespace smartOrchard_view.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("")]
-        public string OPC {
+        [global::System.Configuration.DefaultSettingValueAttribute("127.0.0.1")]
+        public string OPC_HOST {
             get {
-                return ((string)(this["OPC"]));
+                return ((string)(this["OPC_HOST"]));
             }
             set {
-                this["OPC"] = value;
+                this["OPC_HOST"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string OPC_PROGID {
+            get {
+                return ((string)(this["OPC_PROGID"]));
+            }
+            set {
+                this["OPC_PROGID"] = value;
+            }
+        }
+        
+        [global::System.Configuration.UserScopedSettingAttribute()]
+        [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
+        [global::System.Configuration.DefaultSettingValueAttribute("")]
+        public string OPC_TAGS {
+            get {
+                return ((string)(this["OPC_TAGS"]));
+            }
+            set {
+                this["OPC_TAGS"] = value;
             }
         }
     }

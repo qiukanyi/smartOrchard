@@ -2,7 +2,13 @@
 <SettingsFile xmlns="http://schemas.microsoft.com/VisualStudio/2004/01/settings" CurrentProfile="(Default)" GeneratedClassNamespace="smartOrchard_view.Properties" GeneratedClassName="Settings">
   <Profiles />
   <Settings>
-    <Setting Name="OPC" Type="System.String" Scope="User">
+    <Setting Name="OPC_HOST" Type="System.String" Scope="User">
+      <Value Profile="(Default)">127.0.0.1</Value>
+    </Setting>
+    <Setting Name="OPC_PROGID" Type="System.String" Scope="User">
+      <Value Profile="(Default)" />
+    </Setting>
+    <Setting Name="OPC_TAGS" Type="System.String" Scope="User">
       <Value Profile="(Default)" />
     </Setting>
   </Settings>
