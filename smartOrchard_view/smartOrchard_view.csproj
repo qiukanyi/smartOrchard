@@ -178,6 +178,10 @@
     </Compile>
     <Compile Include="LabelExtension.cs" />
     <Compile Include="MessageExtension.cs" />
+    <Compile Include="Models\AbstractSwitch.cs" />
+    <Compile Include="Models\Environment.cs" />
+    <Compile Include="Models\Lamp.cs" />
+    <Compile Include="Models\Valve.cs" />
     <Compile Include="OpcHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -378,9 +382,7 @@
   <ItemGroup>
     <None Include="Resources\Resources.bmp" />
   </ItemGroup>
-  <ItemGroup>
-    <Folder Include="Models\" />
-  </ItemGroup>
+  <ItemGroup />
   <ItemGroup>
     <None Include="Resources\叠片过滤器.png" />
     <None Include="Resources\控制中心.png" />
