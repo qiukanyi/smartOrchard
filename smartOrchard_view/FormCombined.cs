@@ -22,5 +22,10 @@ namespace smartOrchard_view
         {
 
         }
+
+        private void EnviromentlightTb_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }
