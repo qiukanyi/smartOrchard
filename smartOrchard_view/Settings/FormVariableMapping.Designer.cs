@@ -31,16 +31,20 @@
             this.nameTb = new AntdUI.Input();
             this.codeTb = new AntdUI.Input();
             this.label1 = new AntdUI.Label();
-            this.radio1 = new AntdUI.Radio();
-            this.radio2 = new AntdUI.Radio();
+            this.registerRb = new AntdUI.Radio();
+            this.coliRb = new AntdUI.Radio();
             this.panel1 = new AntdUI.Panel();
-            this.tagNameSelect = new AntdUI.Select();
             this.panel2 = new AntdUI.Panel();
-            this.select1 = new AntdUI.Select();
-            this.select2 = new AntdUI.Select();
-            this.select3 = new AntdUI.Select();
+            this.statusSelect = new AntdUI.Select();
+            this.offSelect = new AntdUI.Select();
+            this.onSelect = new AntdUI.Select();
+            this.tagNameSelect = new AntdUI.Select();
+            this.button1 = new AntdUI.Button();
+            this.button2 = new AntdUI.Button();
+            this.panel3 = new AntdUI.Panel();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
+            this.panel3.SuspendLayout();
             this.SuspendLayout();
             // 
             // nameTb
@@ -67,94 +71,127 @@
             this.label1.TabIndex = 1;
             this.label1.Text = "变量类型：";
             // 
-            // radio1
+            // registerRb
             // 
-            this.radio1.AutoCheck = true;
-            this.radio1.Location = new System.Drawing.Point(129, 6);
-            this.radio1.Name = "radio1";
-            this.radio1.Size = new System.Drawing.Size(117, 48);
-            this.radio1.TabIndex = 2;
-            this.radio1.Text = "寄存器";
+            this.registerRb.AutoCheck = true;
+            this.registerRb.Location = new System.Drawing.Point(129, 6);
+            this.registerRb.Name = "registerRb";
+            this.registerRb.Size = new System.Drawing.Size(117, 48);
+            this.registerRb.TabIndex = 2;
+            this.registerRb.Text = "寄存器";
+            this.registerRb.CheckedChanged += new AntdUI.BoolEventHandler(this.registerRb_CheckedChanged);
             // 
-            // radio2
+            // coliRb
             // 
-            this.radio2.AutoCheck = true;
-            this.radio2.Location = new System.Drawing.Point(281, 6);
-            this.radio2.Name = "radio2";
-            this.radio2.Size = new System.Drawing.Size(108, 48);
-            this.radio2.TabIndex = 2;
-            this.radio2.Text = "线圈";
+            this.coliRb.AutoCheck = true;
+            this.coliRb.Location = new System.Drawing.Point(281, 6);
+            this.coliRb.Name = "coliRb";
+            this.coliRb.Size = new System.Drawing.Size(108, 48);
+            this.coliRb.TabIndex = 2;
+            this.coliRb.Text = "线圈";
+            this.coliRb.CheckedChanged += new AntdUI.BoolEventHandler(this.coliRb_CheckedChanged);
             // 
             // panel1
             // 
             this.panel1.Controls.Add(this.label1);
-            this.panel1.Controls.Add(this.radio2);
-            this.panel1.Controls.Add(this.radio1);
+            this.panel1.Controls.Add(this.coliRb);
+            this.panel1.Controls.Add(this.registerRb);
             this.panel1.Location = new System.Drawing.Point(3, 171);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(415, 57);
+            this.panel1.Size = new System.Drawing.Size(415, 48);
             this.panel1.TabIndex = 3;
             this.panel1.Text = "panel1";
             // 
-            // tagNameSelect
-            // 
-            this.tagNameSelect.Location = new System.Drawing.Point(3, 234);
-            this.tagNameSelect.Name = "tagNameSelect";
-            this.tagNameSelect.PrefixText = "开启标记：";
-            this.tagNameSelect.Size = new System.Drawing.Size(415, 62);
-            this.tagNameSelect.TabIndex = 4;
-            // 
             // panel2
             // 
-            this.panel2.Controls.Add(this.select3);
-            this.panel2.Controls.Add(this.select2);
-            this.panel2.Controls.Add(this.select1);
-            this.panel2.Location = new System.Drawing.Point(0, 213);
+            this.panel2.Controls.Add(this.statusSelect);
+            this.panel2.Controls.Add(this.onSelect);
+            this.panel2.Controls.Add(this.offSelect);
+            this.panel2.Location = new System.Drawing.Point(5, 239);
             this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(415, 225);
+            this.panel2.Size = new System.Drawing.Size(410, 200);
             this.panel2.TabIndex = 3;
             this.panel2.Text = "panel1";
             // 
-            // select1
+            // statusSelect
             // 
-            this.select1.Location = new System.Drawing.Point(0, 20);
-            this.select1.Name = "select1";
-            this.select1.PrefixText = "标记名称：";
-            this.select1.Size = new System.Drawing.Size(415, 62);
-            this.select1.TabIndex = 4;
+            this.statusSelect.Location = new System.Drawing.Point(4, 139);
+            this.statusSelect.Name = "statusSelect";
+            this.statusSelect.PrefixText = "状态标记：";
+            this.statusSelect.Size = new System.Drawing.Size(401, 62);
+            this.statusSelect.TabIndex = 4;
             // 
-            // select2
+            // offSelect
             // 
-            this.select2.Location = new System.Drawing.Point(3, 88);
-            this.select2.Name = "select2";
-            this.select2.PrefixText = "关闭标记：";
-            this.select2.Size = new System.Drawing.Size(415, 62);
-            this.select2.TabIndex = 4;
+            this.offSelect.Location = new System.Drawing.Point(4, 71);
+            this.offSelect.Name = "offSelect";
+            this.offSelect.PrefixText = "关闭标记：";
+            this.offSelect.Size = new System.Drawing.Size(401, 62);
+            this.offSelect.TabIndex = 4;
             // 
-            // select3
+            // onSelect
             // 
-            this.select3.Location = new System.Drawing.Point(3, 156);
-            this.select3.Name = "select3";
-            this.select3.PrefixText = "状态标记：";
-            this.select3.Size = new System.Drawing.Size(415, 62);
-            this.select3.TabIndex = 4;
+            this.onSelect.Location = new System.Drawing.Point(1, 3);
+            this.onSelect.Name = "onSelect";
+            this.onSelect.PrefixText = "开启标记：";
+            this.onSelect.Size = new System.Drawing.Size(404, 62);
+            this.onSelect.TabIndex = 4;
+            // 
+            // tagNameSelect
+            // 
+            this.tagNameSelect.Location = new System.Drawing.Point(0, 5);
+            this.tagNameSelect.Name = "tagNameSelect";
+            this.tagNameSelect.PrefixText = "标记名称：";
+            this.tagNameSelect.Size = new System.Drawing.Size(379, 62);
+            this.tagNameSelect.TabIndex = 4;
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(63, 445);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(120, 56);
+            this.button1.TabIndex = 5;
+            this.button1.Text = "取消";
+            this.button1.Type = AntdUI.TTypeMini.Error;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(232, 445);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(120, 56);
+            this.button2.TabIndex = 5;
+            this.button2.Text = "保存";
+            this.button2.Type = AntdUI.TTypeMini.Primary;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
+            // 
+            // panel3
+            // 
+            this.panel3.Controls.Add(this.tagNameSelect);
+            this.panel3.Location = new System.Drawing.Point(6, 234);
+            this.panel3.Name = "panel3";
+            this.panel3.Size = new System.Drawing.Size(412, 205);
+            this.panel3.TabIndex = 6;
+            this.panel3.Text = "panel3";
             // 
             // FormVariableMapping
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
-            this.ClientSize = new System.Drawing.Size(421, 501);
-            this.Controls.Add(this.tagNameSelect);
+            this.ClientSize = new System.Drawing.Size(421, 522);
+            this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.button1);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.codeTb);
             this.Controls.Add(this.nameTb);
             this.Name = "FormVariableMapping";
             this.Text = "变量映射设置";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 417, 459);
-            this.Load += new System.EventHandler(this.FormVariableMapping_Load);
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
+            this.panel3.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -164,13 +201,16 @@
         private AntdUI.Input nameTb;
         private AntdUI.Input codeTb;
         private AntdUI.Label label1;
-        private AntdUI.Radio radio1;
-        private AntdUI.Radio radio2;
+        private AntdUI.Radio registerRb;
+        private AntdUI.Radio coliRb;
         private AntdUI.Panel panel1;
-        private AntdUI.Select tagNameSelect;
+        private AntdUI.Select onSelect;
         private AntdUI.Panel panel2;
-        private AntdUI.Select select3;
-        private AntdUI.Select select2;
-        private AntdUI.Select select1;
+        private AntdUI.Select statusSelect;
+        private AntdUI.Select offSelect;
+        private AntdUI.Select tagNameSelect;
+        private AntdUI.Button button1;
+        private AntdUI.Button button2;
+        private AntdUI.Panel panel3;
     }
 }
