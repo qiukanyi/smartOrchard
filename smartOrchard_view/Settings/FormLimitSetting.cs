@@ -1,4 +1,6 @@
-﻿using Sunny.UI;
+﻿using smartOrchard_BLL;
+using smartOrchard_Model;
+using Sunny.UI;
 using System;
 using System.Collections.Generic;
 using System.ComponentModel;
@@ -13,6 +15,10 @@ namespace smartOrchard_view.Settings
 {
     public partial class FormLimitSetting : UIForm
     {
+        private  VariableInfoBll _variableInfoBll = new ();
+
+        private VariableInfo _variableInfo;
+
         public FormLimitSetting()
         {
             InitializeComponent();
@@ -20,7 +26,37 @@ namespace smartOrchard_view.Settings
 
         private void FormLimitSetting_Load(object sender, EventArgs e)
         {
+            this.ListenerParameter("variable", variable =>
+            {
+                if (variable is VariableInfo vi)
+                {
+                    highLimitTb.Value = (decimal)(vi.HighLimit ?? 0);
+                    lowLimitTb.Value = (decimal)(vi.LowLimit ?? 0);
+                    highHightLimitTb.Value = (decimal)(vi.HighHighLimit ?? 0);
+                    lowLowLimitTb.Value = (decimal)(vi.LowLowLimit ?? 0);
+                    _variableInfo = vi;
+                }
+                return null;
+            });
+        }
 
+        private void button1_Click(object sender, EventArgs e)
+        {
+            if (DialogResult.Yes == MessageBox.Show("是否退出,未保存的内容将丢失!", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning))
+            {
+                Application.Exit();
+            }
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+            _variableInfo.HighLimit = (float)highLimitTb.Value;
+            _variableInfo.LowLimit = (float)lowLimitTb.Value;
+            _variableInfo.HighHighLimit = (float)highHightLimitTb.Value;
+            _variableInfo.LowLowLimit = (float)lowLowLimitTb.Value;
+            _variableInfoBll.Save(_variableInfo);
+            MessageBox.Show("保存成功", "温馨提示", MessageBoxButtons.OK, MessageBoxIcon.Information);
+            this.Close();
         }
     }
 }

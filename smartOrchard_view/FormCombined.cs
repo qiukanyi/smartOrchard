@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using smartOrchard_view.Models;
+using smartOrchard_view.Properties;
 using Sunny.UI;
 
 namespace smartOrchard_view
@@ -26,6 +28,30 @@ namespace smartOrchard_view
         private void EnviromentlightTb_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void Count3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void FormCombined_Load(object sender, EventArgs e)
+        {
+            //初始化开关
+            CombinedContext.InitValve(
+                new Models.Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
+                new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
+                new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭)
+                );
+            //初始化环境信息
+            CombinedContext.InitEnvironment(new EnvironmentInfo(EnviromentTemTB,EnviromentlightTb,EnviromentHumTB,SoilHumTb,SoilTemTB));
+            //初始化虫情灯
+            CombinedContext.InitLamp(
+                new Lamp(1,Count1),
+                new Lamp(2,Count2),
+                new Lamp(3,Count3)
+                );
+            CombinedContext.Subscribe();
         }
     }
 }
