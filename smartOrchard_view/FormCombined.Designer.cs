@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.ucConduit12 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit20 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit1 = new HZH_Controls.Controls.UCConduit();
@@ -94,6 +95,8 @@
             this.button4 = new AntdUI.Button();
             this.button5 = new AntdUI.Button();
             this.button6 = new AntdUI.Button();
+            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.上下限设置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -114,6 +117,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox18)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).BeginInit();
+            this.contextMenuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // ucConduit12
@@ -816,6 +820,21 @@
             this.button6.Text = "开启";
             this.button6.Type = AntdUI.TTypeMini.Success;
             // 
+            // contextMenuStrip1
+            // 
+            this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.上下限设置ToolStripMenuItem});
+            this.contextMenuStrip1.Name = "contextMenuStrip1";
+            this.contextMenuStrip1.Size = new System.Drawing.Size(211, 56);
+            // 
+            // 上下限设置ToolStripMenuItem
+            // 
+            this.上下限设置ToolStripMenuItem.Name = "上下限设置ToolStripMenuItem";
+            this.上下限设置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.上下限设置ToolStripMenuItem.Text = "上下限设置";
+            this.上下限设置ToolStripMenuItem.Click += new System.EventHandler(this.上下限设置ToolStripMenuItem_Click);
+            // 
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -909,6 +928,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox18)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).EndInit();
+            this.contextMenuStrip1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -984,5 +1004,7 @@
         private AntdUI.Label label14;
         private AntdUI.Label label19;
         private AntdUI.Label label21;
+        private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
+        private System.Windows.Forms.ToolStripMenuItem 上下限设置ToolStripMenuItem;
     }
 }

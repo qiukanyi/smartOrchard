@@ -7,6 +7,8 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using smartOrchard_BLL;
+using smartOrchard_view.Settings;
 using Sunny.UI;
 
 namespace smartOrchard_view
@@ -26,6 +28,15 @@ namespace smartOrchard_view
         private void EnviromentlightTb_Click(object sender, EventArgs e)
         {
 
+        }
+
+        private void 上下限设置ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var code = $"{contextMenuStrip1.SourceControl.Tag}";
+            var variableInfoBll = new VariableInfoBll();
+            var variableInfo = variableInfoBll.Get(code);
+            var form = WindowManager.Show(nameof(FormLimitSetting));
+            form.SetParameter("variable", variableInfo);
         }
     }
 }
