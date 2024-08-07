@@ -289,7 +289,7 @@ namespace smartOrchard_view
             InitWindowManager();
             //InitVariable();
             //InitVariableHistory();
-            //InitOpc()
+            InitOpc();
             InitWindowManager();
             //CreatDB();
             Application.EnableVisualStyles();
