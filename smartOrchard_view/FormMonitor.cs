@@ -1,4 +1,5 @@
-﻿using OpcDemo;
+﻿using GodSharp.Opc.Da;
+using OpcDemo;
 using smartOrchard_BLL;
 using smartOrchard_Model;
 using Sunny.UI;
@@ -11,6 +12,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using System.Windows.Forms.DataVisualization.Charting;
 
 namespace smartOrchard_view
 {
@@ -27,30 +29,82 @@ namespace smartOrchard_view
             VariableInfoBll vtb = new();
             var mappings = vtmb.FindAll();
             flowPanel1.Controls.Clear();
-            foreach (var VariableTagsMapping in mappings)
+            foreach (var variableTagsMapping in mappings)
             {
-                if (VariableTagsMapping.TagId?.Any() ?? false)
+                if (variableTagsMapping.TagId?.Any() ?? false)
                 {
-                    var propertyItem = OpcHelper.Properties[VariableTagsMapping.TagId];
-                    if (propertyItem.IsSubscribed && VariableTagsMapping.TagType == TagType.REGISTER)//是否订阅了
+                    var propertyItem = OpcHelper.Properties[variableTagsMapping.TagId];
+                    if (propertyItem.IsSubscribed && variableTagsMapping.TagType == TagType.REGISTER)
                     {
-                        var variableInfo = vtb.Get(VariableTagsMapping.VariableCode);
+                        var variableInfo = vtb.Get(variableTagsMapping.VariableCode);
                         var cb = new CheckBox()
                         {
-                            Text = variableInfo.Name
+                            Text = variableInfo.Name,
+                            Tag = propertyItem,
+                            Width = flowPanel1.Width - 10
                         };
-                        cb.CheckedChanged += CbOnChekedChanged;
+                        cb.CheckedChanged += CbOnCheckedChanged;
                         flowPanel1.Controls.Add(cb);
                     }
-
                 }
-                flowPanel1.Refresh();
             }
+
+            flowPanel1.Refresh();
+
+            chart1.ChartAreas[0].AxisX.LabelStyle.Format = "yyyy-MM-dd HH:mm:ss";
+            chart1.Series.Clear();
+            _series.Clear();
         }
 
-        void CbOnChekedChanged(object sender, EventArgs eventArgs)
+        private void OnValueChangedHandler(TagValue oldValue, TagValue newValue)
         {
+            this.Invoke(() =>
+            {
+                var itemName = newValue.ItemName;
+                if (_series.TryGetValue(itemName, out var series))
+                {
+                    series.XValueType = ChartValueType.DateTime;
+                    series.Points.AddXY(newValue.Timestamp ?? DateTime.Now, newValue.Value);
+                }
+            });
+        }
 
+        private Dictionary<string, Series> _series = new();
+
+        void CbOnCheckedChanged(object o, EventArgs eventArgs)
+        {
+            if (o is CheckBox cb)
+            {
+                if (cb.Checked)
+                {
+                    if (cb.Tag is PropertyItem propertyItem)
+                    {
+                        _series[propertyItem.ItemName] = new Series(cb.Text)
+                        {
+                            ChartType = SeriesChartType.FastLine,
+                            Tag = cb.Tag
+                        };
+                        chart1.Series.Add(_series[propertyItem.ItemName]);
+                        propertyItem.OnValueChange += OnValueChangedHandler;
+                    }
+                }
+                else
+                {
+                    var indexOf = chart1.Series.IndexOf(cb.Text);
+                    if (indexOf >= 0)
+                    {
+                        if (chart1.Series[indexOf].Tag is PropertyItem item)
+                        {
+                            item.OnValueChange -= OnValueChangedHandler;
+                        }
+                        chart1.Series.RemoveAt(indexOf);
+                    }
+                }
+            }
+            else
+            {
+
+            }
         }
     }
 }
