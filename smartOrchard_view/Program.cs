@@ -38,7 +38,7 @@ namespace smartOrchard_view
         }
 
         /// <summary>
-        /// 数据库
+        /// 初始化数据库
         /// </summary>
         /// 主要功能：
         //从配置中获取数据库名称。
@@ -70,8 +70,8 @@ namespace smartOrchard_view
                 // 使用文件流创建数据库文件，并写入初始化数据
                 using (FileStream fs = new FileStream(path, FileMode.Create))
                 {
-                    //fs.Write(Resources., 0, Resources.igss.Length);//这个地方记得加点东西--到时候应该会自动生成那个资源文件，生成之后再解开注释，没有就自己加
-                   // fs.Flush(true);
+                    fs.Write(Resources.ssql, 0, Resources.ssql.Length);//这个地方记得加点东西--到时候应该会自动生成那个资源文件，生成之后再解开注释，没有就自己加
+                   fs.Flush(true);
                 }
             }
 
@@ -285,7 +285,7 @@ namespace smartOrchard_view
         {
 
             //自己写了哪个方法，自己解封
-            //InitDataBase();
+            InitDataBase();
             InitWindowManager();
             //InitVariable();
             //InitVariableHistory();
