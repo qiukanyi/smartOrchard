@@ -242,7 +242,6 @@
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
     <None Include="Resources\ssql.db" />
-    <None Include="ssql.db" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
