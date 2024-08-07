@@ -225,8 +225,8 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
-    <EmbeddedResource Include="Settings\FormOpcSetting.resx">
-      <DependentUpon>FormOpcSetting.cs</DependentUpon>
+    <EmbeddedResource Include="Settings\FormLimitSetting.resx">
+      <DependentUpon>FormLimitSetting.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormVariableMapping.resx">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
@@ -241,6 +241,7 @@
       <DependentUpon>Settings.settings</DependentUpon>
       <DesignTimeSharedInput>True</DesignTimeSharedInput>
     </Compile>
+    <None Include="Resources\ssql.db" />
     <None Include="ssql.db" />
   </ItemGroup>
   <ItemGroup>
