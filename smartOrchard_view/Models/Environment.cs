@@ -6,7 +6,7 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace smartOrchard_view.Models;
-public class Environment(Label EnviromentHumTB,Label EnviromentlightTb,Label EnviromentTemTB,Label SoilHumTb,Label SoilTemTB)
+public class EnvironmentInfo(Label EnviromentHumTB,Label EnviromentlightTb,Label EnviromentTemTB,Label SoilHumTb,Label SoilTemTB)
 {
     private Label _EnviromentHumTB=EnviromentHumTB;
     private Label _EnviromentlightTb= EnviromentlightTb;
