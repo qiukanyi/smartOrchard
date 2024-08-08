@@ -53,7 +53,6 @@
             this.input1.Location = new System.Drawing.Point(10, 24);
             this.input1.Name = "input1";
             this.input1.PlaceholderText = "请输入IP地址";
-            //this.input1.PrefixSvg = resources.GetString("input1.PrefixSvg");
             this.input1.Size = new System.Drawing.Size(298, 60);
             this.input1.SuffixSvg = "";
             this.input1.TabIndex = 0;
@@ -80,7 +79,7 @@
             this.button2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button2.Enabled = false;
             this.button2.IconRatio = 1.5F;
-           // this.button2.ImageSvg = resources.GetString("button2.ImageSvg");
+            this.button2.ImageSvg = resources.GetString("button2.ImageSvg");
             this.button2.Location = new System.Drawing.Point(699, 24);
             this.button2.Name = "button2";
             this.button2.Shape = AntdUI.TShape.Round;
@@ -100,14 +99,13 @@
             this.progIdSelect.Location = new System.Drawing.Point(360, 24);
             this.progIdSelect.Name = "progIdSelect";
             this.progIdSelect.PlaceholderText = "请选择服务";
-           // this.progIdSelect.PrefixSvg = resources.GetString("progIdSelect.PrefixSvg");
             this.progIdSelect.Size = new System.Drawing.Size(333, 60);
             this.progIdSelect.TabIndex = 3;
             // 
             // button1
             // 
             this.button1.IconRatio = 1.5F;
-            //this.button1.ImageSvg = resources.GetString("button1.ImageSvg");
+            this.button1.ImageSvg = resources.GetString("button1.ImageSvg");
             this.button1.Location = new System.Drawing.Point(314, 24);
             this.button1.Name = "button1";
             this.button1.Shape = AntdUI.TShape.Circle;
