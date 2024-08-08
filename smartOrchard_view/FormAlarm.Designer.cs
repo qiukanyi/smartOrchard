@@ -109,6 +109,7 @@
             this.divider1.Size = new System.Drawing.Size(1127, 28);
             this.divider1.TabIndex = 3;
             this.divider1.Text = "历史警报";
+            this.divider1.Click += new System.EventHandler(this.divider1_Click);
             // 
             // FormAlarm
             // 
