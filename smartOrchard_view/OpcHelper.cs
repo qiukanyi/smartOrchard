@@ -201,7 +201,7 @@ public class PropertyItem
 
     private OpcAutomationClient _client;
 
-    public bool IsSubscribed { get; set; } = false;
+    public bool IsSubscribed { get; set; } = false ;
 
     public string Name => BrowseNode?.Name;
 
@@ -236,7 +236,7 @@ public class PropertyItem
 
     public List<PropertyItem> Children { get; private set; } = new();
 
-    public PropertyItem(OpcAutomationClient client, BrowseNode browseNode,bool isSubscribed = false)
+    public PropertyItem(OpcAutomationClient client, BrowseNode browseNode,bool isSubscribed = true)
     {
         this.BrowseNode = browseNode;
         this._client = client;

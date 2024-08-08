@@ -235,6 +235,9 @@
     <EmbeddedResource Include="Settings\FormLimitSetting.resx">
       <DependentUpon>FormLimitSetting.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FormOpcSetting.resx">
+      <DependentUpon>FormOpcSetting.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormVariableMapping.resx">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
     </EmbeddedResource>

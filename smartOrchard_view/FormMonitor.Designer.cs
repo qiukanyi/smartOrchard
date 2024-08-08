@@ -60,6 +60,7 @@
             this.chart1.Size = new System.Drawing.Size(477, 395);
             this.chart1.TabIndex = 2;
             this.chart1.Text = "chart1";
+            this.chart1.Click += new System.EventHandler(this.chart1_Click);
             // 
             // FormMonitor
             // 

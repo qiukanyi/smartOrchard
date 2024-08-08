@@ -43,8 +43,10 @@ namespace smartOrchard_view
                             Tag = propertyItem,
                             Width = flowPanel1.Width - 10
                         };
-                        cb.CheckedChanged += CbOnCheckedChanged;
-                        flowPanel1.Controls.Add(cb);
+                        this.Invoke (() => { cb.CheckedChanged += CbOnCheckedChanged;
+                            flowPanel1.Controls.Add(cb);
+                        });
+                       
                     }
                 }
             }
@@ -52,8 +54,8 @@ namespace smartOrchard_view
             flowPanel1.Refresh();
 
             chart1.ChartAreas[0].AxisX.LabelStyle.Format = "yyyy-MM-dd HH:mm:ss";
-            chart1.Series.Clear();
-            _series.Clear();
+           chart1.Series.Clear();
+           _series.Clear();
         }
 
         private void OnValueChangedHandler(TagValue oldValue, TagValue newValue)
@@ -65,7 +67,7 @@ namespace smartOrchard_view
                 {
                     series.XValueType = ChartValueType.DateTime;
                     series.Points.AddXY(newValue.Timestamp ?? DateTime.Now, newValue.Value);
-                }
+               }
             });
         }
 
@@ -106,6 +108,11 @@ namespace smartOrchard_view
             {
 
             }
+        }
+
+        private void chart1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
