@@ -288,22 +288,12 @@ namespace smartOrchard_view
             InitDataBase();
             InitWindowManager();
             InitVariable();
-            //InitVariableHistory();
+            InitVariableHistory();
             InitOpc();
-            //InitWindowManager();
-            //CreatDB();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             Application.Run(new FormLogin());
         }
 
-        /*static void InitWindowManager()
-        {
-            WindowManager.RegisterWindow(nameof(FormLogin), () => new FormLogin());
-            WindowManager.RegisterWindow(nameof(FormMain), () => new FormMain());
-            WindowManager.RegisterWindow(nameof(FormVariableMapping), () => new FormVariableMapping());
-            WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
-            WindowManager.RegisterWindow(nameof(FormOpcSetting), () => new FormOpcSetting());
-        }*/
     }
 }

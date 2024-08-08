@@ -470,14 +470,14 @@
             // 上下限设置ToolStripMenuItem
             // 
             this.上下限设置ToolStripMenuItem.Name = "上下限设置ToolStripMenuItem";
-            this.上下限设置ToolStripMenuItem.Size = new System.Drawing.Size(153, 24);
+            this.上下限设置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
             this.上下限设置ToolStripMenuItem.Text = "上下限设置";
             this.上下限设置ToolStripMenuItem.Click += new System.EventHandler(this.上下限设置ToolStripMenuItem_Click);
             // 
             // 映射配置ToolStripMenuItem
             // 
             this.映射配置ToolStripMenuItem.Name = "映射配置ToolStripMenuItem";
-            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(153, 24);
+            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
             this.映射配置ToolStripMenuItem.Text = "映射配置";
             this.映射配置ToolStripMenuItem.Click += new System.EventHandler(this.映射配置ToolStripMenuItem_Click);
             // 
@@ -658,6 +658,7 @@
             this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox13.TabIndex = 9;
             this.pictureBox13.TabStop = false;
+            this.pictureBox13.Tag = "SFF";
             // 
             // valve2
             // 

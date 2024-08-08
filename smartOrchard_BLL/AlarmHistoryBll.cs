@@ -17,10 +17,10 @@ namespace smartOrchard_BLL
             return _dal.Save(alarmHistory);
         }
 
-        /*  public List<AlarmHistory> GetAlarmHistory()
-          {
-              return _dal.GetAlarmHistory();
-          }
-      }*/
+        public List<AlarmHistory> GetAlarmHistory()
+        {
+            return _dal.GetAlarmHistory();
+        }
     }
 }
+
