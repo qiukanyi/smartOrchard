@@ -187,7 +187,7 @@ namespace smartOrchard_view.Settings
                         TagName = tagNameSelect.SelectedValue.ToString(),
                         VariableCode = variableCode,
                         TagType = TagType.REGISTER,
-                    });
+                    }); 
                 }
             }
             else

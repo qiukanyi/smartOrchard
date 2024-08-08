@@ -52,7 +52,7 @@ namespace smartOrchard_view
 
             //初始化开关
             CombinedContext.InitValve(
-                new Models.Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
+                new Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
                 new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭)
                 );
@@ -78,7 +78,7 @@ namespace smartOrchard_view
 
         private void uiSwitch1_ValueChanged(object sender, bool value)
         {
-            AbstractSwitch.IsAuto = value;
+            AbstractSwitch.IsAuto=value;
         }
     }
 }

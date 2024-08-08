@@ -64,16 +64,17 @@ namespace smartOrchard_view
 
         private void FormAlarm_Initialize(object sender, EventArgs e)
         {
-         /*   var alarmHistories = _bll.GetAlarmHistory();
+            var alarmHistories = _bll.GetAlarmHistory();
             alarmHistories.Reverse();
             foreach (var alarmHistory in alarmHistories)
             {
                 AddAlarm(alarmHistory);
-            }*/
+            }
         }
 
         private void FormAlarm_Load(object sender, EventArgs e)
         {
+            //注册窗口
             WindowManager.ListenerParameter("alarm", "addAlarm", param =>
             {
                 if (param is AlarmHistory history)
@@ -94,6 +95,11 @@ namespace smartOrchard_view
 
             listView1.SmallImageList = images;
             listView2.SmallImageList = images;
+        }
+
+        private void divider1_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
