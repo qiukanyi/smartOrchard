@@ -78,7 +78,7 @@ public class OpcHelper
                     if (Properties.TryGetValue(itemName, out var item))
                     {
                         item.Value = dco.Data;
-                        // item.SetValue(dco.Data);
+                        //item.SetValue(dco.Data);
                         OnDataChanged?.Invoke(item);
                     }
                 };

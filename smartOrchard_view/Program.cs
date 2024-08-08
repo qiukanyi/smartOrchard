@@ -111,8 +111,11 @@ namespace smartOrchard_view
             // 调用 Save 方法保存告警历史记录
             ahb.Save(alarmHistory);
 
-            // 将告警历史记录通过 WindowManager 设置为参数，用于在窗口间传递告警信息
-            WindowManager.SetParameter("alarm", "addAlarm", alarmHistory);
+            if (alarmHistory != null)
+            {
+                // 将告警历史记录通过 WindowManager 设置为参数，用于在窗口间传递告警信息
+                WindowManager.SetParameter("alarm", "addAlarm", alarmHistory);
+            }
         }
 
         /// <summary>
