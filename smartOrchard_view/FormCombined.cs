@@ -78,7 +78,7 @@ namespace smartOrchard_view
 
         private void uiSwitch1_ValueChanged(object sender, bool value)
         {
-            AbstractSwitch.IsAuto = value;
+            AbstractSwitch.IsAuto=value;
         }
     }
 }
