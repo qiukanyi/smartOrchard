@@ -20,7 +20,7 @@ public abstract class AbstractSwitch
     private readonly Image _OffImage;
 
     public readonly int Id;
-    public static bool IsAuto { get; set; }=false;
+    public static bool IsAuto { get; set; } = false;
 
     private readonly VariableInfoBll bll = new ();
 
@@ -50,7 +50,7 @@ public abstract class AbstractSwitch
 
     public bool IsOn
     {
-        get => _pictureBox.Image==_OnImage;
+        get => _pictureBox.Image== _OffImage;
         set
         {
             if (!IsAuto)
@@ -66,7 +66,7 @@ public abstract class AbstractSwitch
                 offPropertyItem?.Write(!value);
                 statusPropertyItem?.Write(value);
             }
-            _pictureBox.Image=value?_OnImage:_OffImage;
+            _pictureBox.Image=value? _OffImage:_OnImage ;
 
         }
     }
@@ -77,6 +77,7 @@ public abstract class AbstractSwitch
         var statusTag = variableTagsMappings.FirstOrDefault(vtm => vtm.TagType == TagType.STATUS);
         if (statusTag != null && OpcHelper.Properties.TryGetValue(statusTag.TagId ?? "", out var statusPropertyItem))
         {
+
             statusPropertyItem.OnValueChange += StatusPropertyItemOnOnValueChange;
         }
     }

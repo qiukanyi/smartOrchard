@@ -13,6 +13,8 @@ using smartOrchard_view.Models;
 using smartOrchard_view.Properties;
 using Sunny.UI;
 using HmExtension.Commons.Extensions;
+using OpcDemo;
+using System.Threading;
 
 namespace smartOrchard_view
 {
@@ -64,7 +66,8 @@ namespace smartOrchard_view
                 new Lamp(2,Count2),
                 new Lamp(3,Count3)
                 );
-            CombinedContext.Subscribe();
+            Thread.Sleep(500);
+            
         }
 
         private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
@@ -78,7 +81,12 @@ namespace smartOrchard_view
 
         private void uiSwitch1_ValueChanged(object sender, bool value)
         {
-            AbstractSwitch.IsAuto=value;
+            Task.Run(() =>
+            {
+                CombinedContext.Subscribe();
+                
+            });
+            AbstractSwitch.IsAuto = value;
         }
     }
 }
