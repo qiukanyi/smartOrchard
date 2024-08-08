@@ -133,5 +133,15 @@ namespace smartOrchard_view.Settings
                 subscribedCb.Checked = item.Checked;
             }
         }
+
+        private void subscribedCb_CheckedChanged(object sender, bool value)
+        {
+
+        }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
+        }
     }
 }

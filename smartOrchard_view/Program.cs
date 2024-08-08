@@ -78,7 +78,7 @@ namespace smartOrchard_view
             // 初始化数据库访问帮助类，指定数据库文件路径
             DalHelper.Init(path);
         }
-
+ 
 
         /// <summary>
         /// 用来注册窗口

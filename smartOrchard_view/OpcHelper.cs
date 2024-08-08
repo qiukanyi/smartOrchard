@@ -201,7 +201,7 @@ public class PropertyItem
 
     private OpcAutomationClient _client;
 
-    public bool IsSubscribed { get; set; } = false;
+    public bool IsSubscribed { get; set; } = false ;
 
     public string Name => BrowseNode?.Name;
 

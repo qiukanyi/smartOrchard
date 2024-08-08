@@ -4,7 +4,7 @@
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
- <LangVersion>latest</LangVersion>
+    <LangVersion>latest</LangVersion>
     <ProjectGuid>{A8EEB9AF-9D7B-4DD5-909C-7A793618E043}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
