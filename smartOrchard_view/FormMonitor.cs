@@ -71,6 +71,7 @@ namespace smartOrchard_view
 
         private Dictionary<string, Series> _series = new();
 
+
         void CbOnCheckedChanged(object o, EventArgs eventArgs)
         {
             if (o is CheckBox cb)
