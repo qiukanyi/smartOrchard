@@ -63,7 +63,7 @@ public abstract class AbstractSwitch
                 OpcHelper.Properties.TryGetValue(offTag?.TagId,out var offPropertyItem);
                 OpcHelper.Properties.TryGetValue(statusTag?.TagId,out var statusPropertyItem);
                 onPropertyItem?.Write(value);
-                offPropertyItem?.Write(value);
+                offPropertyItem?.Write(!value);
                 statusPropertyItem?.Write(value);
             }
             _pictureBox.Image=value?_OnImage:_OffImage;
