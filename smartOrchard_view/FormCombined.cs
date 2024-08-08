@@ -66,5 +66,19 @@ namespace smartOrchard_view
                 );
             CombinedContext.Subscribe();
         }
+
+        private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var code = $"{contextMenuStrip1.SourceControl.Tag}";
+            var variableInfoBll = new VariableInfoBll();
+            var variableInfo = variableInfoBll.Get(code);
+            var form = WindowManager.Show(nameof(FormVariableMapping));
+            form.SetParameter("variable", variableInfo);
+        }
+
+        private void uiSwitch1_ValueChanged(object sender, bool value)
+        {
+            AbstractSwitch.IsAuto=value;
+        }
     }
 }
