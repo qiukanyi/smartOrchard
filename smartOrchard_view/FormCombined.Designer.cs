@@ -658,6 +658,7 @@
             this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox13.TabIndex = 9;
             this.pictureBox13.TabStop = false;
+            this.pictureBox13.Tag = "SFF";
             // 
             // valve2
             // 

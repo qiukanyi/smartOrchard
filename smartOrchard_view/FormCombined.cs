@@ -52,7 +52,7 @@ namespace smartOrchard_view
 
             //初始化开关
             CombinedContext.InitValve(
-                new Models.Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
+                new Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
                 new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭)
                 );
