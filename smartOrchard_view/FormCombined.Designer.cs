@@ -248,6 +248,7 @@
             this.ucConduit8.Name = "ucConduit8";
             this.ucConduit8.Size = new System.Drawing.Size(1119, 12);
             this.ucConduit8.TabIndex = 48;
+            this.ucConduit8.Load += new System.EventHandler(this.ucConduit8_Load);
             // 
             // ucConduit22
             // 

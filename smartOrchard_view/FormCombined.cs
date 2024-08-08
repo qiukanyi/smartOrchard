@@ -53,5 +53,10 @@ namespace smartOrchard_view
                 );
             CombinedContext.Subscribe();
         }
+
+        private void ucConduit8_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }
