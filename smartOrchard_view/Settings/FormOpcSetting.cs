@@ -80,7 +80,7 @@ namespace smartOrchard_view.Settings
 
         private void button2_Click(object sender, EventArgs e)
         {
-            OpcHelper.Connected(Host, ProgId);
+            if(tree1.Items.Count==0) OpcHelper.Connected(Host, ProgId);
         }
 
         private void FormOpcSetting_Initialize(object sender, EventArgs e)
