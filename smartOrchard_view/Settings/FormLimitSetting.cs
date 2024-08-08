@@ -26,6 +26,7 @@ namespace smartOrchard_view.Settings
 
         private void FormLimitSetting_Load(object sender, EventArgs e)
         {
+            //监听参数
             this.ListenerParameter("variable", variable =>
             {
                 if (variable is VariableInfo vi)

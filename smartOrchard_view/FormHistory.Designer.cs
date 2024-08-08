@@ -65,6 +65,7 @@
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(48, 36);
             this.button1.TabIndex = 2;
+            this.button1.Click += new System.EventHandler(this.searchBt_Click);
             // 
             // datePickerRange1
             // 
@@ -112,7 +113,8 @@
             this.Controls.Add(this.chart1);
             this.Controls.Add(this.groupBox1);
             this.Name = "FormHistory";
-            this.Text = "FormHistory";
+            this.Text = "历史记录";
+            this.Initialize += new System.EventHandler(this.FormHistory_Initialize);
             this.groupBox1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.chart1)).EndInit();
             this.ResumeLayout(false);

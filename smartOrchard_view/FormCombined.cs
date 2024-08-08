@@ -7,9 +7,12 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using smartOrchard_BLL;
+using smartOrchard_view.Settings;
 using smartOrchard_view.Models;
 using smartOrchard_view.Properties;
 using Sunny.UI;
+using HmExtension.Commons.Extensions;
 
 namespace smartOrchard_view
 {
@@ -30,6 +33,15 @@ namespace smartOrchard_view
 
         }
 
+        private void 上下限设置ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var code = $"{contextMenuStrip1.SourceControl.Tag}";
+            var variableInfoBll = new VariableInfoBll();
+            var variableInfo = variableInfoBll.Get(code);
+            var form = WindowManager.Show(nameof(FormLimitSetting));
+            form.SetParameter("variable", variableInfo);
+        }
+
         private void Count3_Click(object sender, EventArgs e)
         {
 
@@ -37,6 +49,7 @@ namespace smartOrchard_view
 
         private void FormCombined_Load(object sender, EventArgs e)
         {
+
             //初始化开关
             CombinedContext.InitValve(
                 new Models.Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
@@ -52,6 +65,20 @@ namespace smartOrchard_view
                 new Lamp(3,Count3)
                 );
             CombinedContext.Subscribe();
+        }
+
+        private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            var code = $"{contextMenuStrip1.SourceControl.Tag}";
+            var variableInfoBll = new VariableInfoBll();
+            var variableInfo = variableInfoBll.Get(code);
+            var form = WindowManager.Show(nameof(FormVariableMapping));
+            form.SetParameter("variable", variableInfo);
+        }
+
+        private void uiSwitch1_ValueChanged(object sender, bool value)
+        {
+            AbstractSwitch.IsAuto = value;
         }
     }
 }

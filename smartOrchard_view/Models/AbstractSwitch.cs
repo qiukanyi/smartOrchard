@@ -14,11 +14,16 @@ namespace smartOrchard_view.Models;
 public abstract class AbstractSwitch
 {
     private readonly PictureBox _pictureBox;
+
     private readonly Image _OnImage;
+
     private readonly Image _OffImage;
+
     public readonly int Id;
     public static bool IsAuto { get; set; }=false;
+
     private readonly VariableInfoBll bll = new ();
+
     private readonly VariableTagsMappingDal vtmb = new ();
     protected AbstractSwitch(PictureBox picctureBox, Image onImage, Image offImage, int id )
     {
@@ -56,7 +61,7 @@ public abstract class AbstractSwitch
                 var statusTag = variableTagsMappings.FirstOrDefault(vtm=>vtm.TagType==TagType.STATUS);
                 OpcHelper.Properties.TryGetValue(onTag?.TagId,out var onPropertyItem);
                 OpcHelper.Properties.TryGetValue(offTag?.TagId,out var offPropertyItem);
-                OpcHelper.Properties.TryGetValue(statusTag.TagId,out var statusPropertyItem);
+                OpcHelper.Properties.TryGetValue(statusTag?.TagId,out var statusPropertyItem);
                 onPropertyItem?.Write(value);
                 offPropertyItem?.Write(value);
                 statusPropertyItem?.Write(value);

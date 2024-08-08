@@ -319,16 +319,17 @@ namespace smartOrchard_view.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
-        internal static System.Drawing.Bitmap GetResources()
-        {
-            object obj = ResourceManager.GetObject("Resources", resourceCulture);
-            return ((System.Drawing.Bitmap)(obj));
+        internal static System.Drawing.Bitmap MyResources {
+            get {
+                object obj = ResourceManager.GetObject("MyResources", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
@@ -386,6 +387,44 @@ namespace smartOrchard_view.Properties {
             get {
                 object obj = ResourceManager.GetObject("user", resourceCulture);
                 return ((System.Drawing.Icon)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找类似 [
+        ///    {
+        ///        &quot;name&quot;: &quot;气象站光照强度&quot;,
+        ///        &quot;code&quot;: &quot;QXZ_A_Gzqd&quot;,
+        ///        &quot;type&quot;: 0
+        ///    },
+        ///    {
+        ///        &quot;name&quot;: &quot;气象站空气温度&quot;,
+        ///        &quot;code&quot;: &quot;QXZ_A_Temp&quot;,
+        ///        &quot;type&quot;: 0
+        ///    },
+        ///    {
+        ///        &quot;name&quot;: &quot;气象站空气湿度&quot;,
+        ///        &quot;code&quot;: &quot;QXZ_A_Hum&quot;,
+        ///        &quot;type&quot;: 0
+        ///    },
+        ///    {
+        ///        &quot;name&quot;: &quot;气象站土壤温度&quot;,
+        ///        &quot;code&quot;: &quot;QXZ_E_Temp&quot;,
+        ///        &quot;type&quot;: 0
+        ///    },
+        ///    {
+        ///        &quot;name&quot;: &quot;气象站土壤湿度&quot;,
+        ///        &quot;code&quot;: &quot;QXZ_E_Hum&quot;,
+        ///        &quot;type&quot;: 0
+        ///    },
+        ///    {
+        ///        &quot;name&quot;: &quot;1#喷头阀门&quot;,
+        ///        &quot;code&quot;: &quot;PT1&quot;,
+        ///        &quot;type&quot;: 1 [字符串的其余部分被截断]&quot;; 的本地化字符串。
+        /// </summary>
+        internal static string VARIABLE_INFOS {
+            get {
+                return ResourceManager.GetString("VARIABLE_INFOS", resourceCulture);
             }
         }
         

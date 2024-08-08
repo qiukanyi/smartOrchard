@@ -262,15 +262,15 @@ namespace smartOrchard_view
         ///<summary>
         /// 变量那个Resoyrces写好就可以解开
         /// </summary>
-        //private static void InitVariable()
-        //{
-        //    var variableInfos = Resources.VARIABLE_INFOS.FromJson<VariableInfo[]>();
-        //    var variableInfoBll = new VariableInfoBll();
-        //    foreach (var variableInfo in variableInfos)
-        //    {
-        //        variableInfoBll.Save(variableInfo);
-        //    }
-        //}
+        private static void InitVariable()
+        {
+            var variableInfos = Resources.VARIABLE_INFOS.FromJson<VariableInfo[]>();
+            var variableInfoBll = new VariableInfoBll();
+            foreach (var variableInfo in variableInfos)
+            {
+                variableInfoBll.Save(variableInfo);
+            }
+        }
 
 
 
@@ -287,10 +287,10 @@ namespace smartOrchard_view
             //自己写了哪个方法，自己解封
             InitDataBase();
             InitWindowManager();
-            //InitVariable();
+            InitVariable();
             //InitVariableHistory();
             InitOpc();
-            InitWindowManager();
+            //InitWindowManager();
             //CreatDB();
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);

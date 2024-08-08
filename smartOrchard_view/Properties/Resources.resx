@@ -217,6 +217,91 @@
   <data name="user" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\user.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
+  <data name="VARIABLE_INFOS" xml:space="preserve">
+    <value>[
+    {
+        "name": "气象站光照强度",
+        "code": "QXZ_A_Gzqd",
+        "type": 0
+    },
+    {
+        "name": "气象站空气温度",
+        "code": "QXZ_A_Temp",
+        "type": 0
+    },
+    {
+        "name": "气象站空气湿度",
+        "code": "QXZ_A_Hum",
+        "type": 0
+    },
+    {
+        "name": "气象站土壤温度",
+        "code": "QXZ_E_Temp",
+        "type": 0
+    },
+    {
+        "name": "气象站土壤湿度",
+        "code": "QXZ_E_Hum",
+        "type": 0
+    },
+    {
+        "name": "1#喷头阀门",
+        "code": "PT1",
+        "type": 1
+    },
+    {
+        "name": "2#喷头阀门",
+        "code": "PT2",
+        "type": 1
+    },
+    {
+        "name": "3#喷头阀门",
+        "code": "PT3",
+        "type": 1
+    },
+    {
+        "name": "水肥阀门",
+        "code": "SFF",
+        "type": 1
+    },
+    {
+        "name": "压力泵",
+        "code": "Pressure",
+        "type": 1
+    },
+    {
+        "name": "砂石过滤器",
+        "code": "SSGLQ",
+        "type": 1
+    },
+    {
+        "name": "叠片过滤器",
+        "code": "DPGLQ",
+        "type": 1
+    },
+    {
+        "name": "水肥一体机",
+        "code": "YTJ",
+        "type": 1
+    },
+    {
+        "name": "1#虫情测报灯",
+        "code": "CQ1",
+        "type": 1
+    },
+    {
+        "name": "2#虫情测报灯",
+        "code": "CQ2",
+        "type": 1
+    },
+    {
+        "name": "3#虫情测报灯",
+        "code": "CQ3",
+        "type": 1
+    }
+]</value>
+    <comment>变量信息</comment>
+  </data>
   <data name="warning" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\warning.ico;System.Drawing.Icon, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
