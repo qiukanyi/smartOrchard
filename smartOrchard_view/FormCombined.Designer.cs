@@ -57,6 +57,9 @@
             this.label17 = new AntdUI.Label();
             this.label6 = new AntdUI.Label();
             this.EnviromentHumTB = new AntdUI.Label();
+            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.上下限设置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.映射配置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.EnviromentlightTb = new AntdUI.Label();
             this.SoilHumTb = new AntdUI.Label();
             this.EnviromentTemTB = new AntdUI.Label();
@@ -95,13 +98,11 @@
             this.button4 = new AntdUI.Button();
             this.button5 = new AntdUI.Button();
             this.button6 = new AntdUI.Button();
-            this.contextMenuStrip1 = new System.Windows.Forms.ContextMenuStrip(this.components);
-            this.上下限设置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.Count1 = new AntdUI.Label();
             this.Count2 = new AntdUI.Label();
             this.Count3 = new AntdUI.Label();
-            this.映射配置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.uiSwitch1 = new Sunny.UI.UISwitch();
+            this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
@@ -122,7 +123,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox18)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).BeginInit();
-            this.contextMenuStrip1.SuspendLayout();
             this.SuspendLayout();
             // 
             // ucConduit12
@@ -448,52 +448,85 @@
             // 
             // EnviromentHumTB
             // 
+            this.EnviromentHumTB.ContextMenuStrip = this.contextMenuStrip1;
             this.EnviromentHumTB.Location = new System.Drawing.Point(122, 301);
             this.EnviromentHumTB.Name = "EnviromentHumTB";
             this.EnviromentHumTB.Size = new System.Drawing.Size(72, 33);
             this.EnviromentHumTB.Suffix = "%RH";
             this.EnviromentHumTB.TabIndex = 39;
+            this.EnviromentHumTB.Tag = "QXZ_A_Hum";
             this.EnviromentHumTB.Text = "0";
             this.EnviromentHumTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
+            // contextMenuStrip1
+            // 
+            this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.上下限设置ToolStripMenuItem,
+            this.映射配置ToolStripMenuItem});
+            this.contextMenuStrip1.Name = "contextMenuStrip1";
+            this.contextMenuStrip1.Size = new System.Drawing.Size(154, 52);
+            // 
+            // 上下限设置ToolStripMenuItem
+            // 
+            this.上下限设置ToolStripMenuItem.Name = "上下限设置ToolStripMenuItem";
+            this.上下限设置ToolStripMenuItem.Size = new System.Drawing.Size(153, 24);
+            this.上下限设置ToolStripMenuItem.Text = "上下限设置";
+            this.上下限设置ToolStripMenuItem.Click += new System.EventHandler(this.上下限设置ToolStripMenuItem_Click);
+            // 
+            // 映射配置ToolStripMenuItem
+            // 
+            this.映射配置ToolStripMenuItem.Name = "映射配置ToolStripMenuItem";
+            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(153, 24);
+            this.映射配置ToolStripMenuItem.Text = "映射配置";
+            this.映射配置ToolStripMenuItem.Click += new System.EventHandler(this.映射配置ToolStripMenuItem_Click);
+            // 
             // EnviromentlightTb
             // 
+            this.EnviromentlightTb.ContextMenuStrip = this.contextMenuStrip1;
             this.EnviromentlightTb.Location = new System.Drawing.Point(53, 265);
             this.EnviromentlightTb.Name = "EnviromentlightTb";
             this.EnviromentlightTb.Size = new System.Drawing.Size(72, 33);
             this.EnviromentlightTb.Suffix = "Lux";
             this.EnviromentlightTb.TabIndex = 32;
+            this.EnviromentlightTb.Tag = "QXZ_A_Gzqd";
             this.EnviromentlightTb.Text = "0";
             this.EnviromentlightTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.EnviromentlightTb.Click += new System.EventHandler(this.EnviromentlightTb_Click);
             // 
             // SoilHumTb
             // 
+            this.SoilHumTb.ContextMenuStrip = this.contextMenuStrip1;
             this.SoilHumTb.Location = new System.Drawing.Point(121, 580);
             this.SoilHumTb.Name = "SoilHumTb";
             this.SoilHumTb.Size = new System.Drawing.Size(72, 33);
             this.SoilHumTb.Suffix = "%RH";
             this.SoilHumTb.TabIndex = 23;
+            this.SoilHumTb.Tag = "QXZ_E_Hum";
             this.SoilHumTb.Text = "0";
             this.SoilHumTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // EnviromentTemTB
             // 
+            this.EnviromentTemTB.ContextMenuStrip = this.contextMenuStrip1;
             this.EnviromentTemTB.Location = new System.Drawing.Point(44, 301);
             this.EnviromentTemTB.Name = "EnviromentTemTB";
             this.EnviromentTemTB.Size = new System.Drawing.Size(72, 33);
             this.EnviromentTemTB.Suffix = "℃";
             this.EnviromentTemTB.TabIndex = 30;
+            this.EnviromentTemTB.Tag = "QXZ_A_Temp";
             this.EnviromentTemTB.Text = "0";
             this.EnviromentTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // SoilTemTB
             // 
+            this.SoilTemTB.ContextMenuStrip = this.contextMenuStrip1;
             this.SoilTemTB.Location = new System.Drawing.Point(44, 580);
             this.SoilTemTB.Name = "SoilTemTB";
             this.SoilTemTB.Size = new System.Drawing.Size(72, 33);
             this.SoilTemTB.Suffix = "℃";
             this.SoilTemTB.TabIndex = 29;
+            this.SoilTemTB.Tag = "QXZ_E_Temp";
             this.SoilTemTB.Text = "0";
             this.SoilTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
@@ -547,6 +580,7 @@
             // 
             // pictureBox7
             // 
+            this.pictureBox7.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox7.Image = global::smartOrchard_view.Properties.Resources.压力泵打开;
             this.pictureBox7.Location = new System.Drawing.Point(359, 212);
             this.pictureBox7.Name = "pictureBox7";
@@ -554,6 +588,7 @@
             this.pictureBox7.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox7.TabIndex = 4;
             this.pictureBox7.TabStop = false;
+            this.pictureBox7.Tag = "Pressure";
             // 
             // pictureBox6
             // 
@@ -567,6 +602,7 @@
             // 
             // pictureBox2
             // 
+            this.pictureBox2.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox2.Image = global::smartOrchard_view.Properties.Resources.水肥一体机;
             this.pictureBox2.Location = new System.Drawing.Point(949, 1);
             this.pictureBox2.Name = "pictureBox2";
@@ -574,9 +610,11 @@
             this.pictureBox2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox2.TabIndex = 6;
             this.pictureBox2.TabStop = false;
+            this.pictureBox2.Tag = "YTJ";
             // 
             // pictureBox23
             // 
+            this.pictureBox23.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox23.Image = global::smartOrchard_view.Properties.Resources.叠片过滤器;
             this.pictureBox23.Location = new System.Drawing.Point(660, 249);
             this.pictureBox23.Name = "pictureBox23";
@@ -584,9 +622,11 @@
             this.pictureBox23.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox23.TabIndex = 7;
             this.pictureBox23.TabStop = false;
+            this.pictureBox23.Tag = "DPGLQ";
             // 
             // pictureBox1
             // 
+            this.pictureBox1.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox1.Image = global::smartOrchard_view.Properties.Resources.沙石过滤器;
             this.pictureBox1.Location = new System.Drawing.Point(478, 194);
             this.pictureBox1.Name = "pictureBox1";
@@ -594,9 +634,11 @@
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox1.TabIndex = 12;
             this.pictureBox1.TabStop = false;
+            this.pictureBox1.Tag = "SSGLQ";
             // 
             // valve3
             // 
+            this.valve3.ContextMenuStrip = this.contextMenuStrip1;
             this.valve3.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
             this.valve3.Location = new System.Drawing.Point(1253, 442);
             this.valve3.Name = "valve3";
@@ -604,9 +646,11 @@
             this.valve3.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.valve3.TabIndex = 8;
             this.valve3.TabStop = false;
+            this.valve3.Tag = "PT3";
             // 
             // pictureBox13
             // 
+            this.pictureBox13.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox13.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
             this.pictureBox13.Location = new System.Drawing.Point(1215, 281);
             this.pictureBox13.Name = "pictureBox13";
@@ -617,6 +661,7 @@
             // 
             // valve2
             // 
+            this.valve2.ContextMenuStrip = this.contextMenuStrip1;
             this.valve2.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
             this.valve2.Location = new System.Drawing.Point(755, 442);
             this.valve2.Name = "valve2";
@@ -624,9 +669,11 @@
             this.valve2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.valve2.TabIndex = 10;
             this.valve2.TabStop = false;
+            this.valve2.Tag = "PT2";
             // 
             // valve1
             // 
+            this.valve1.ContextMenuStrip = this.contextMenuStrip1;
             this.valve1.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
             this.valve1.Location = new System.Drawing.Point(231, 429);
             this.valve1.Name = "valve1";
@@ -634,6 +681,7 @@
             this.valve1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.valve1.TabIndex = 11;
             this.valve1.TabStop = false;
+            this.valve1.Tag = "PT1";
             // 
             // pictureBox12
             // 
@@ -647,6 +695,7 @@
             // 
             // pictureBox20
             // 
+            this.pictureBox20.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox20.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
             this.pictureBox20.Location = new System.Drawing.Point(1148, 739);
             this.pictureBox20.Name = "pictureBox20";
@@ -654,9 +703,11 @@
             this.pictureBox20.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox20.TabIndex = 13;
             this.pictureBox20.TabStop = false;
+            this.pictureBox20.Tag = "CQ3";
             // 
             // pictureBox16
             // 
+            this.pictureBox16.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox16.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
             this.pictureBox16.Location = new System.Drawing.Point(672, 741);
             this.pictureBox16.Name = "pictureBox16";
@@ -664,9 +715,11 @@
             this.pictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox16.TabIndex = 21;
             this.pictureBox16.TabStop = false;
+            this.pictureBox16.Tag = "CQ2";
             // 
             // pictureBox19
             // 
+            this.pictureBox19.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox19.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
             this.pictureBox19.Location = new System.Drawing.Point(193, 742);
             this.pictureBox19.Name = "pictureBox19";
@@ -674,6 +727,7 @@
             this.pictureBox19.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
             this.pictureBox19.TabIndex = 20;
             this.pictureBox19.TabStop = false;
+            this.pictureBox19.Tag = "CQ1";
             // 
             // pictureBox10
             // 
@@ -825,22 +879,6 @@
             this.button6.Text = "开启";
             this.button6.Type = AntdUI.TTypeMini.Success;
             // 
-            // contextMenuStrip1
-            // 
-            this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.上下限设置ToolStripMenuItem,
-            this.映射配置ToolStripMenuItem});
-            this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(154, 52);
-            // 
-            // 上下限设置ToolStripMenuItem
-            // 
-            this.上下限设置ToolStripMenuItem.Name = "上下限设置ToolStripMenuItem";
-            this.上下限设置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
-            this.上下限设置ToolStripMenuItem.Text = "上下限设置";
-            this.上下限设置ToolStripMenuItem.Click += new System.EventHandler(this.上下限设置ToolStripMenuItem_Click);
-            // 
             // Count1
             // 
             this.Count1.Location = new System.Drawing.Point(275, 739);
@@ -871,13 +909,6 @@
             this.Count3.Text = "0";
             this.Count3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.Count3.Click += new System.EventHandler(this.Count3_Click);
-            // 
-            // 映射配置ToolStripMenuItem
-            // 
-            this.映射配置ToolStripMenuItem.Name = "映射配置ToolStripMenuItem";
-            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
-            this.映射配置ToolStripMenuItem.Text = "映射配置";
-            this.映射配置ToolStripMenuItem.Click += new System.EventHandler(this.映射配置ToolStripMenuItem_Click);
             // 
             // uiSwitch1
             // 
@@ -967,9 +998,11 @@
             this.Controls.Add(this.pictureBox18);
             this.Controls.Add(this.pictureBox14);
             this.Name = "FormCombined";
+            this.Tag = "SFF";
             this.Text = "FormCombined";
             this.Initialize += new System.EventHandler(this.FormCombined_Initialize);
             this.Load += new System.EventHandler(this.FormCombined_Load);
+            this.contextMenuStrip1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
@@ -990,7 +1023,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox18)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).EndInit();
-            this.contextMenuStrip1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }

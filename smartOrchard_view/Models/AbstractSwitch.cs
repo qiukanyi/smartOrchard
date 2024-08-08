@@ -61,7 +61,7 @@ public abstract class AbstractSwitch
                 var statusTag = variableTagsMappings.FirstOrDefault(vtm=>vtm.TagType==TagType.STATUS);
                 OpcHelper.Properties.TryGetValue(onTag?.TagId,out var onPropertyItem);
                 OpcHelper.Properties.TryGetValue(offTag?.TagId,out var offPropertyItem);
-                OpcHelper.Properties.TryGetValue(statusTag.TagId,out var statusPropertyItem);
+                OpcHelper.Properties.TryGetValue(statusTag?.TagId,out var statusPropertyItem);
                 onPropertyItem?.Write(value);
                 offPropertyItem?.Write(value);
                 statusPropertyItem?.Write(value);

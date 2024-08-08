@@ -12,6 +12,7 @@ using smartOrchard_view.Settings;
 using smartOrchard_view.Models;
 using smartOrchard_view.Properties;
 using Sunny.UI;
+using HmExtension.Commons.Extensions;
 
 namespace smartOrchard_view
 {

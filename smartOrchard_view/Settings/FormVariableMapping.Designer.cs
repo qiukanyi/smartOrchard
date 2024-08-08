@@ -36,8 +36,8 @@
             this.panel1 = new AntdUI.Panel();
             this.panel2 = new AntdUI.Panel();
             this.statusSelect = new AntdUI.Select();
-            this.offSelect = new AntdUI.Select();
             this.onSelect = new AntdUI.Select();
+            this.offSelect = new AntdUI.Select();
             this.tagNameSelect = new AntdUI.Select();
             this.button1 = new AntdUI.Button();
             this.button2 = new AntdUI.Button();
@@ -74,6 +74,7 @@
             // registerRb
             // 
             this.registerRb.AutoCheck = true;
+            this.registerRb.Checked = true;
             this.registerRb.Location = new System.Drawing.Point(129, 6);
             this.registerRb.Name = "registerRb";
             this.registerRb.Size = new System.Drawing.Size(117, 48);
@@ -121,14 +122,6 @@
             this.statusSelect.Size = new System.Drawing.Size(401, 62);
             this.statusSelect.TabIndex = 4;
             // 
-            // offSelect
-            // 
-            this.offSelect.Location = new System.Drawing.Point(4, 71);
-            this.offSelect.Name = "offSelect";
-            this.offSelect.PrefixText = "关闭标记：";
-            this.offSelect.Size = new System.Drawing.Size(401, 62);
-            this.offSelect.TabIndex = 4;
-            // 
             // onSelect
             // 
             this.onSelect.Location = new System.Drawing.Point(1, 3);
@@ -136,6 +129,14 @@
             this.onSelect.PrefixText = "开启标记：";
             this.onSelect.Size = new System.Drawing.Size(404, 62);
             this.onSelect.TabIndex = 4;
+            // 
+            // offSelect
+            // 
+            this.offSelect.Location = new System.Drawing.Point(4, 71);
+            this.offSelect.Name = "offSelect";
+            this.offSelect.PrefixText = "关闭标记：";
+            this.offSelect.Size = new System.Drawing.Size(401, 62);
+            this.offSelect.TabIndex = 4;
             // 
             // tagNameSelect
             // 
