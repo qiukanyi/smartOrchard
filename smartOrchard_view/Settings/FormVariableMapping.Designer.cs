@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormVariableMapping));
             this.nameTb = new AntdUI.Input();
             this.codeTb = new AntdUI.Input();
             this.label1 = new AntdUI.Label();
@@ -42,9 +43,14 @@
             this.button1 = new AntdUI.Button();
             this.button2 = new AntdUI.Button();
             this.panel3 = new AntdUI.Panel();
+            this.panel4 = new AntdUI.Panel();
+            this.label2 = new AntdUI.Label();
+            this.label3 = new AntdUI.Label();
+            this.button3 = new AntdUI.Button();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
+            this.panel4.SuspendLayout();
             this.SuspendLayout();
             // 
             // nameTb
@@ -175,11 +181,61 @@
             this.panel3.TabIndex = 6;
             this.panel3.Text = "panel3";
             // 
+            // panel4
+            // 
+            this.panel4.BackgroundImage = global::smartOrchard_view.Properties.Resources.主控;
+            this.panel4.Controls.Add(this.button3);
+            this.panel4.Controls.Add(this.label3);
+            this.panel4.Controls.Add(this.label2);
+            this.panel4.Location = new System.Drawing.Point(-7, 0);
+            this.panel4.Name = "panel4";
+            this.panel4.Size = new System.Drawing.Size(437, 43);
+            this.panel4.TabIndex = 7;
+            this.panel4.Text = "panel4";
+            // 
+            // label2
+            // 
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("幼圆", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label2.IconRatio = 5F;
+            this.label2.Location = new System.Drawing.Point(3, 0);
+            this.label2.Name = "label2";
+            this.label2.PrefixSvg = resources.GetString("label2.PrefixSvg");
+            this.label2.Size = new System.Drawing.Size(146, 39);
+            this.label2.TabIndex = 3;
+            this.label2.Text = "  ";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(47, -6);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(129, 39);
+            this.label3.TabIndex = 4;
+            this.label3.Text = "变量映射界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            // 
+            // button3
+            // 
+            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
+            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
+            this.button3.Location = new System.Drawing.Point(350, 4);
+            this.button3.Name = "button3";
+            this.button3.Shape = AntdUI.TShape.Circle;
+            this.button3.Size = new System.Drawing.Size(75, 36);
+            this.button3.TabIndex = 5;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
             // FormVariableMapping
             // 
+            this.AllowShowTitle = false;
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(421, 522);
+            this.Controls.Add(this.panel4);
             this.Controls.Add(this.panel3);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.button2);
@@ -188,11 +244,14 @@
             this.Controls.Add(this.codeTb);
             this.Controls.Add(this.nameTb);
             this.Name = "FormVariableMapping";
+            this.Padding = new System.Windows.Forms.Padding(0);
+            this.ShowTitle = false;
             this.Text = "变量映射设置";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 417, 459);
             this.panel1.ResumeLayout(false);
             this.panel2.ResumeLayout(false);
             this.panel3.ResumeLayout(false);
+            this.panel4.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -213,5 +272,9 @@
         private AntdUI.Button button1;
         private AntdUI.Button button2;
         private AntdUI.Panel panel3;
+        private AntdUI.Panel panel4;
+        private AntdUI.Label label2;
+        private AntdUI.Label label3;
+        private AntdUI.Button button3;
     }
 }

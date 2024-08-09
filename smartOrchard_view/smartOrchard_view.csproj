@@ -40,6 +40,9 @@
     <Reference Include="AntdUI, Version=1.5.1.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\AntdUI.1.5.1\lib\net46\AntdUI.dll</HintPath>
     </Reference>
+    <Reference Include="CSkin, Version=16.1.14.3, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\CSkin.NET.16.1.14.4\lib\net40\CSkin.dll</HintPath>
+    </Reference>
     <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
     </Reference>
@@ -152,6 +155,12 @@
     <Compile Include="FormCombined.Designer.cs">
       <DependentUpon>FormCombined.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormGreenhouse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormGreenhouse.Designer.cs">
+      <DependentUpon>FormGreenhouse.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormHistory.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -185,6 +194,18 @@
     <Compile Include="OpcHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Settings\FormHumSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\FormHumSetting.Designer.cs">
+      <DependentUpon>FormHumSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\FormLightSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\FormLightSetting.Designer.cs">
+      <DependentUpon>FormLightSetting.cs</DependentUpon>
+    </Compile>
     <Compile Include="Settings\FormLimitSetting.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -196,6 +217,12 @@
     </Compile>
     <Compile Include="Settings\FormOpcSetting.Designer.cs">
       <DependentUpon>FormOpcSetting.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Settings\FormTemSetting.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Settings\FormTemSetting.Designer.cs">
+      <DependentUpon>FormTemSetting.cs</DependentUpon>
     </Compile>
     <Compile Include="Settings\FormVariableMapping.cs">
       <SubType>Form</SubType>
@@ -209,6 +236,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormCombined.resx">
       <DependentUpon>FormCombined.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormGreenhouse.resx">
+      <DependentUpon>FormGreenhouse.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormHistory.resx">
       <DependentUpon>FormHistory.cs</DependentUpon>
@@ -232,11 +262,20 @@
       <DependentUpon>Resources.resx</DependentUpon>
       <DesignTime>True</DesignTime>
     </Compile>
+    <EmbeddedResource Include="Settings\FormHumSetting.resx">
+      <DependentUpon>FormHumSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FormLightSetting.resx">
+      <DependentUpon>FormLightSetting.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormLimitSetting.resx">
       <DependentUpon>FormLimitSetting.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormOpcSetting.resx">
       <DependentUpon>FormOpcSetting.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Settings\FormTemSetting.resx">
+      <DependentUpon>FormTemSetting.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormVariableMapping.resx">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
@@ -396,6 +435,19 @@
     <None Include="Resources\水肥一体机.png" />
     <None Include="Resources\土地.png" />
     <None Include="Resources\气象站.png" />
+    <None Include="Resources\荧光灯捕虫器.png" />
+    <None Include="Resources\大棚通风扇打开.png" />
+    <None Include="Resources\大棚通风扇关闭.png" />
+    <None Include="Resources\大棚温湿度传感器.png" />
+    <None Include="Resources\大棚温湿度调节器.png" />
+    <None Include="Resources\二氧化碳浓度控制器.png" />
+    <None Include="Resources\弥雾器.png" />
+    <None Include="Resources\光照调节器.png" />
+    <None Include="Resources\登录页3.png" />
+    <None Include="Resources\主控界面.png" />
+    <None Include="Resources\商标.png" />
+    <None Include="Resources\主控.png" />
+    <None Include="Resources\关闭.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
   </ItemGroup>
