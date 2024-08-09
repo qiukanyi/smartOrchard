@@ -1,0 +1,95 @@
+﻿namespace smartOrchard_view.Settings
+{
+    partial class FormTemSetting
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.input1 = new AntdUI.Input();
+            this.input2 = new AntdUI.Input();
+            this.input3 = new AntdUI.Input();
+            this.button1 = new AntdUI.Button();
+            this.SuspendLayout();
+            // 
+            // input1
+            // 
+            this.input1.Location = new System.Drawing.Point(22, 53);
+            this.input1.Name = "input1";
+            this.input1.PrefixText = "当前温度：";
+            this.input1.Size = new System.Drawing.Size(357, 80);
+            this.input1.SuffixText = "℃";
+            this.input1.TabIndex = 0;
+            // 
+            // input2
+            // 
+            this.input2.Location = new System.Drawing.Point(22, 142);
+            this.input2.Name = "input2";
+            this.input2.PrefixText = "定时：";
+            this.input2.Size = new System.Drawing.Size(357, 80);
+            this.input2.SuffixText = "min";
+            this.input2.TabIndex = 0;
+            // 
+            // input3
+            // 
+            this.input3.Location = new System.Drawing.Point(22, 233);
+            this.input3.Name = "input3";
+            this.input3.PrefixText = "目标温度：";
+            this.input3.Size = new System.Drawing.Size(357, 80);
+            this.input3.SuffixText = "℃";
+            this.input3.TabIndex = 0;
+            // 
+            // button1
+            // 
+            this.button1.Location = new System.Drawing.Point(126, 333);
+            this.button1.Name = "button1";
+            this.button1.Size = new System.Drawing.Size(155, 67);
+            this.button1.TabIndex = 1;
+            this.button1.Text = "打开";
+            this.button1.Type = AntdUI.TTypeMini.Primary;
+            // 
+            // FormTemSetting
+            // 
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.ClientSize = new System.Drawing.Size(382, 403);
+            this.Controls.Add(this.button1);
+            this.Controls.Add(this.input3);
+            this.Controls.Add(this.input2);
+            this.Controls.Add(this.input1);
+            this.Name = "FormTemSetting";
+            this.Text = "温度调节";
+            this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 401, 464);
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private AntdUI.Input input1;
+        private AntdUI.Input input2;
+        private AntdUI.Input input3;
+        private AntdUI.Button button1;
+    }
+}
