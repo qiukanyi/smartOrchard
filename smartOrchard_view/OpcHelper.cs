@@ -78,7 +78,7 @@ public class OpcHelper
                     if (Properties.TryGetValue(itemName, out var item))
                     {
                         item.Value = dco.Data;
-                        // item.SetValue(dco.Data);
+                        //item.SetValue(dco.Data);
                         OnDataChanged?.Invoke(item);
                     }
                 };
@@ -201,7 +201,7 @@ public class PropertyItem
 
     private OpcAutomationClient _client;
 
-    public bool IsSubscribed { get; set; } = false;
+    public bool IsSubscribed { get; set; } = false ;
 
     public string Name => BrowseNode?.Name;
 
@@ -225,7 +225,7 @@ public class PropertyItem
                 OldValue = _value;
                 _value = new TagValue(
                     new Tag(value.ItemName, value.ClientHandle, value.ServerHandle),
-                    value.Value, value.Quality, value.Timestamp); ;
+                    value.Value, value.Quality, value.Timestamp);
                 if (IsSubscribed)
                 {
                     OnValueChange?.Invoke(OldValue, _value);
@@ -236,7 +236,7 @@ public class PropertyItem
 
     public List<PropertyItem> Children { get; private set; } = new();
 
-    public PropertyItem(OpcAutomationClient client, BrowseNode browseNode,bool isSubscribed = false)
+    public PropertyItem(OpcAutomationClient client, BrowseNode browseNode,bool isSubscribed = true)
     {
         this.BrowseNode = browseNode;
         this._client = client;

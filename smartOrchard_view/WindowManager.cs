@@ -80,10 +80,6 @@ namespace smartOrchard_view
             Show(showName);
         }
 
-
-
-
-
         /// <summary>
         /// 显示窗口
         /// </summary>

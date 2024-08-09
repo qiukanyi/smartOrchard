@@ -55,7 +55,7 @@ namespace smartOrchard_view.Settings
                     var servers = OpcHelper.GetServers(Host);
                     progIdSelect.Items.Clear();
                     progIdSelect.Items.AddRange(servers);
-                    //progIdSelect.SelectedValue = Properties.Settings.Default.OPC_PROGID;
+                    progIdSelect.SelectedValue = Properties.Settings.Default.OPC_PROGID;
                     button1.Loading = false;
                     progIdSelect.Enabled = true;
                     button2.Enabled = true;
@@ -132,6 +132,16 @@ namespace smartOrchard_view.Settings
                 pathTb.Text = propertyItem.Path;
                 subscribedCb.Checked = item.Checked;
             }
+        }
+
+        private void subscribedCb_CheckedChanged(object sender, bool value)
+        {
+
+        }
+
+        private void groupBox1_Enter(object sender, EventArgs e)
+        {
+
         }
     }
 }

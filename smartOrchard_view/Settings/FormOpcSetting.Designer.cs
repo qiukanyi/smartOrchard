@@ -28,7 +28,6 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormOpcSetting));
             this.input1 = new AntdUI.Input();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.button2 = new AntdUI.Button();
@@ -73,6 +72,7 @@
             this.groupBox1.TabIndex = 0;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "连接信息";
+            this.groupBox1.Enter += new System.EventHandler(this.groupBox1_Enter);
             // 
             // button2
             // 
@@ -161,6 +161,7 @@
             this.subscribedCb.Size = new System.Drawing.Size(71, 37);
             this.subscribedCb.TabIndex = 5;
             this.subscribedCb.Text = "订阅";
+            this.subscribedCb.CheckedChanged += new AntdUI.BoolEventHandler(this.subscribedCb_CheckedChanged);
             // 
             // pathTb
             // 
