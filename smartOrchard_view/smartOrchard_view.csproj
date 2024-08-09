@@ -40,6 +40,9 @@
     <Reference Include="AntdUI, Version=1.5.1.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\AntdUI.1.5.1\lib\net46\AntdUI.dll</HintPath>
     </Reference>
+    <Reference Include="CSkin, Version=16.1.14.3, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\CSkin.NET.16.1.14.4\lib\net40\CSkin.dll</HintPath>
+    </Reference>
     <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
     </Reference>
@@ -440,6 +443,11 @@
     <None Include="Resources\二氧化碳浓度控制器.png" />
     <None Include="Resources\弥雾器.png" />
     <None Include="Resources\光照调节器.png" />
+    <None Include="Resources\登录页3.png" />
+    <None Include="Resources\主控界面.png" />
+    <None Include="Resources\商标.png" />
+    <None Include="Resources\主控.png" />
+    <None Include="Resources\关闭.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
   </ItemGroup>

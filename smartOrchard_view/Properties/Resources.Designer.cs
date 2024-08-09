@@ -439,6 +439,26 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap 主控 {
+            get {
+                object obj = ResourceManager.GetObject("主控", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 主控界面 {
+            get {
+                object obj = ResourceManager.GetObject("主控界面", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap 二氧化碳浓度控制器 {
             get {
                 object obj = ResourceManager.GetObject("二氧化碳浓度控制器", resourceCulture);
@@ -469,6 +489,16 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap 关闭 {
+            get {
+                object obj = ResourceManager.GetObject("关闭", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap 压力泵关闭 {
             get {
                 object obj = ResourceManager.GetObject("压力泵关闭", resourceCulture);
@@ -492,6 +522,16 @@ namespace smartOrchard_view.Properties {
         internal static System.Drawing.Bitmap 叠片过滤器 {
             get {
                 object obj = ResourceManager.GetObject("叠片过滤器", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 商标 {
+            get {
+                object obj = ResourceManager.GetObject("商标", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -632,6 +672,16 @@ namespace smartOrchard_view.Properties {
         internal static System.Drawing.Bitmap 沙石过滤器 {
             get {
                 object obj = ResourceManager.GetObject("沙石过滤器", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap 登录页3 {
+            get {
+                object obj = ResourceManager.GetObject("登录页3", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
