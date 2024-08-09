@@ -97,7 +97,8 @@ namespace smartOrchard_view
             // 注册限制设置窗口，当需要时创建新的 FormLimitSetting 实例
             WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
 
-            WindowManager.RegisterWindow(nameof(FormFeedback), () => new FormFeedback());
+            //注册大棚界面
+            WindowManager.RegisterWindow(nameof(FormGreenhouse), () => new FormGreenhouse());
         }
 
         /// <summary>
@@ -113,8 +114,11 @@ namespace smartOrchard_view
             // 调用 Save 方法保存告警历史记录
             ahb.Save(alarmHistory);
 
-            // 将告警历史记录通过 WindowManager 设置为参数，用于在窗口间传递告警信息
-            WindowManager.SetParameter("alarm", "addAlarm", alarmHistory);
+            if (alarmHistory != null)
+            {
+                // 将告警历史记录通过 WindowManager 设置为参数，用于在窗口间传递告警信息
+                WindowManager.SetParameter("alarm", "addAlarm", alarmHistory);
+            }
         }
 
         /// <summary>

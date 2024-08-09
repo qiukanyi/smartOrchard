@@ -43,9 +43,10 @@ namespace smartOrchard_view.Settings
 
         private void button1_Click(object sender, EventArgs e)
         {
-            if (DialogResult.Yes == MessageBox.Show("是否退出,未保存的内容将丢失!", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning))
+            var ar = MessageBox.Show("是否关闭窗口,修改的内容将不会保存", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (ar == DialogResult.Yes)
             {
-                Application.Exit();
+                this.Close();
             }
         }
 
@@ -58,6 +59,20 @@ namespace smartOrchard_view.Settings
             _variableInfoBll.Save(_variableInfo);
             MessageBox.Show("保存成功", "温馨提示", MessageBoxButtons.OK, MessageBoxIcon.Information);
             this.Close();
+        }
+
+        private void label3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            var ar = MessageBox.Show("是否关闭窗口,修改的内容将不会保存", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (ar == DialogResult.Yes)
+            {
+                this.Close();
+            }
         }
     }
 }
