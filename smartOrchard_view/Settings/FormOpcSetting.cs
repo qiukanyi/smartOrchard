@@ -74,7 +74,7 @@ namespace smartOrchard_view.Settings
             };
             if (!string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
             {
-                //RefreshProgIds();
+                RefreshProgIds();
             }
         }
 
