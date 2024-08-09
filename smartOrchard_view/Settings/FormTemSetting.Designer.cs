@@ -28,10 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormTemSetting));
             this.input1 = new AntdUI.Input();
             this.input2 = new AntdUI.Input();
             this.input3 = new AntdUI.Input();
             this.button1 = new AntdUI.Button();
+            this.panel1 = new AntdUI.Panel();
+            this.label2 = new AntdUI.Label();
+            this.label3 = new AntdUI.Label();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // input1
@@ -63,24 +68,65 @@
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(126, 333);
+            this.button1.Location = new System.Drawing.Point(22, 324);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(155, 67);
+            this.button1.Size = new System.Drawing.Size(348, 67);
             this.button1.TabIndex = 1;
-            this.button1.Text = "打开";
+            this.button1.Text = "启动";
             this.button1.Type = AntdUI.TTypeMini.Primary;
+            // 
+            // panel1
+            // 
+            this.panel1.BackgroundImage = global::smartOrchard_view.Properties.Resources.主控;
+            this.panel1.Controls.Add(this.label3);
+            this.panel1.Controls.Add(this.label2);
+            this.panel1.Location = new System.Drawing.Point(-5, 0);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(401, 47);
+            this.panel1.TabIndex = 2;
+            this.panel1.Text = "panel1";
+            // 
+            // label2
+            // 
+            this.label2.BackColor = System.Drawing.Color.Transparent;
+            this.label2.Font = new System.Drawing.Font("幼圆", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.label2.IconRatio = 5F;
+            this.label2.Location = new System.Drawing.Point(3, 3);
+            this.label2.Name = "label2";
+            this.label2.PrefixSvg = resources.GetString("label2.PrefixSvg");
+            this.label2.Size = new System.Drawing.Size(141, 39);
+            this.label2.TabIndex = 7;
+            this.label2.Text = "  ";
+            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(51, 10);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(127, 27);
+            this.label3.TabIndex = 8;
+            this.label3.Text = "温度调节界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             // 
             // FormTemSetting
             // 
+            this.AllowShowTitle = false;
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(382, 403);
+            this.BackColor = System.Drawing.Color.White;
+            this.ClientSize = new System.Drawing.Size(395, 403);
+            this.Controls.Add(this.panel1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.input3);
             this.Controls.Add(this.input2);
             this.Controls.Add(this.input1);
             this.Name = "FormTemSetting";
+            this.Padding = new System.Windows.Forms.Padding(0);
+            this.ShowTitle = false;
             this.Text = "温度调节";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 401, 464);
+            this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -91,5 +137,8 @@
         private AntdUI.Input input2;
         private AntdUI.Input input3;
         private AntdUI.Button button1;
+        private AntdUI.Panel panel1;
+        private AntdUI.Label label2;
+        private AntdUI.Label label3;
     }
 }

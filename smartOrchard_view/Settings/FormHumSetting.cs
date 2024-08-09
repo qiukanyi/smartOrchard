@@ -17,5 +17,19 @@ namespace smartOrchard_view.Settings
         {
             InitializeComponent();
         }
+
+        private void input2_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            var ar = MessageBox.Show("是否关闭窗口,修改的内容将不会保存", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning);
+            if (ar == DialogResult.Yes)
+            {
+                this.Close();
+            }
+        }
     }
 }
