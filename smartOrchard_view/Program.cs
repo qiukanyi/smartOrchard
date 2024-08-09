@@ -96,6 +96,8 @@ namespace smartOrchard_view
 
             // 注册限制设置窗口，当需要时创建新的 FormLimitSetting 实例
             WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
+
+            WindowManager.RegisterWindow(nameof(FormFeedback), () => new FormFeedback());
         }
 
         /// <summary>

@@ -79,7 +79,7 @@
             this.button2.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
             this.button2.Enabled = false;
             this.button2.IconRatio = 1.5F;
-            this.button2.ImageSvg = resources.GetString("button2.ImageSvg");
+       //     this.button2.ImageSvg = resources.GetString("button2.ImageSvg");
             this.button2.Location = new System.Drawing.Point(699, 24);
             this.button2.Name = "button2";
             this.button2.Shape = AntdUI.TShape.Round;
@@ -105,7 +105,7 @@
             // button1
             // 
             this.button1.IconRatio = 1.5F;
-            this.button1.ImageSvg = resources.GetString("button1.ImageSvg");
+        //    this.button1.ImageSvg = resources.GetString("button1.ImageSvg");
             this.button1.Location = new System.Drawing.Point(314, 24);
             this.button1.Name = "button1";
             this.button1.Shape = AntdUI.TShape.Circle;

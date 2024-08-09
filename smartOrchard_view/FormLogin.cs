@@ -3,7 +3,6 @@ using smartOrchard_BLL;
 using smartOrchard_DAL;
 using System;
 using System.Windows.Forms;
-using AntdUI;
 using smartOrchard_BLL;
 namespace smartOrchard_view
 {
@@ -69,6 +68,11 @@ namespace smartOrchard_view
             {
                 MessageBox.Show("登录失败: 用户名或密码错误");
             }
+        }
+
+        private void FormLogin_Load(object sender, EventArgs e)
+        {
+
         }
     }
 }
