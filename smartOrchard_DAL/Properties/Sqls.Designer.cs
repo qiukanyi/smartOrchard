@@ -110,10 +110,11 @@ namespace smartOrchard_DAL.Properties {
         ///    code text primary key , -- 变量的唯一标识,一般存放与控件的Tag属性中
         ///    name text not null, -- 变量的名称,用于显示
         ///    type integer not null default 0,-- 变量的类型,0:寄存器,1:线圈
-        ///    high_limit real not null, -- 变量的高限
-        ///    high_high_limit real not null, -- 变量的高高限
-        ///    low_limit real not null, -- 变量的低限
-        ///    low_low_limit real not null -- 变量的低低限
+        ///    value real,--变量得值
+        ///    high_limit real , -- 变量的高限
+        ///    high_high_limit real , -- 变量的高高限
+        ///    low_limit real , -- 变量的低限
+        ///    low_low_limit real -- 变量的低低限
         ///) 的本地化字符串。
         /// </summary>
         internal static string DDL_VARIABLE_INFO {
