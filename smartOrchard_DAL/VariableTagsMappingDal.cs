@@ -60,7 +60,7 @@ namespace smartOrchard_DAL
 
         public List<VariableTagsMapping> FindAll()
         {
-            var tb = DalHelper.Helper.CreateSqlBuilder("variable_tags_mapping");
+            var tb = DalHelper.Helper.CreateSqlBuilder("VARIABLE_TAGS_MAPPING");
             tb.Select();
             var sql = tb.ToSelect<DbParameter[]>(out var parameters);
             return DalHelper.Helper.ExecuteQueryList(sql, ResultHandler, parameters);

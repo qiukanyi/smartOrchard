@@ -13,6 +13,8 @@ using smartOrchard_view.Models;
 using smartOrchard_view.Properties;
 using Sunny.UI;
 using HmExtension.Commons.Extensions;
+using OpcDemo;
+using System.Threading;
 
 namespace smartOrchard_view
 {
@@ -52,7 +54,7 @@ namespace smartOrchard_view
 
             //初始化开关
             CombinedContext.InitValve(
-                new Valve(1, valve1, Resources.阀门打开, Resources.阀门关闭),
+                new Valve(1,valve1,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭)
                 );
@@ -64,7 +66,8 @@ namespace smartOrchard_view
                 new Lamp(2,Count2),
                 new Lamp(3,Count3)
                 );
-            CombinedContext.Subscribe();
+            Thread.Sleep(500);
+            
         }
 
         private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
@@ -78,7 +81,12 @@ namespace smartOrchard_view
 
         private void uiSwitch1_ValueChanged(object sender, bool value)
         {
-            AbstractSwitch.IsAuto=value;
+            Task.Run(() =>
+            {
+                CombinedContext.Subscribe();
+                
+            });
+            AbstractSwitch.IsAuto = value;
         }
     }
 }
