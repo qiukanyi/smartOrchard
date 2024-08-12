@@ -112,7 +112,7 @@
             this.Controls.Add(this.button1);
             this.Controls.Add(this.selectMultiple1);
             this.Name = "FormFaceRegiest";
-            this.Text = "FormFaceRegiest";
+            this.Text = "面部识别注册";
             this.FormClosed += new System.Windows.Forms.FormClosedEventHandler(this.FormFaceRegiest_FormClosed);
             this.Load += new System.EventHandler(this.FormFaceRegiest_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

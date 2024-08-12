@@ -37,7 +37,6 @@ namespace smartOrchard_view
         private void button1_Click(object sender, EventArgs e)
         {
             CameraHelper.OpenCamera(selectMultiple1.TabIndex);
-
             timer1.Interval = 1000 / 30;
             timer1.Start();
         }
@@ -48,7 +47,11 @@ namespace smartOrchard_view
         private async void button3_Click(object sender, EventArgs e)
         {
             var name = await FaceHelper.Match((Image)pictureBox1.Image.Clone());
-           
+
+
+
+
+
             if (name != null)
             {
                 MessageBox.Show($"识别到：{name}");
@@ -56,6 +59,11 @@ namespace smartOrchard_view
                 timer1.Stop();
                 CameraHelper.CloseCamera();
             }
+            else
+            {
+                MessageBox.Show($"用户未注册");
+            }
+
 
 
         }
@@ -80,6 +88,24 @@ namespace smartOrchard_view
         private void FormFace_Leave(object sender, EventArgs e)
         {
             CameraHelper.CloseCamera();
+        }
+
+        private void button2_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button2_Click_1(object sender, EventArgs e)
+        {
+            WindowManager.Toggle(this, nameof(FormLogin));
+        }
+
+        private void button4_Click(object sender, EventArgs e)
+        {
+            if (DialogResult.Yes == MessageBox.Show("是否确认退出?", "温馨提示", MessageBoxButtons.YesNo, MessageBoxIcon.Warning))
+            {
+                Application.Exit();
+            }
         }
     }
 }

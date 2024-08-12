@@ -12,6 +12,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using HmExtension.Commons.Extensions;
+using smartOrchard_view.UserManual;
 namespace smartOrchard_view
 {
 
@@ -88,6 +89,8 @@ namespace smartOrchard_view
             // 注册登录窗口，当需要时创建新的 FormLogin 实例
             WindowManager.RegisterWindow(nameof(FormLogin), () => new FormLogin());
 
+            //注册人脸识别登录界面
+
             WindowManager.RegisterWindow(nameof(FormFace), () => new FormFace());
 
             // 注册主窗口，当需要时创建新的 FormMain 实例
@@ -107,6 +110,18 @@ namespace smartOrchard_view
 
             //注册面部识别注册界面
             WindowManager.RegisterWindow(nameof(FormFaceRegiest), () => new FormFaceRegiest());
+
+            //注册用户手册界面
+            WindowManager.RegisterWindow(nameof(FormUserManual), () => new FormUserManual());
+
+            //注册用户登录帮助界面
+            WindowManager.RegisterWindow(nameof(LoginProblem), () => new LoginProblem());
+            //注册组态界面帮助类
+            WindowManager.RegisterWindow(nameof(CombinedProblem), () => new CombinedProblem());
+            //注册其他注意事项界面
+            WindowManager.RegisterWindow(nameof(Othernotes), () => new Othernotes());
+            //注册关于我们界面
+            WindowManager.RegisterWindow(nameof(AboutUs), () => new AboutUs());
         }
 
         /// <summary>

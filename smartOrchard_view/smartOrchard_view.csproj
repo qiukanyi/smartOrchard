@@ -219,6 +219,12 @@
     <Compile Include="FormMonitor.Designer.cs">
       <DependentUpon>FormMonitor.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormUserManual.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormUserManual.Designer.cs">
+      <DependentUpon>FormUserManual.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormWeither.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -276,6 +282,30 @@
     <Compile Include="Settings\FormVariableMapping.Designer.cs">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
     </Compile>
+    <Compile Include="UserManual\AboutUs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManual\AboutUs.Designer.cs">
+      <DependentUpon>AboutUs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManual\CombinedProblem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManual\CombinedProblem.Designer.cs">
+      <DependentUpon>CombinedProblem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManual\LoginProblem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManual\LoginProblem.Designer.cs">
+      <DependentUpon>LoginProblem.cs</DependentUpon>
+    </Compile>
+    <Compile Include="UserManual\Othernotes.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="UserManual\Othernotes.Designer.cs">
+      <DependentUpon>Othernotes.cs</DependentUpon>
+    </Compile>
     <Compile Include="WindowManager.cs" />
     <EmbeddedResource Include="FormAlarm.resx">
       <DependentUpon>FormAlarm.cs</DependentUpon>
@@ -307,6 +337,9 @@
     <EmbeddedResource Include="FormMP4Play.resx">
       <DependentUpon>FormMP4Play.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormUserManual.resx">
+      <DependentUpon>FormUserManual.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>
       <LastGenOutput>Resources.Designer.cs</LastGenOutput>
@@ -334,6 +367,18 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Settings\FormVariableMapping.resx">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManual\AboutUs.resx">
+      <DependentUpon>AboutUs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManual\CombinedProblem.resx">
+      <DependentUpon>CombinedProblem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManual\LoginProblem.resx">
+      <DependentUpon>LoginProblem.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="UserManual\Othernotes.resx">
+      <DependentUpon>Othernotes.cs</DependentUpon>
     </EmbeddedResource>
     <None Include="packages.config" />
     <None Include="Properties\Settings.settings">
@@ -521,6 +566,9 @@
     <None Include="Resources\商标.png" />
     <None Include="Resources\主控.png" />
     <None Include="Resources\关闭.png" />
+    <None Include="Resources\6e1c068fa0bf1f4bfbc99fdf6e717dd.png" />
+    <None Include="Resources\9bf25f880624e8df267263b310a0a93.png" />
+    <None Include="Resources\0c3e7ab50ef88c3a2e0407cd884802e.png" />
     <Content Include="V8_Net_Proxy_x64.dll" />
     <Content Include="V8_Net_Proxy_x86.dll" />
   </ItemGroup>
