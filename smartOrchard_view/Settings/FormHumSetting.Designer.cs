@@ -34,9 +34,12 @@
             this.input2 = new AntdUI.Input();
             this.input1 = new AntdUI.Input();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.label2 = new AntdUI.Label();
-            this.label3 = new AntdUI.Label();
             this.button3 = new AntdUI.Button();
+            this.label3 = new AntdUI.Label();
+            this.label2 = new AntdUI.Label();
+            this.input4 = new AntdUI.Input();
+            this.input5 = new AntdUI.Input();
+            this.button2 = new AntdUI.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
@@ -88,6 +91,29 @@
             this.panel1.Size = new System.Drawing.Size(379, 39);
             this.panel1.TabIndex = 6;
             // 
+            // button3
+            // 
+            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
+            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
+            this.button3.Location = new System.Drawing.Point(301, 3);
+            this.button3.Name = "button3";
+            this.button3.Shape = AntdUI.TShape.Circle;
+            this.button3.Size = new System.Drawing.Size(75, 36);
+            this.button3.TabIndex = 7;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(47, -6);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(135, 39);
+            this.label3.TabIndex = 6;
+            this.label3.Text = "湿度调节界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            // 
             // label2
             // 
             this.label2.BackColor = System.Drawing.Color.Transparent;
@@ -101,28 +127,33 @@
             this.label2.Text = "  ";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // label3
+            // input4
             // 
-            this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
-            this.label3.Location = new System.Drawing.Point(47, -6);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(135, 39);
-            this.label3.TabIndex = 6;
-            this.label3.Text = "湿度调节界面";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.input4.Location = new System.Drawing.Point(12, 139);
+            this.input4.Name = "input4";
+            this.input4.PrefixText = "定时：";
+            this.input4.Size = new System.Drawing.Size(357, 67);
+            this.input4.SuffixText = "min";
+            this.input4.TabIndex = 3;
+            this.input4.TextChanged += new System.EventHandler(this.input2_TextChanged);
             // 
-            // button3
+            // input5
             // 
-            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
-            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
-            this.button3.Location = new System.Drawing.Point(301, 3);
-            this.button3.Name = "button3";
-            this.button3.Shape = AntdUI.TShape.Circle;
-            this.button3.Size = new System.Drawing.Size(75, 36);
-            this.button3.TabIndex = 7;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
+            this.input5.Location = new System.Drawing.Point(12, 221);
+            this.input5.Name = "input5";
+            this.input5.PrefixText = "目标湿度：";
+            this.input5.Size = new System.Drawing.Size(357, 66);
+            this.input5.SuffixText = "%RH";
+            this.input5.TabIndex = 2;
+            // 
+            // button2
+            // 
+            this.button2.Location = new System.Drawing.Point(12, 305);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(350, 54);
+            this.button2.TabIndex = 5;
+            this.button2.Text = "启动";
+            this.button2.Type = AntdUI.TTypeMini.Primary;
             // 
             // FormHumSetting
             // 
@@ -131,7 +162,10 @@
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(374, 391);
             this.Controls.Add(this.panel1);
+            this.Controls.Add(this.button2);
+            this.Controls.Add(this.input5);
             this.Controls.Add(this.button1);
+            this.Controls.Add(this.input4);
             this.Controls.Add(this.input3);
             this.Controls.Add(this.input2);
             this.Controls.Add(this.input1);
@@ -155,5 +189,8 @@
         private AntdUI.Label label2;
         private AntdUI.Label label3;
         private AntdUI.Button button3;
+        private AntdUI.Input input4;
+        private AntdUI.Input input5;
+        private AntdUI.Button button2;
     }
 }

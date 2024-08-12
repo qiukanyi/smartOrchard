@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace smartOrchard_BLL
 {
-    public  class VariableInfoBll
+    public class VariableInfoBll
     {
         private VariableInfoDal _variableInfoDal = new VariableInfoDal();
 
@@ -34,5 +34,7 @@ namespace smartOrchard_BLL
         {
             return _variableInfoDal.FindAll(variable);
         }
+        
+
     }
 }

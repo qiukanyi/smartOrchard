@@ -128,18 +128,19 @@
             this.温度调节ToolStripMenuItem,
             this.湿度ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(125, 48);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(211, 80);
             // 
             // 温度调节ToolStripMenuItem
             // 
             this.温度调节ToolStripMenuItem.Name = "温度调节ToolStripMenuItem";
-            this.温度调节ToolStripMenuItem.Size = new System.Drawing.Size(124, 22);
+            this.温度调节ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
             this.温度调节ToolStripMenuItem.Text = "温度调节";
+            this.温度调节ToolStripMenuItem.Click += new System.EventHandler(this.温度调节ToolStripMenuItem_Click);
             // 
             // 湿度ToolStripMenuItem
             // 
             this.湿度ToolStripMenuItem.Name = "湿度ToolStripMenuItem";
-            this.湿度ToolStripMenuItem.Size = new System.Drawing.Size(124, 22);
+            this.湿度ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
             this.湿度ToolStripMenuItem.Text = "湿度调节";
             this.湿度ToolStripMenuItem.Click += new System.EventHandler(this.湿度ToolStripMenuItem_Click);
             // 
@@ -160,12 +161,12 @@
             this.contextMenuStrip2.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.二氧化碳浓度调节ToolStripMenuItem});
             this.contextMenuStrip2.Name = "contextMenuStrip2";
-            this.contextMenuStrip2.Size = new System.Drawing.Size(173, 26);
+            this.contextMenuStrip2.Size = new System.Drawing.Size(199, 28);
             // 
             // 二氧化碳浓度调节ToolStripMenuItem
             // 
             this.二氧化碳浓度调节ToolStripMenuItem.Name = "二氧化碳浓度调节ToolStripMenuItem";
-            this.二氧化碳浓度调节ToolStripMenuItem.Size = new System.Drawing.Size(172, 22);
+            this.二氧化碳浓度调节ToolStripMenuItem.Size = new System.Drawing.Size(198, 24);
             this.二氧化碳浓度调节ToolStripMenuItem.Text = "二氧化碳浓度调节";
             // 
             // pictureBox4
@@ -185,12 +186,12 @@
             this.contextMenuStrip3.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.关照调节ToolStripMenuItem});
             this.contextMenuStrip3.Name = "contextMenuStrip3";
-            this.contextMenuStrip3.Size = new System.Drawing.Size(125, 26);
+            this.contextMenuStrip3.Size = new System.Drawing.Size(139, 28);
             // 
             // 关照调节ToolStripMenuItem
             // 
             this.关照调节ToolStripMenuItem.Name = "关照调节ToolStripMenuItem";
-            this.关照调节ToolStripMenuItem.Size = new System.Drawing.Size(124, 22);
+            this.关照调节ToolStripMenuItem.Size = new System.Drawing.Size(138, 24);
             this.关照调节ToolStripMenuItem.Text = "光照调节";
             // 
             // pictureBox5

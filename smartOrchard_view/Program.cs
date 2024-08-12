@@ -68,10 +68,10 @@ namespace smartOrchard_view
             if (!File.Exists(path))
             {
                 // 使用文件流创建数据库文件，并写入初始化数据
-                using (FileStream fs = new FileStream(path, FileMode.Create))
-                {
+                using(FileStream fs = new FileStream(path, FileMode.Create))
+                { 
                     fs.Write(Resources.ssql, 0, Resources.ssql.Length);//这个地方记得加点东西--到时候应该会自动生成那个资源文件，生成之后再解开注释，没有就自己加
-                   fs.Flush(true);
+                    fs.Flush(true);
                 }
             }
 
@@ -97,6 +97,14 @@ namespace smartOrchard_view
             // 注册限制设置窗口，当需要时创建新的 FormLimitSetting 实例
             WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
 
+            //注册温度调节界面
+            WindowManager.RegisterWindow(nameof(FormTemSetting), () => new FormTemSetting());
+            //注册湿度调节界面
+            WindowManager.RegisterWindow(nameof(FormHumSetting), () => new FormHumSetting());
+            //注册二氧化碳调节界面
+            WindowManager.RegisterWindow(nameof(FormCO2Setting), () => new FormCO2Setting());
+            //注册光照调节界面
+            WindowManager.RegisterWindow(nameof(FormLightSetting), () => new FormLightSetting());
             //注册大棚界面
             WindowManager.RegisterWindow(nameof(FormGreenhouse), () => new FormGreenhouse());
         }
