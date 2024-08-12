@@ -88,6 +88,8 @@ namespace smartOrchard_view
             // 注册登录窗口，当需要时创建新的 FormLogin 实例
             WindowManager.RegisterWindow(nameof(FormLogin), () => new FormLogin());
 
+            WindowManager.RegisterWindow(nameof(FormFace), () => new FormFace());
+
             // 注册主窗口，当需要时创建新的 FormMain 实例
             WindowManager.RegisterWindow(nameof(FormMain), () => new FormMain());
 

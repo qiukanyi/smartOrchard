@@ -1,5 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\OpenCvSharp4.runtime.win.4.10.0.20240616\build\netstandard\OpenCvSharp4.runtime.win.props" Condition="Exists('..\packages\OpenCvSharp4.runtime.win.4.10.0.20240616\build\netstandard\OpenCvSharp4.runtime.win.props')" />
   <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.props" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" />
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <PropertyGroup>
@@ -55,8 +56,17 @@
     <Reference Include="GodSharp.Opc.Da.OpcAutomation, Version=2022.308.10.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\GodSharp.Opc.Da.OpcAutomation.2022.308.10\lib\net46\GodSharp.Opc.Da.OpcAutomation.dll</HintPath>
     </Reference>
+    <Reference Include="HmExtension.Camera, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\hongmao.HmExtension.Camera.1.0.1.4\lib\net461\HmExtension.Camera.dll</HintPath>
+    </Reference>
     <Reference Include="HmExtension.Commons, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\hongmao.HmExtension.1.0.1.4\lib\net461\HmExtension.Commons.dll</HintPath>
+    </Reference>
+    <Reference Include="HmExtension.Drawing, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\hongmao.HmExtension.Drawing.1.0.1.4\lib\net461\HmExtension.Drawing.dll</HintPath>
+    </Reference>
+    <Reference Include="HmExtension.Face, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\hongmao.HmExtension.Face.1.0.2\lib\net461\HmExtension.Face.dll</HintPath>
     </Reference>
     <Reference Include="HZH_Controls, Version=1.5.0.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\HZH_Controls.1.5.240416\lib\net40\HZH_Controls.dll</HintPath>
@@ -81,6 +91,9 @@
     </Reference>
     <Reference Include="Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
       <HintPath>..\packages\Newtonsoft.Json.13.0.3\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="OpenCvSharp, Version=1.0.0.0, Culture=neutral, PublicKeyToken=6adad1e807fea099, processorArchitecture=MSIL">
+      <HintPath>..\packages\OpenCvSharp4.4.10.0.20240616\lib\netstandard2.0\OpenCvSharp.dll</HintPath>
     </Reference>
     <Reference Include="SunnyUI, Version=3.6.8.1, Culture=neutral, PublicKeyToken=27d7d2e821d97aeb, processorArchitecture=MSIL">
       <HintPath>..\packages\SunnyUI.3.6.8.1\lib\net472\SunnyUI.dll</HintPath>
@@ -112,8 +125,8 @@
     <Reference Include="System.Numerics.Vectors, Version=4.1.4.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Numerics.Vectors.4.5.0\lib\net46\System.Numerics.Vectors.dll</HintPath>
     </Reference>
-    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
-      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.6.0.0\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
     </Reference>
     <Reference Include="System.Runtime.InteropServices.RuntimeInformation, Version=4.0.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>..\packages\System.Runtime.InteropServices.RuntimeInformation.4.3.0\lib\net45\System.Runtime.InteropServices.RuntimeInformation.dll</HintPath>
@@ -134,11 +147,20 @@
     <Reference Include="V8.Net, Version=1.1.8.0, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\V8.Net.1.1.8\lib\net461\V8.Net.dll</HintPath>
     </Reference>
+    <Reference Include="ViewFaceCore, Version=0.3.8.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\ViewFaceCore.0.3.8\lib\net461\ViewFaceCore.dll</HintPath>
+    </Reference>
+    <Reference Include="ViewFaceCore.Extension.SystemDrawing, Version=0.3.7.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\ViewFaceCore.Extension.SystemDrawing.0.3.7\lib\net461\ViewFaceCore.Extension.SystemDrawing.dll</HintPath>
+    </Reference>
     <Reference Include="zxing, Version=0.16.9.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
       <HintPath>..\packages\ZXing.Net.0.16.9\lib\net47\zxing.dll</HintPath>
     </Reference>
     <Reference Include="zxing.presentation, Version=0.16.9.0, Culture=neutral, PublicKeyToken=4e88037ac681fe60, processorArchitecture=MSIL">
       <HintPath>..\packages\ZXing.Net.0.16.9\lib\net47\zxing.presentation.dll</HintPath>
+    </Reference>
+    <Reference Include="摄像头枚举工具, Version=4.6.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <HintPath>..\packages\摄像头枚举工具.4.6.0\lib\net46\摄像头枚举工具.dll</HintPath>
     </Reference>
   </ItemGroup>
   <ItemGroup>
@@ -154,6 +176,12 @@
     </Compile>
     <Compile Include="FormCombined.Designer.cs">
       <DependentUpon>FormCombined.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormFace.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFace.Designer.cs">
+      <DependentUpon>FormFace.cs</DependentUpon>
     </Compile>
     <Compile Include="FormGreenhouse.cs">
       <SubType>Form</SubType>
@@ -184,6 +212,12 @@
     </Compile>
     <Compile Include="FormMonitor.Designer.cs">
       <DependentUpon>FormMonitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FormWeither.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWeither.Designer.cs">
+      <DependentUpon>FormWeither.cs</DependentUpon>
     </Compile>
     <Compile Include="FormMP4Play.cs">
       <SubType>Form</SubType>
@@ -242,6 +276,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormCombined.resx">
       <DependentUpon>FormCombined.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFace.resx">
+      <DependentUpon>FormFace.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormGreenhouse.resx">
       <DependentUpon>FormGreenhouse.cs</DependentUpon>
@@ -500,7 +537,24 @@
     <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.props'))" />
     <Error Condition="!Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\EntityFramework.6.4.4\build\EntityFramework.targets'))" />
     <Error Condition="!Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.118.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.118.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_detector.6.0.7\build\ViewFaceCore.model.face_detector.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_detector.6.0.7\build\ViewFaceCore.model.face_detector.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_landmarker_mask_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_mask_pts5.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_landmarker_mask_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_mask_pts5.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_landmarker_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_pts5.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_landmarker_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_pts5.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_landmarker_pts68.6.0.7\build\ViewFaceCore.model.face_landmarker_pts68.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_landmarker_pts68.6.0.7\build\ViewFaceCore.model.face_landmarker_pts68.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_recognizer.6.0.7\build\ViewFaceCore.model.face_recognizer.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_recognizer.6.0.7\build\ViewFaceCore.model.face_recognizer.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.model.face_recognizer_light.6.0.7\build\ViewFaceCore.model.face_recognizer_light.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.model.face_recognizer_light.6.0.7\build\ViewFaceCore.model.face_recognizer_light.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.runtime.win.x64.6.0.7\build\ViewFaceCore.runtime.win.x64.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.runtime.win.x64.6.0.7\build\ViewFaceCore.runtime.win.x64.targets'))" />
+    <Error Condition="!Exists('..\packages\ViewFaceCore.runtime.win.x86.6.0.7\build\ViewFaceCore.runtime.win.x86.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\ViewFaceCore.runtime.win.x86.6.0.7\build\ViewFaceCore.runtime.win.x86.targets'))" />
+    <Error Condition="!Exists('..\packages\OpenCvSharp4.runtime.win.4.10.0.20240616\build\netstandard\OpenCvSharp4.runtime.win.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\OpenCvSharp4.runtime.win.4.10.0.20240616\build\netstandard\OpenCvSharp4.runtime.win.props'))" />
   </Target>
   <Import Project="..\packages\EntityFramework.6.4.4\build\EntityFramework.targets" Condition="Exists('..\packages\EntityFramework.6.4.4\build\EntityFramework.targets')" />
   <Import Project="..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.118.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets" Condition="Exists('..\packages\Stub.System.Data.SQLite.Core.NetFramework.1.0.118.0\build\net46\Stub.System.Data.SQLite.Core.NetFramework.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_detector.6.0.7\build\ViewFaceCore.model.face_detector.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_detector.6.0.7\build\ViewFaceCore.model.face_detector.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_landmarker_mask_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_mask_pts5.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_landmarker_mask_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_mask_pts5.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_landmarker_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_pts5.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_landmarker_pts5.6.0.7\build\ViewFaceCore.model.face_landmarker_pts5.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_landmarker_pts68.6.0.7\build\ViewFaceCore.model.face_landmarker_pts68.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_landmarker_pts68.6.0.7\build\ViewFaceCore.model.face_landmarker_pts68.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_recognizer.6.0.7\build\ViewFaceCore.model.face_recognizer.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_recognizer.6.0.7\build\ViewFaceCore.model.face_recognizer.targets')" />
+  <Import Project="..\packages\ViewFaceCore.model.face_recognizer_light.6.0.7\build\ViewFaceCore.model.face_recognizer_light.targets" Condition="Exists('..\packages\ViewFaceCore.model.face_recognizer_light.6.0.7\build\ViewFaceCore.model.face_recognizer_light.targets')" />
+  <Import Project="..\packages\ViewFaceCore.runtime.win.x64.6.0.7\build\ViewFaceCore.runtime.win.x64.targets" Condition="Exists('..\packages\ViewFaceCore.runtime.win.x64.6.0.7\build\ViewFaceCore.runtime.win.x64.targets')" />
+  <Import Project="..\packages\ViewFaceCore.runtime.win.x86.6.0.7\build\ViewFaceCore.runtime.win.x86.targets" Condition="Exists('..\packages\ViewFaceCore.runtime.win.x86.6.0.7\build\ViewFaceCore.runtime.win.x86.targets')" />
 </Project>
