@@ -105,13 +105,29 @@ namespace smartOrchard_view
             if (img == null) // 检查图像是否为空  
                 return string.Empty; // 如果为空，返回空字符串  
 
-            string filePath = Path.Combine("your_image_directory", Guid.NewGuid() + ".png"); // 创建唯一文件名  
-            img.Save(filePath); // 保存图像到指定路径  
-            return filePath;// 返回文件路径 
-        }  
+            string directory = "your_image_directory"; // 确保替换为实际路径  
+            if (!Directory.Exists(directory)) // 检查目录是否存在  
+            {
+                Directory.CreateDirectory(directory); // 如果不存在，则创建目录  
+            }
+
+            string filePath = Path.Combine(directory, Guid.NewGuid() + ".png"); // 创建唯一文件名  
+
+            try
+            {
+                img.Save(filePath); // 保存图像到指定路径  
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"保存图像时发生错误: {ex.Message}", "错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
+                return string.Empty; // 返回空字符串以指示失败  
+            }
+
+            return filePath; // 返回文件路径   
+        }
 
 
-            private void button1_Click(object sender, EventArgs e)
+        private void button1_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(input1.Text))
             {
