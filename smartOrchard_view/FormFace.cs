@@ -42,24 +42,22 @@ namespace smartOrchard_view
             timer1.Start();
         }
 
-        private void button2_Click(object sender, EventArgs e)
-        {
-            if (input1.Text == "")
-            {
-                AntdUI.Message.error(this,"请输入注册名称!");
-            }
-            else
-            {
-                var img = pictureBox1.Image.Clone();
-                FaceHelper.RegisterFace((Image)img, input1.Text);
-            }
-            
-        }
+     
+        
 
         private async void button3_Click(object sender, EventArgs e)
         {
             var name = await FaceHelper.Match((Image)pictureBox1.Image.Clone());
-            MessageBox.Show($"识别到：{name}");
+           
+            if (name != null)
+            {
+                MessageBox.Show($"识别到：{name}");
+                WindowManager.Toggle(this, nameof(FormMP4Play));
+                timer1.Stop();
+                CameraHelper.CloseCamera();
+            }
+
+
         }
 
         private async void timer1_Tick(object sender, EventArgs e)
@@ -77,6 +75,11 @@ namespace smartOrchard_view
             stopwatch.Stop();
             Text = $"{stopwatch.ElapsedMilliseconds} ms";
             pictureBox1.Image = bitmap;
+        }
+
+        private void FormFace_Leave(object sender, EventArgs e)
+        {
+            CameraHelper.CloseCamera();
         }
     }
 }

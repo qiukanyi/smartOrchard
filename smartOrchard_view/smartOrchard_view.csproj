@@ -183,6 +183,12 @@
     <Compile Include="FormFace.Designer.cs">
       <DependentUpon>FormFace.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormFaceRegiest.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFaceRegiest.Designer.cs">
+      <DependentUpon>FormFaceRegiest.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormGreenhouse.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -279,6 +285,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormFace.resx">
       <DependentUpon>FormFace.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormFaceRegiest.resx">
+      <DependentUpon>FormFaceRegiest.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormGreenhouse.resx">
       <DependentUpon>FormGreenhouse.cs</DependentUpon>
