@@ -221,6 +221,46 @@
         "type": 0
     },
     {
+        "name": "1#虫情",
+        "code": "CQ1",
+        "type": 0
+    },
+    {
+        "name": "2#虫情",
+        "code": "CQ2",
+        "type": 0
+    },
+    {
+        "name": "3#虫情",
+        "code": "CQ3",
+        "type": 0
+    },
+    {
+        "name": "光照调节器光照强度",
+        "code": "GZ_TJQ_Gzqd",
+        "type": 0
+    },
+    {
+        "name": "温湿度调节器温度",
+        "code": "WSD_TJQ_Temp",
+        "type": 0
+    },
+    {
+        "name": "温湿度调节器湿度",
+        "code": "WSD_TJQ_Hum",
+        "type": 0
+    },
+    {
+        "name": "二氧化碳调节器CO2浓度",
+        "code": "CO2_TJQ_Nd",
+        "type": 0
+    },
+    {
+        "name": "弥雾器液位",
+        "code": "MWQ_level",
+        "type": 0
+    },
+    {
         "name": "1#喷头阀门",
         "code": "PT1",
         "type": 1
@@ -236,8 +276,23 @@
         "type": 1
     },
     {
+        "name": "4#喷头阀门",
+        "code": "PT4",
+        "type": 1
+    },
+    {
+        "name": "5#喷头阀门",
+        "code": "PT5",
+        "type": 1
+    },
+    {
         "name": "水肥阀门",
         "code": "SFF",
+        "type": 1
+    },
+    {
+        "name": "大棚阀门",
+        "code": "DP",
         "type": 1
     },
     {
@@ -262,17 +317,32 @@
     },
     {
         "name": "1#虫情测报灯",
-        "code": "CQ1",
+        "code": "CQ1_Lamp",
         "type": 1
     },
     {
         "name": "2#虫情测报灯",
-        "code": "CQ2",
+        "code": "CQ2_Lamp",
         "type": 1
     },
     {
         "name": "3#虫情测报灯",
-        "code": "CQ3",
+        "code": "CQ3_Lamp",
+        "type": 1
+    },
+    {
+        "name": "荧光捕虫器",
+        "code": "BCQ",
+        "type": 1
+    },
+    {
+        "name": "通风扇",
+        "code": "TFS",
+        "type": 1
+    },
+    {
+        "name": "弥雾器",
+        "code": "MWQ",
         "type": 1
     }
 ]</value>
