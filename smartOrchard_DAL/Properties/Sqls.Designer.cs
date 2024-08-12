@@ -76,6 +76,24 @@ namespace smartOrchard_DAL.Properties {
         }
         
         /// <summary>
+        ///   查找类似 create table if not exists DATA_REPORT(
+        ///    id integer primary key , -- 变量的唯一标识
+        ///    time text , -- 时间
+        ///    fertilizer real,--肥料用量
+        ///    electricity real , -- 耗电量
+        ///    water real , -- 用水量
+        ///    cost real , -- 成本
+        ///    revenue real, -- 营收
+        ///		profit real -- 利润
+        ///) 的本地化字符串。
+        /// </summary>
+        internal static string DDL_DATA_REPORT {
+            get {
+                return ResourceManager.GetString("DDL_DATA_REPORT", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   查找类似 create table if not exists user_info(
         ///    id integer primary key autoincrement,
         ///    username text not null,
