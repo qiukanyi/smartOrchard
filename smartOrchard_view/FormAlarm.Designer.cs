@@ -120,7 +120,7 @@
             this.Controls.Add(this.listView1);
             this.Controls.Add(this.divider1);
             this.Name = "FormAlarm";
-            this.Text = "FormAlarm";
+            this.Text = "报警界面";
             this.Initialize += new System.EventHandler(this.FormAlarm_Initialize);
             this.Load += new System.EventHandler(this.FormAlarm_Load);
             this.ResumeLayout(false);

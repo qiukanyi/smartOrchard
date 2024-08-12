@@ -683,6 +683,7 @@
             this.valve1.TabIndex = 11;
             this.valve1.TabStop = false;
             this.valve1.Tag = "PT1";
+            this.valve1.Click += new System.EventHandler(this.valve1_Click);
             // 
             // pictureBox12
             // 
@@ -927,7 +928,7 @@
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1636, 902);
+            this.ClientSize = new System.Drawing.Size(1556, 902);
             this.Controls.Add(this.uiSwitch1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button5);
@@ -1000,7 +1001,7 @@
             this.Controls.Add(this.pictureBox14);
             this.Name = "FormCombined";
             this.Tag = "SFF";
-            this.Text = "FormCombined";
+            this.Text = "组态界面";
             this.Initialize += new System.EventHandler(this.FormCombined_Initialize);
             this.Load += new System.EventHandler(this.FormCombined_Load);
             this.contextMenuStrip1.ResumeLayout(false);

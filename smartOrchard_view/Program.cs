@@ -99,6 +99,9 @@ namespace smartOrchard_view
 
             //注册大棚界面
             WindowManager.RegisterWindow(nameof(FormGreenhouse), () => new FormGreenhouse());
+
+            //注册登录视频界面
+            WindowManager.RegisterWindow(nameof(FormMP4Play), () => new FormMP4Play());
         }
 
         /// <summary>
