@@ -76,7 +76,7 @@
             this.pictureBox23 = new System.Windows.Forms.PictureBox();
             this.pictureBox1 = new System.Windows.Forms.PictureBox();
             this.valve3 = new System.Windows.Forms.PictureBox();
-            this.pictureBox13 = new System.Windows.Forms.PictureBox();
+            this.valve_Sff = new System.Windows.Forms.PictureBox();
             this.valve2 = new System.Windows.Forms.PictureBox();
             this.valve1 = new System.Windows.Forms.PictureBox();
             this.pictureBox12 = new System.Windows.Forms.PictureBox();
@@ -109,7 +109,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox23)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve3)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve_Sff)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).BeginInit();
@@ -648,17 +648,17 @@
             this.valve3.TabStop = false;
             this.valve3.Tag = "PT3";
             // 
-            // pictureBox13
+            // valve_Sff
             // 
-            this.pictureBox13.ContextMenuStrip = this.contextMenuStrip1;
-            this.pictureBox13.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox13.Location = new System.Drawing.Point(1215, 281);
-            this.pictureBox13.Name = "pictureBox13";
-            this.pictureBox13.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox13.TabIndex = 9;
-            this.pictureBox13.TabStop = false;
-            this.pictureBox13.Tag = "SFF";
+            this.valve_Sff.ContextMenuStrip = this.contextMenuStrip1;
+            this.valve_Sff.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve_Sff.Location = new System.Drawing.Point(1215, 281);
+            this.valve_Sff.Name = "valve_Sff";
+            this.valve_Sff.Size = new System.Drawing.Size(106, 54);
+            this.valve_Sff.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve_Sff.TabIndex = 9;
+            this.valve_Sff.TabStop = false;
+            this.valve_Sff.Tag = "SFF";
             // 
             // valve2
             // 
@@ -984,7 +984,7 @@
             this.Controls.Add(this.pictureBox23);
             this.Controls.Add(this.pictureBox1);
             this.Controls.Add(this.valve3);
-            this.Controls.Add(this.pictureBox13);
+            this.Controls.Add(this.valve_Sff);
             this.Controls.Add(this.valve2);
             this.Controls.Add(this.valve1);
             this.Controls.Add(this.pictureBox12);
@@ -1010,7 +1010,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox23)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve3)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve_Sff)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.valve1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).EndInit();
@@ -1074,7 +1074,7 @@
         private System.Windows.Forms.PictureBox pictureBox23;
         private System.Windows.Forms.PictureBox pictureBox1;
         private System.Windows.Forms.PictureBox valve3;
-        private System.Windows.Forms.PictureBox pictureBox13;
+        private System.Windows.Forms.PictureBox valve_Sff;
         private System.Windows.Forms.PictureBox valve2;
         private System.Windows.Forms.PictureBox valve1;
         private System.Windows.Forms.PictureBox pictureBox12;
