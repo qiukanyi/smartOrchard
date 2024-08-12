@@ -37,6 +37,7 @@
             this.flowLayoutPanel1 = new AntdUI.In.FlowLayoutPanel();
             this.button2 = new AntdUI.Button();
             this.button1 = new AntdUI.Button();
+            this.label3 = new AntdUI.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.SuspendLayout();
@@ -115,10 +116,19 @@
             this.button1.Type = AntdUI.TTypeMini.Primary;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
+            // label3
+            // 
+            this.label3.Location = new System.Drawing.Point(12, 410);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(348, 35);
+            this.label3.TabIndex = 5;
+            this.label3.Text = "加入官方QQ群：794286141，快速反馈";
+            // 
             // FormFeedback
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(800, 457);
+            this.Controls.Add(this.label3);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.panel2);
             this.Controls.Add(this.label2);
@@ -142,5 +152,6 @@
         private AntdUI.Button button2;
         private AntdUI.In.FlowLayoutPanel flowLayoutPanel1;
         private AntdUI.Input input1;
+        private AntdUI.Label label3;
     }
 }

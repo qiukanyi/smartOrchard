@@ -6,12 +6,15 @@ using System.Data.Common;
 using System.Data.Entity.Infrastructure.Design;
 using System.Data.SQLite;
 using System.Drawing;
+using System.IO;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using AntdUI;
+using smartOrchard_BLL;
 using smartOrchard_DAL;
+using smartOrchard_Model;
 using Sunny.UI;
 using ContextMenuStrip = System.Windows.Forms.ContextMenuStrip;
 
@@ -21,10 +24,14 @@ namespace smartOrchard_view
 {
     public partial class FormFeedback : UIPage
     {
+        private FeedbackBll feedbackBll; // 业务逻辑层的实例
+
         private List<string> imagePaths = new List<string>(); // 在类的顶部声明 imagePaths  
         private ContextMenuStrip contextMenu; 
         public FormFeedback()
         {
+            feedbackBll = new FeedbackBll();// 实例化业务逻辑层  
+
             InitializeComponent();
             // 设置一个FlowLayoutPanel来放置多个图片  
             // 初始化上下文菜单  
@@ -92,21 +99,53 @@ namespace smartOrchard_view
                 }
             }
         }
-        private void button1_Click(object sender, EventArgs e)
+        // 保存图像到指定目录并返回其文件路径  
+        private string SaveImage(Image img)
+        {
+            if (img == null) // 检查图像是否为空  
+                return string.Empty; // 如果为空，返回空字符串  
+
+            string filePath = Path.Combine("your_image_directory", Guid.NewGuid() + ".png"); // 创建唯一文件名  
+            img.Save(filePath); // 保存图像到指定路径  
+            return filePath;// 返回文件路径 
+        }  
+
+
+            private void button1_Click(object sender, EventArgs e)
         {
             if (string.IsNullOrWhiteSpace(input1.Text))
             {
                 // 显示错误消息  
                 MessageBox.Show("具体问题不能为空，请提供有效值。", "输入错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
 
-                // 终止后续逻辑（如果有的话）  
-                return;
+               
             }
             else
             {
-                
+                string userQuestion = input1.Text; // 获取用户输入的问题  
+                List<string> imagePaths = new List<string>(); // 存储图像路径的列表  
+
+                // 遍历 flowLayoutPanel1 中的控件，查找 PictureBox 并保存其图像路径  
+                foreach (Control control in flowLayoutPanel1.Controls)
+                {
+                    if (control is PictureBox pictureBox) // 判断是否为 PictureBox  
+                    {
+                        string imagePath = SaveImage(pictureBox.Image); // 保存图像并获取路径  
+                        if (!string.IsNullOrEmpty(imagePath)) // 确保路径有效  
+                        {
+                            imagePaths.Add(imagePath); // 将图像路径添加到列表  
+                        }
+                    }
+                }
+                // 将用户问题和所有图像路径转换为字符串（如果需要，可以自定义格式）  
+                string images = string.Join(";", imagePaths);
+
+                feedbackBll.SubmitFeedback(userQuestion, images); // 提交反馈  
+                MessageBox.Show("反馈已提交!"); // 显示提交成功的消息  
             }
-        }
+           }      
+
     }
-}
+    }
+
 

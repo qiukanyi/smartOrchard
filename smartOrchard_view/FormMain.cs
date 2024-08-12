@@ -28,6 +28,8 @@ namespace smartOrchard_view
             uiTabControl1.AddPage(new FormHistory());
             uiTabControl1.AddPage(new FormAlarm());
             uiTabControl1 .AddPage(new FormGreenhouse());
+            uiTabControl1 .AddPage(new FormGreenhouse());
+            uiTabControl1 .AddPage(new FormFeedback());
         }
 
         private void button1_Click(object sender, EventArgs e)
