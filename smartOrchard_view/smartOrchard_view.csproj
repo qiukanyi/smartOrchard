@@ -177,6 +177,12 @@
     <Compile Include="FormCombined.Designer.cs">
       <DependentUpon>FormCombined.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormDataReport.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormDataReport.Designer.cs">
+      <DependentUpon>FormDataReport.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormFace.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -312,6 +318,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormCombined.resx">
       <DependentUpon>FormCombined.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormDataReport.resx">
+      <DependentUpon>FormDataReport.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormFace.resx">
       <DependentUpon>FormFace.cs</DependentUpon>
