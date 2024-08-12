@@ -49,24 +49,24 @@
             this.ucConduit14 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit13 = new HZH_Controls.Controls.UCConduit();
             this.label4 = new AntdUI.Label();
-            this.valve2 = new System.Windows.Forms.PictureBox();
+            this.valve4 = new System.Windows.Forms.PictureBox();
             this.pictureBox9 = new System.Windows.Forms.PictureBox();
             this.pictureBox11 = new System.Windows.Forms.PictureBox();
             this.pictureBox8 = new System.Windows.Forms.PictureBox();
             this.pictureBox10 = new System.Windows.Forms.PictureBox();
-            this.pictureBox12 = new System.Windows.Forms.PictureBox();
+            this.valve_Dp = new System.Windows.Forms.PictureBox();
             this.label1 = new AntdUI.Label();
             this.ucConduit1 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit2 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit3 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit4 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit8 = new HZH_Controls.Controls.UCConduit();
-            this.pictureBox13 = new System.Windows.Forms.PictureBox();
+            this.valve5 = new System.Windows.Forms.PictureBox();
             this.ucConduit5 = new HZH_Controls.Controls.UCConduit();
             this.EnviromentlightTb = new AntdUI.Label();
             this.EnviromentHumTB = new AntdUI.Label();
             this.EnviromentTemTB = new AntdUI.Label();
-            this.label2 = new AntdUI.Label();
+            this.CO2_concentrationTb = new AntdUI.Label();
             this.label3 = new AntdUI.Label();
             this.label5 = new AntdUI.Label();
             this.label6 = new AntdUI.Label();
@@ -81,6 +81,8 @@
             this.label12 = new AntdUI.Label();
             this.label13 = new AntdUI.Label();
             this.label14 = new AntdUI.Label();
+            this.contextMenuStrip4 = new System.Windows.Forms.ContextMenuStrip(this.components);
+            this.toolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
@@ -91,13 +93,14 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.valve2)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve_Dp)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve5)).BeginInit();
+            this.contextMenuStrip4.SuspendLayout();
             this.SuspendLayout();
             // 
             // pictureBox1
@@ -128,19 +131,19 @@
             this.温度调节ToolStripMenuItem,
             this.湿度ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(211, 80);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(139, 52);
             // 
             // 温度调节ToolStripMenuItem
             // 
             this.温度调节ToolStripMenuItem.Name = "温度调节ToolStripMenuItem";
-            this.温度调节ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.温度调节ToolStripMenuItem.Size = new System.Drawing.Size(138, 24);
             this.温度调节ToolStripMenuItem.Text = "温度调节";
             this.温度调节ToolStripMenuItem.Click += new System.EventHandler(this.温度调节ToolStripMenuItem_Click);
             // 
             // 湿度ToolStripMenuItem
             // 
             this.湿度ToolStripMenuItem.Name = "湿度ToolStripMenuItem";
-            this.湿度ToolStripMenuItem.Size = new System.Drawing.Size(210, 24);
+            this.湿度ToolStripMenuItem.Size = new System.Drawing.Size(138, 24);
             this.湿度ToolStripMenuItem.Text = "湿度调节";
             this.湿度ToolStripMenuItem.Click += new System.EventHandler(this.湿度ToolStripMenuItem_Click);
             // 
@@ -297,16 +300,17 @@
             this.label4.TabIndex = 70;
             this.label4.Text = "4#喷头";
             // 
-            // valve2
+            // valve4
             // 
-            this.valve2.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.valve2.Location = new System.Drawing.Point(363, 427);
-            this.valve2.Name = "valve2";
-            this.valve2.Size = new System.Drawing.Size(106, 54);
-            this.valve2.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.valve2.TabIndex = 62;
-            this.valve2.TabStop = false;
-            this.valve2.Tag = "PT2";
+            this.valve4.ContextMenuStrip = this.contextMenuStrip4;
+            this.valve4.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve4.Location = new System.Drawing.Point(363, 427);
+            this.valve4.Name = "valve4";
+            this.valve4.Size = new System.Drawing.Size(106, 54);
+            this.valve4.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve4.TabIndex = 62;
+            this.valve4.TabStop = false;
+            this.valve4.Tag = "PT4";
             // 
             // pictureBox9
             // 
@@ -348,16 +352,17 @@
             this.pictureBox10.TabIndex = 66;
             this.pictureBox10.TabStop = false;
             // 
-            // pictureBox12
+            // valve_Dp
             // 
-            this.pictureBox12.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox12.Location = new System.Drawing.Point(1047, 348);
-            this.pictureBox12.Name = "pictureBox12";
-            this.pictureBox12.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox12.TabIndex = 62;
-            this.pictureBox12.TabStop = false;
-            this.pictureBox12.Tag = "PT2";
+            this.valve_Dp.ContextMenuStrip = this.contextMenuStrip4;
+            this.valve_Dp.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve_Dp.Location = new System.Drawing.Point(1047, 348);
+            this.valve_Dp.Name = "valve_Dp";
+            this.valve_Dp.Size = new System.Drawing.Size(106, 54);
+            this.valve_Dp.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve_Dp.TabIndex = 62;
+            this.valve_Dp.TabStop = false;
+            this.valve_Dp.Tag = "DP";
             // 
             // label1
             // 
@@ -432,16 +437,17 @@
             this.ucConduit8.Size = new System.Drawing.Size(723, 12);
             this.ucConduit8.TabIndex = 82;
             // 
-            // pictureBox13
+            // valve5
             // 
-            this.pictureBox13.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
-            this.pictureBox13.Location = new System.Drawing.Point(738, 429);
-            this.pictureBox13.Name = "pictureBox13";
-            this.pictureBox13.Size = new System.Drawing.Size(106, 54);
-            this.pictureBox13.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
-            this.pictureBox13.TabIndex = 62;
-            this.pictureBox13.TabStop = false;
-            this.pictureBox13.Tag = "PT2";
+            this.valve5.ContextMenuStrip = this.contextMenuStrip4;
+            this.valve5.Image = global::smartOrchard_view.Properties.Resources.阀门关闭;
+            this.valve5.Location = new System.Drawing.Point(738, 429);
+            this.valve5.Name = "valve5";
+            this.valve5.Size = new System.Drawing.Size(106, 54);
+            this.valve5.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
+            this.valve5.TabIndex = 62;
+            this.valve5.TabStop = false;
+            this.valve5.Tag = "PT5";
             // 
             // ucConduit5
             // 
@@ -489,16 +495,16 @@
             this.EnviromentTemTB.Text = "0";
             this.EnviromentTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
-            // label2
+            // CO2_concentrationTb
             // 
-            this.label2.Location = new System.Drawing.Point(595, 277);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(72, 33);
-            this.label2.Suffix = "mg/m³";
-            this.label2.TabIndex = 86;
-            this.label2.Tag = "QXZ_A_Temp";
-            this.label2.Text = "0";
-            this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
+            this.CO2_concentrationTb.Location = new System.Drawing.Point(595, 277);
+            this.CO2_concentrationTb.Name = "CO2_concentrationTb";
+            this.CO2_concentrationTb.Size = new System.Drawing.Size(72, 33);
+            this.CO2_concentrationTb.Suffix = "mg/m³";
+            this.CO2_concentrationTb.TabIndex = 86;
+            this.CO2_concentrationTb.Tag = "QXZ_A_Temp";
+            this.CO2_concentrationTb.Text = "0";
+            this.CO2_concentrationTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // label3
             // 
@@ -621,6 +627,20 @@
             this.label14.TabIndex = 91;
             this.label14.Text = "开启";
             // 
+            // contextMenuStrip4
+            // 
+            this.contextMenuStrip4.ImageScalingSize = new System.Drawing.Size(20, 20);
+            this.contextMenuStrip4.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.toolStripMenuItem1});
+            this.contextMenuStrip4.Name = "contextMenuStrip3";
+            this.contextMenuStrip4.Size = new System.Drawing.Size(139, 28);
+            // 
+            // toolStripMenuItem1
+            // 
+            this.toolStripMenuItem1.Name = "toolStripMenuItem1";
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(138, 24);
+            this.toolStripMenuItem1.Text = "映射配置";
+            // 
             // FormGreenhouse
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -639,7 +659,7 @@
             this.Controls.Add(this.label6);
             this.Controls.Add(this.label5);
             this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
+            this.Controls.Add(this.CO2_concentrationTb);
             this.Controls.Add(this.EnviromentTemTB);
             this.Controls.Add(this.EnviromentHumTB);
             this.Controls.Add(this.label11);
@@ -657,9 +677,9 @@
             this.Controls.Add(this.ucConduit13);
             this.Controls.Add(this.label1);
             this.Controls.Add(this.label4);
-            this.Controls.Add(this.pictureBox13);
-            this.Controls.Add(this.pictureBox12);
-            this.Controls.Add(this.valve2);
+            this.Controls.Add(this.valve5);
+            this.Controls.Add(this.valve_Dp);
+            this.Controls.Add(this.valve4);
             this.Controls.Add(this.pictureBox10);
             this.Controls.Add(this.pictureBox9);
             this.Controls.Add(this.pictureBox8);
@@ -684,13 +704,14 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.valve2)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox9)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox11)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox8)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox10)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox12)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.pictureBox13)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve_Dp)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.valve5)).EndInit();
+            this.contextMenuStrip4.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -710,24 +731,24 @@
         private HZH_Controls.Controls.UCConduit ucConduit14;
         private HZH_Controls.Controls.UCConduit ucConduit13;
         private AntdUI.Label label4;
-        private System.Windows.Forms.PictureBox valve2;
+        private System.Windows.Forms.PictureBox valve4;
         private System.Windows.Forms.PictureBox pictureBox9;
         private System.Windows.Forms.PictureBox pictureBox11;
         private System.Windows.Forms.PictureBox pictureBox8;
         private System.Windows.Forms.PictureBox pictureBox10;
-        private System.Windows.Forms.PictureBox pictureBox12;
+        private System.Windows.Forms.PictureBox valve_Dp;
         private AntdUI.Label label1;
         private HZH_Controls.Controls.UCConduit ucConduit1;
         private HZH_Controls.Controls.UCConduit ucConduit2;
         private HZH_Controls.Controls.UCConduit ucConduit3;
         private HZH_Controls.Controls.UCConduit ucConduit4;
         private HZH_Controls.Controls.UCConduit ucConduit8;
-        private System.Windows.Forms.PictureBox pictureBox13;
+        private System.Windows.Forms.PictureBox valve5;
         private HZH_Controls.Controls.UCConduit ucConduit5;
         private AntdUI.Label EnviromentlightTb;
         private AntdUI.Label EnviromentHumTB;
         private AntdUI.Label EnviromentTemTB;
-        private AntdUI.Label label2;
+        private AntdUI.Label CO2_concentrationTb;
         private AntdUI.Label label3;
         private AntdUI.Label label5;
         private AntdUI.Label label6;
@@ -749,5 +770,7 @@
         private AntdUI.Label label12;
         private AntdUI.Label label13;
         private AntdUI.Label label14;
+        private System.Windows.Forms.ContextMenuStrip contextMenuStrip4;
+        private System.Windows.Forms.ToolStripMenuItem toolStripMenuItem1;
     }
 }

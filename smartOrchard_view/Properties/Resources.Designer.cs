@@ -319,16 +319,17 @@ namespace smartOrchard_view.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
-        internal static System.Drawing.Bitmap GetResources()
-        {
-            object obj = ResourceManager.GetObject("Resources", resourceCulture);
-            return ((System.Drawing.Bitmap)(obj));
+        internal static System.Drawing.Bitmap MyResources {
+            get {
+                object obj = ResourceManager.GetObject("MyResources", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
         }
-
+        
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
@@ -417,8 +418,10 @@ namespace smartOrchard_view.Properties {
         ///        &quot;type&quot;: 0
         ///    },
         ///    {
-        ///        &quot;name&quot;: &quot;1#喷头阀门&quot;,
-        ///        &quot;cod [字符串的其余部分被截断]&quot;; 的本地化字符串。
+        ///        &quot;name&quot;: &quot;1#虫情&quot;,
+        ///        &quot;code&quot;: &quot;CQ1&quot;,
+        ///        &quot;type&quot;: 0
+        ///  [字符串的其余部分被截断]&quot;; 的本地化字符串。
         /// </summary>
         internal static string VARIABLE_INFOS {
             get {
