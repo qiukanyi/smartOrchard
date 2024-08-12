@@ -176,6 +176,12 @@
     <Compile Include="FormMonitor.Designer.cs">
       <DependentUpon>FormMonitor.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormWeither.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormWeither.Designer.cs">
+      <DependentUpon>FormWeither.cs</DependentUpon>
+    </Compile>
     <Compile Include="LabelExtension.cs" />
     <Compile Include="MessageExtension.cs" />
     <Compile Include="Models\AbstractSwitch.cs" />
@@ -218,6 +224,9 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormMain.resx">
       <DependentUpon>FormMain.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FormWeither.resx">
+      <DependentUpon>FormWeither.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Properties\Resources.resx">
       <Generator>ResXFileCodeGenerator</Generator>

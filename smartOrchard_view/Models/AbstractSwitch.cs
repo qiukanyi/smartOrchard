@@ -70,6 +70,7 @@ public abstract class AbstractSwitch
 
         }
     }
+
     public void Subscribed()
     {
         var variableTagsMappings = vtmb.Get($"{_pictureBox.Tag}");
@@ -80,6 +81,7 @@ public abstract class AbstractSwitch
             statusPropertyItem.OnValueChange += StatusPropertyItemOnOnValueChange;
         }
     }
+
     void StatusPropertyItemOnOnValueChange(TagValue ov, TagValue nv)
     {
         if (IsAuto)
