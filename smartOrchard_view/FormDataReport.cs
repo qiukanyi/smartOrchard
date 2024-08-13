@@ -15,6 +15,7 @@ using System.Windows.Forms.DataVisualization.Charting;
 using smartOrchard_Model;
 using Massage = AntdUI.Message;
 using static System.Windows.Forms.VisualStyles.VisualStyleElement;
+using static smartOrchard_BLL.DataReportBll;
 
 namespace smartOrchard_view
 {
@@ -27,7 +28,43 @@ namespace smartOrchard_view
         public FormDataReport()
         {
             InitializeComponent();
+            DataReportChanged += DataReportBll_DataReportChanged;
         }
+
+        #region 订阅
+        private void DataReportBll_DataReportChanged(object sender, DataReportChangedEventArgs e)
+        {
+            // 可以在这里添加代码，以在数据变更时更新UI
+            // 例如，重新加载ListView
+            listView1.Items.Clear();
+            var dataReports = datareportbll.FindAll();
+            foreach (var dataReport in dataReports)
+            {
+                dataReport.Profit = dataReport.Revenue - dataReport.Cost;
+
+                var listViewItem = new ListViewItem(new string[]
+                 {
+                    dataReport.Id.ToString(),
+                    dataReport.Time.ToString(),
+                    dataReport.Fertilizer.ToString(),
+                    dataReport.Electricity.ToString(),
+                    dataReport.Water.ToString(),
+                    dataReport.Cost.ToString(),
+                    dataReport.Revenue.ToString(),
+                    dataReport.Profit.ToString()
+                 });
+                listView1.Items.Insert(0, listViewItem);
+            }
+        }
+
+        // 窗体关闭时取消订阅事件
+        protected override void OnFormClosing(FormClosingEventArgs e)
+        {
+            // 取消订阅数据变更事件
+            DataReportChanged -= DataReportBll_DataReportChanged;
+            base.OnFormClosing(e);
+        } 
+        #endregion
 
         private void FormDataReport_Initialize(object sender, EventArgs e)
         {
@@ -218,8 +255,6 @@ namespace smartOrchard_view
             #endregion
         }
 
-
-
-
+        
     }
 }
