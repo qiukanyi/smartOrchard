@@ -13,20 +13,29 @@ namespace smartOrchard_BLL
     {
         private DataReportDal _dataReportDal = new DataReportDal();
 
+        #region 委托与事件
         //定义委托
+        /* DataReportChangedEventHandler定义了事件处理程序必须遵循的签名。
+         * 它允许我们将方法链接到事件上，这样当事件被触发时，链接的方法（即事件处理程序）将被执行。*/
         public delegate void DataReportChangedEventHandler(object sender, DataReportChangedEventArgs e);
-        // 事件参数类
+
+        //定义事件参数类,用于传递与事件相关的数据
+        /* DataReportChangedEventArgs包含了一个DataReport类型的属性ChangedDataReport，
+         * 它携带了触发事件时相关的数据报告信息*/
         public class DataReportChangedEventArgs : EventArgs
         {
             public DataReport ChangedDataReport { get; }
-
             public DataReportChangedEventArgs(DataReport dataReport)
             {
                 ChangedDataReport = dataReport;
             }
         }
+
         //定义更改事件
-        public static event DataReportChangedEventHandler DataReportChanged;
+        /*事件本身是基于委托的，它作为类的一个成员存在，允许对象订阅和接收事件通知*/
+        public static event DataReportChangedEventHandler DataReportChanged; 
+        #endregion
+
 
         /// <summary>
         /// 保存
@@ -48,10 +57,10 @@ namespace smartOrchard_BLL
             {
                 OnDataReportChanged(new DataReportChangedEventArgs(dataReport));
             }
-
             return isSaved;
         }
 
+        //用于触发事件的方法
         protected static void OnDataReportChanged(DataReportChangedEventArgs e)
         {
             DataReportChanged?.Invoke(null, e);

@@ -28,45 +28,25 @@ namespace smartOrchard_view
         public FormDataReport()
         {
             InitializeComponent();
-            DataReportChanged += DataReportBll_DataReportChanged;
+            // 订阅Bll层的事件
+            DataReportBll.DataReportChanged += OnDataReportChanged;
         }
 
-        #region 订阅
-        private void DataReportBll_DataReportChanged(object sender, DataReportChangedEventArgs e)
+        // 事件处理方法
+        private void OnDataReportChanged(object sender, DataReportChangedEventArgs e)
         {
-            // 可以在这里添加代码，以在数据变更时更新UI
-            // 例如，重新加载ListView
-            listView1.Items.Clear();
-            var dataReports = datareportbll.FindAll();
-            foreach (var dataReport in dataReports)
-            {
-                dataReport.Profit = dataReport.Revenue - dataReport.Cost;
-
-                var listViewItem = new ListViewItem(new string[]
-                 {
-                    dataReport.Id.ToString(),
-                    dataReport.Time.ToString(),
-                    dataReport.Fertilizer.ToString(),
-                    dataReport.Electricity.ToString(),
-                    dataReport.Water.ToString(),
-                    dataReport.Cost.ToString(),
-                    dataReport.Revenue.ToString(),
-                    dataReport.Profit.ToString()
-                 });
-                listView1.Items.Insert(0, listViewItem);
-            }
+            // 这里可以访问UI线程，因为事件处理是在UI线程中触发的
+            // 刷新ListView
+            RefreshListView();
         }
-
-        // 窗体关闭时取消订阅事件
-        protected override void OnFormClosing(FormClosingEventArgs e)
-        {
-            // 取消订阅数据变更事件
-            DataReportChanged -= DataReportBll_DataReportChanged;
-            base.OnFormClosing(e);
-        } 
-        #endregion
 
         private void FormDataReport_Initialize(object sender, EventArgs e)
+        {
+            // 绑定表格
+            RefreshListView();
+        }
+
+        private void RefreshListView()
         {
             //绑定表格
             listView1.Items.Clear();
@@ -86,8 +66,13 @@ namespace smartOrchard_view
                     dataReport.Revenue.ToString(),
                     dataReport.Profit.ToString()
                  });
-                listView1.Items.Insert(0, listViewItem);
+                listView1.Items.Add(listViewItem);
             }
+        }
+        //取消订阅事件，以避免内存泄漏
+        public void UnsubscribeEvents()
+        {
+            DataReportBll.DataReportChanged -= OnDataReportChanged;
         }
 
         private void listView1_SelectedIndexChanged(object sender, EventArgs e)
