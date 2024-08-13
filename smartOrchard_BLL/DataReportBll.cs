@@ -47,5 +47,6 @@ namespace smartOrchard_BLL
         {
             return _dataReportDal.Get(id);
         }
+
     }
 }

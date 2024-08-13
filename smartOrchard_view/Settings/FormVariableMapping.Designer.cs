@@ -44,9 +44,9 @@
             this.button2 = new AntdUI.Button();
             this.panel3 = new AntdUI.Panel();
             this.panel4 = new AntdUI.Panel();
-            this.label2 = new AntdUI.Label();
-            this.label3 = new AntdUI.Label();
             this.button3 = new AntdUI.Button();
+            this.label3 = new AntdUI.Label();
+            this.label2 = new AntdUI.Label();
             this.panel1.SuspendLayout();
             this.panel2.SuspendLayout();
             this.panel3.SuspendLayout();
@@ -193,6 +193,29 @@
             this.panel4.TabIndex = 7;
             this.panel4.Text = "panel4";
             // 
+            // button3
+            // 
+            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
+            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
+            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
+            this.button3.Location = new System.Drawing.Point(350, 4);
+            this.button3.Name = "button3";
+            this.button3.Shape = AntdUI.TShape.Circle;
+            this.button3.Size = new System.Drawing.Size(75, 36);
+            this.button3.TabIndex = 5;
+            this.button3.Click += new System.EventHandler(this.button3_Click);
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(47, -6);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(143, 39);
+            this.label3.TabIndex = 4;
+            this.label3.Text = "变量映射界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            // 
             // label2
             // 
             this.label2.BackColor = System.Drawing.Color.Transparent;
@@ -205,29 +228,6 @@
             this.label2.TabIndex = 3;
             this.label2.Text = "  ";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
-            // 
-            // label3
-            // 
-            this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
-            this.label3.Location = new System.Drawing.Point(47, -6);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(129, 39);
-            this.label3.TabIndex = 4;
-            this.label3.Text = "变量映射界面";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            // 
-            // button3
-            // 
-            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
-            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
-            this.button3.Location = new System.Drawing.Point(350, 4);
-            this.button3.Name = "button3";
-            this.button3.Shape = AntdUI.TShape.Circle;
-            this.button3.Size = new System.Drawing.Size(75, 36);
-            this.button3.TabIndex = 5;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
             // 
             // FormVariableMapping
             // 
