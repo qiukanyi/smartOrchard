@@ -55,7 +55,7 @@ namespace smartOrchard_view
             if (name != null)
             {
                 MessageBox.Show($"识别到：{name}");
-                WindowManager.Toggle(this, nameof(FormMP4Play));
+                WindowManager.Toggle(this, nameof(FormMain ));
                 timer1.Stop();
                 CameraHelper.CloseCamera();
             }

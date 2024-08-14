@@ -109,7 +109,7 @@ namespace smartOrchard_view
             WindowManager.RegisterWindow(nameof(FormDataReport), () => new FormDataReport());
 
             //注册登录视频界面
-            WindowManager.RegisterWindow(nameof(FormMP4Play), () => new FormMP4Play());
+            //WindowManager.RegisterWindow(nameof(FormMP4Play), () => new FormMP4Play());
 
             //注册面部识别注册界面
             WindowManager.RegisterWindow(nameof(FormFaceRegiest), () => new FormFaceRegiest());

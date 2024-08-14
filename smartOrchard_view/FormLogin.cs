@@ -62,7 +62,7 @@ namespace smartOrchard_view
            // var userInfo = bll.Login(Username, Password);
             if (usernameTb.Text  =="admin"&&passwordTb.Text == "123")
             {
-                WindowManager.Toggle(this, nameof(FormMP4Play));
+                WindowManager.Toggle(this, nameof(FormMain ));
             }
             else
             {
@@ -80,9 +80,6 @@ namespace smartOrchard_view
             WindowManager.Toggle(this, nameof(FormFace ));
         }
 
-        private void FormLogin_Load(object sender, EventArgs e)
-        {
-
-        }
+       
     }
 }
