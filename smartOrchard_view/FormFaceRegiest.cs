@@ -56,6 +56,7 @@ namespace smartOrchard_view
                 var img = pictureBox1.Image.Clone();
                 FaceHelper.RegisterFace((Image)img, input1.Text);
                 MessageBox .Show ("注册成功！");
+                input1.Text = "";
             }
         }
 
