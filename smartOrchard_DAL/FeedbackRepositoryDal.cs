@@ -14,7 +14,7 @@ namespace smartOrchard_DAL
 
         public FeedbackRepositoryDal()
         {
-            string dbFilePath = @"D:\新建文件夹\smartOrchard_view\bin\Debug\config\ssql.db";
+            string dbFilePath = "D:\\2024年上半年作业\\二阶段智慧果园2\\smartOrchard_view\\bin\\Debug\\config\\ssql.db";
             connectionString = $"Data Source={dbFilePath};Version=3;";
         }
 
