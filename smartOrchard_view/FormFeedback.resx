@@ -117,15 +117,37 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="axWindowsMediaPlayer1.OcxState" mimetype="application/x-microsoft.net.object.binary.base64">
+  <data name="label1.PrefixSvg" xml:space="preserve">
+    <value>&lt;svg t="1723167384943" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="4281" width="200" height="200"&gt;&lt;path d="M512 63.2c-212 0-384 172-384 384 0 184.8 131.2 340 305.6 376l80 138.4 80-138.4c172.8-38.4 302.4-192 302.4-376 0-212-172-384-384-384zM544 704h-64v-64h64v64z m66.4-312.8l-28.8 29.6c-22.4 24-37.6 44-37.6 91.2v64h-64v-79.2c0-35.2 14.4-68.8 37.6-92l40-40.8c12-11.2 19.2-27.2 19.2-45.6 0-35.2-28.8-64-64-64S448 284 448 319.2h-64c0-71.2 57.6-128.8 128.8-128.8 71.2 0 128.8 57.6 128.8 128.8-0.8 28-12.8 54.4-31.2 72z" p-id="4282" fill="#1296db"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <data name="label2.PrefixSvg" xml:space="preserve">
+    <value>&lt;svg t="1723168342068" class="icon" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" p-id="5454" width="200" height="200"&gt;&lt;path d="M906.666667 160v704h-768v-704h768z m-167.061334 366.4l-216.405333 180.096-140.565333-110.890667L202.666667 741.141333V800h640v-188.117333l-103.061334-85.482667zM842.666667 224h-640v434.837333l179.477333-145.130666 139.968 110.421333 217.450667-180.906667 103.104 85.504V224z m-437.333334 42.666667a96 96 0 1 1 0 192 96 96 0 0 1 0-192z m0 64a32 32 0 1 0 0 64 32 32 0 0 0 0-64z" fill="#1677FF" p-id="5455"&gt;&lt;/path&gt;&lt;/svg&gt;</value>
+  </data>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="button2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFdTeXN0ZW0uV2luZG93cy5Gb3JtcywgVmVyc2lvbj00LjAuMC4w
-        LCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPWI3N2E1YzU2MTkzNGUwODkFAQAAACFTeXN0
-        ZW0uV2luZG93cy5Gb3Jtcy5BeEhvc3QrU3RhdGUBAAAABERhdGEHAgIAAAAJAwAAAA8DAAAA1QAAAAIB
-        AAAAAQAAAAAAAAAAAAAAAMAAAAABAwAACAAeAAAARAA6AFwAXE8aTlwAAF80WcaJkZguAG0AcAA0AAAA
-        BQAAAAAAAADwPwMAAAAAAAUAAAAAAAAAAAAIAAIAAAAAAAMAAQAAAAsA//8DAAAAAAALAP//CAACAAAA
-        AAADADIAAAALAAAACAAKAAAAbgBvAG4AZQAAAAsA//8LAP//CwD//wsA//8LAP//CAACAAAAAAAIAAIA
-        AAAAAAgAAgAAAAAACAACAAAAAAALAAAAJUIAADUlAAAL
+        iVBORw0KGgoAAAANSUhEUgAAAMgAAADICAYAAACtWK6eAAAABGdBTUEAALGPC/xhBQAABLpJREFUeF7t
+        27+LHGUAxvH8AVaCNoIK6WLY3TOFAQk2KoIgejvDBZuonWIjiJUgWIh2gSgaFURMYZdCCGiliD9RUSSt
+        peZ25nKxMCD+iBPyFnEzPt4RNtmb+3zgwSLZd4bN+9WE4B4AAAAAAAAAAAAYgn317IZR1RyeTNujk6p9
+        bbI6e2z0yJmbyw/D7jSu21vGVfvquGou9K2L5d2VemNf+emwe3T/tTjSxfFHXxhXbNo8Uz4Gw3dg7dze
+        3hDCRtXsUPk4DFv3W6t3+iLIaz8qH4fhuvTnjr4A/n+jaXtXOQaGaVS3T/Zd/q2s+0P7S+UYGKbuop+Y
+        v/hbXRfI5+UYGKbuon8zf/G3sfVyDAxTd8k35y79tlaOgWHqu/TbWTkGhmlUNR/3XfytrhwDw3SVgfxU
+        joFhEggEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQ
+        CAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKB
+        QCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAILvQ
+        ymp773g6Ozapmh/G1ey3uV/UM3b52t+7f17+/Wxnf3brOXNX7/Lvp/tu29Pdv4TeHNXNQ+V6Xj+Tunmw
+        e6kv517SbFl2urujj5brem11lb7Q80Jmy7jXy7W9NkarZw72vITZEm99tVzfxRvXzcn+lzBb0k2br8v1
+        Xaz9D6/v7X0BsyXfSt3cU67x4oyns6f7Hm62A/ZKucaL0z3kvbmHmu2IXfw7qHKNF6d70BvzDzbbGWs/
+        LNd4cSbT9kj/w82WfbPnyzVenDvqX2/sf7jZcu/O6dlRucaLNZ42x/tewGyJ90G5vot3oD57a/fAv+Ze
+        wGxpN1rdOFiu77XR/X7u8e7Bf8+/iNmybVQ1z5Zre21NDm/ePqmat/peyuy6b9q8v7K2OS7X9fpZqX+5
+        aTzdeKJ7obe7F/u0289dOKfsyo2rduNfv4jb2ux835l28XudNeO6/aL7nk5MqvapldXN28r1ZCfxP0xB
+        IBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgE
+        AoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAg
+        EAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCAQCAQCgUAgEAgEAoFAIBAIBAKBQCC4ykAu
+        lGNgmPou/XZWjoFh6i75+flLv52VY2CYxtPZj30Xf4s7V46BYRrX7cmei7+11c235RgYpknVPtd7+bey
+        uj1WjoFhGq2d3d97+bewUT17oBwDwzWqZqf6Aoirm+/Lx2HYukAO9UaQVs/Wysdh+LpL/+IVEfzXps3x
+        8jHYPcbV+v2TuvmkN4pL+25Szery02F3mqyu3z2uZi93+6yL4qvJtD06qTfuKz8MAAAAAAAAAAAAO9ie
+        Pf8AtQhyx2ZJ6acAAAAASUVORK5CYII=
 </value>
   </data>
 </root>

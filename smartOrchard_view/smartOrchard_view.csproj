@@ -44,6 +44,7 @@
     <Reference Include="CSkin, Version=16.1.14.3, Culture=neutral, processorArchitecture=MSIL">
       <HintPath>..\packages\CSkin.NET.16.1.14.4\lib\net40\CSkin.dll</HintPath>
     </Reference>
+    <Reference Include="DBHelper, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null" />
     <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
       <HintPath>..\packages\EntityFramework.6.4.4\lib\net45\EntityFramework.dll</HintPath>
     </Reference>
@@ -177,6 +178,12 @@
     <Compile Include="FormCombined.Designer.cs">
       <DependentUpon>FormCombined.cs</DependentUpon>
     </Compile>
+    <Compile Include="FormFeedback.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FormFeedback.Designer.cs">
+      <DependentUpon>FormFeedback.cs</DependentUpon>
+    </Compile>
     <Compile Include="FormDataReport.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -236,12 +243,6 @@
     </Compile>
     <Compile Include="FormWeither.Designer.cs">
       <DependentUpon>FormWeither.cs</DependentUpon>
-    </Compile>
-    <Compile Include="FormMP4Play.cs">
-      <SubType>Form</SubType>
-    </Compile>
-    <Compile Include="FormMP4Play.Designer.cs">
-      <DependentUpon>FormMP4Play.cs</DependentUpon>
     </Compile>
     <Compile Include="LabelExtension.cs" />
     <Compile Include="MessageExtension.cs" />
@@ -319,6 +320,9 @@
     <EmbeddedResource Include="FormCombined.resx">
       <DependentUpon>FormCombined.cs</DependentUpon>
     </EmbeddedResource>
+    <EmbeddedResource Include="FormFeedback.resx">
+      <DependentUpon>FormFeedback.cs</DependentUpon>
+    </EmbeddedResource>
     <EmbeddedResource Include="FormDataReport.resx">
       <DependentUpon>FormDataReport.cs</DependentUpon>
     </EmbeddedResource>
@@ -342,9 +346,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="FormMonitor.resx">
       <DependentUpon>FormMonitor.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="FormMP4Play.resx">
-      <DependentUpon>FormMP4Play.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="FormUserManual.resx">
       <DependentUpon>FormUserManual.cs</DependentUpon>
@@ -537,14 +538,6 @@
     <None Include="Resources\Resources.bmp" />
   </ItemGroup>
   <ItemGroup>
-    <COMReference Include="AxWMPLib">
-      <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
-      <VersionMajor>1</VersionMajor>
-      <VersionMinor>0</VersionMinor>
-      <Lcid>0</Lcid>
-      <WrapperTool>aximp</WrapperTool>
-      <Isolated>False</Isolated>
-    </COMReference>
     <COMReference Include="WMPLib">
       <Guid>{6BF52A50-394A-11D3-B153-00C04F79FAA6}</Guid>
       <VersionMajor>1</VersionMajor>

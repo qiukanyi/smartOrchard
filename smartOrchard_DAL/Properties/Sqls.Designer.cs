@@ -94,6 +94,20 @@ namespace smartOrchard_DAL.Properties {
         }
         
         /// <summary>
+        ///   查找类似 CREATE TABLE IF NOT EXISTS Feedback (
+        ///    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+        ///    Question TEXT NOT NULL,
+        ///    Imag TEXT NOT NULL,
+        ///    CreatedAt DATETIME DEFAULT CURRENT_TIMESTAMP
+        ///); 的本地化字符串。
+        /// </summary>
+        internal static string DDL_Feedback {
+            get {
+                return ResourceManager.GetString("DDL_Feedback", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   查找类似 create table if not exists user_info(
         ///    id integer primary key autoincrement,
         ///    username text not null,

@@ -54,6 +54,7 @@
     <Compile Include="AlarmHistoryBll.cs" />
     <Compile Include="Class1.cs" />
     <Compile Include="DataReportBll.cs" />
+    <Compile Include="FeedbackBll.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
     <Compile Include="UserInfoBll.cs" />
     <Compile Include="VariableHistoryBll.cs" />

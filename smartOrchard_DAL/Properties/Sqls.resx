@@ -140,6 +140,15 @@
 )</value>
     <comment>数据报表</comment>
   </data>
+  <data name="DDL_Feedback" xml:space="preserve">
+    <value>CREATE TABLE IF NOT EXISTS Feedback (
+    Id INTEGER PRIMARY KEY AUTOINCREMENT,
+    Question TEXT NOT NULL,
+    Imag TEXT NOT NULL,
+    CreatedAt DATETIME DEFAULT CURRENT_TIMESTAMP
+);</value>
+    <comment>问题反馈表</comment>
+  </data>
   <data name="DDL_USER_INFO" xml:space="preserve">
     <value>create table if not exists user_info(
     id integer primary key autoincrement,

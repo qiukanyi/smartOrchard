@@ -55,6 +55,8 @@ namespace smartOrchard_view
             {
                 var img = pictureBox1.Image.Clone();
                 FaceHelper.RegisterFace((Image)img, input1.Text);
+                MessageBox .Show ("注册成功！");
+                input1.Text = "";
             }
         }
 
@@ -62,7 +64,15 @@ namespace smartOrchard_view
         private async  void button3_Click_1(object sender, EventArgs e)
         {
             var name = await FaceHelper.Match((Image)pictureBox1.Image.Clone());
-            MessageBox.Show($"识别到：{name}");
+            if (name == null)
+            {
+                MessageBox.Show("未注册用户");
+                return;
+            }
+            else
+            {
+                MessageBox.Show($"识别到：{name}");
+            }
         }
 
         private async  void timer1_Tick(object sender, EventArgs e)
@@ -80,6 +90,13 @@ namespace smartOrchard_view
             stopwatch.Stop();
             Text = $"{stopwatch.ElapsedMilliseconds} ms";
             pictureBox1.Image = bitmap;
+        }
+
+        private async void button4_Click(object sender, EventArgs e)
+        {
+            var name = await FaceHelper.Match((Image)pictureBox1.Image.Clone());
+            FaceHelper.RemoveFace(name);
+            MessageBox .Show ("注销成功！");
         }
     }
     }
