@@ -1,0 +1,83 @@
+﻿namespace smartOrchard_view.UserManual
+{
+    partial class Othernotes
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            this.label1 = new AntdUI.Label();
+            this.label2 = new AntdUI.Label();
+            this.pictureBox1 = new System.Windows.Forms.PictureBox();
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            this.SuspendLayout();
+            // 
+            // label1
+            // 
+            this.label1.Location = new System.Drawing.Point(39, 13);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(111, 23);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "注意事项1：";
+            // 
+            // label2
+            // 
+            this.label2.Location = new System.Drawing.Point(39, 42);
+            this.label2.Name = "label2";
+            this.label2.Size = new System.Drawing.Size(403, 76);
+            this.label2.TabIndex = 0;
+            this.label2.Text = "实时监控功能必须先连接opc才能够点击，不然会有问题";
+            // 
+            // pictureBox1
+            // 
+            this.pictureBox1.Image = global::smartOrchard_view.Properties.Resources._0c3e7ab50ef88c3a2e0407cd884802e;
+            this.pictureBox1.Location = new System.Drawing.Point(39, 113);
+            this.pictureBox1.Name = "pictureBox1";
+            this.pictureBox1.Size = new System.Drawing.Size(1040, 576);
+            this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
+            this.pictureBox1.TabIndex = 1;
+            this.pictureBox1.TabStop = false;
+            // 
+            // Othernotes
+            // 
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
+            this.ClientSize = new System.Drawing.Size(1246, 763);
+            this.Controls.Add(this.pictureBox1);
+            this.Controls.Add(this.label2);
+            this.Controls.Add(this.label1);
+            this.Name = "Othernotes";
+            this.Text = "其他注意事项";
+            ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            this.ResumeLayout(false);
+
+        }
+
+        #endregion
+
+        private AntdUI.Label label1;
+        private AntdUI.Label label2;
+        private System.Windows.Forms.PictureBox pictureBox1;
+    }
+}

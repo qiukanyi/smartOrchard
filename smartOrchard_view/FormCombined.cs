@@ -88,5 +88,10 @@ namespace smartOrchard_view
             });
             AbstractSwitch.IsAuto = value;
         }
+
+        private void valve1_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

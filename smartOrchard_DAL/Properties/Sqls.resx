@@ -127,6 +127,19 @@
 )</value>
     <comment>警报历史记录表</comment>
   </data>
+  <data name="DDL_DATA_REPORT" xml:space="preserve">
+    <value>create table if not exists DATA_REPORT(
+    id integer primary key , -- 变量的唯一标识
+    time text , -- 时间
+    fertilizer real,--肥料用量
+    electricity real , -- 耗电量
+    water real , -- 用水量
+    cost real , -- 成本
+    revenue real, -- 营收
+		profit real -- 利润
+)</value>
+    <comment>数据报表</comment>
+  </data>
   <data name="DDL_USER_INFO" xml:space="preserve">
     <value>create table if not exists user_info(
     id integer primary key autoincrement,

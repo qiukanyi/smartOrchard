@@ -70,7 +70,6 @@ namespace smartOrchard_view
             }
 
             #region 创建系列
-
             chart1.Series.Clear();
             //设置图表的X轴标签的格式，使其显示为日期时间格式。
             chart1.ChartAreas[0].AxisX.LabelStyle.Format = "yyyy-MM-dd HH:mm:ss";
