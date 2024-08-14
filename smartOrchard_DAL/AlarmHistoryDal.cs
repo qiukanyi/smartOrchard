@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace smartOrchard_DAL
 {
-    public  class AlarmHistoryDal
+    public class AlarmHistoryDal
     {
         public AlarmHistory ResultHandler(DataRow row)
         {

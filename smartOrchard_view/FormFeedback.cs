@@ -13,6 +13,8 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using AntdUI;
 using smartOrchard_BLL;
+using smartOrchard_BLL.smartOrchard_BLL;
+using smartOrchard_BLL.smartOrchard_BLL.smartOrchard_BLL;
 using smartOrchard_DAL;
 using smartOrchard_Model;
 using Sunny.UI;
@@ -27,7 +29,7 @@ namespace smartOrchard_view
         private FeedbackBll feedbackBll; // 业务逻辑层的实例
 
         private List<string> imagePaths = new List<string>(); // 在类的顶部声明 imagePaths  
-        private ContextMenuStrip contextMenu; 
+        private ContextMenuStrip contextMenu;
         public FormFeedback()
         {
             feedbackBll = new FeedbackBll();// 实例化业务逻辑层  
@@ -133,8 +135,6 @@ namespace smartOrchard_view
             {
                 // 显示错误消息  
                 MessageBox.Show("具体问题不能为空，请提供有效值。", "输入错误", MessageBoxButtons.OK, MessageBoxIcon.Error);
-
-               
             }
             else
             {
@@ -159,9 +159,9 @@ namespace smartOrchard_view
                 feedbackBll.SubmitFeedback(userQuestion, images); // 提交反馈  
                 MessageBox.Show("反馈已提交!"); // 显示提交成功的消息  
             }
-           }      
+        }
 
     }
-    }
+}
 
 
