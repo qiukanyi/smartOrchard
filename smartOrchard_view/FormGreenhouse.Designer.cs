@@ -76,7 +76,6 @@
             this.label8 = new AntdUI.Label();
             this.label9 = new AntdUI.Label();
             this.label10 = new AntdUI.Label();
-            this.label11 = new AntdUI.Label();
             this.button4 = new AntdUI.Button();
             this.button1 = new AntdUI.Button();
             this.button2 = new AntdUI.Button();
@@ -513,7 +512,7 @@
             this.CO2_concentrationTb.Location = new System.Drawing.Point(595, 277);
             this.CO2_concentrationTb.Name = "CO2_concentrationTb";
             this.CO2_concentrationTb.Size = new System.Drawing.Size(72, 33);
-            this.CO2_concentrationTb.Suffix = "mg/m³";
+            this.CO2_concentrationTb.Suffix = "mg/kg";
             this.CO2_concentrationTb.TabIndex = 86;
             this.CO2_concentrationTb.Tag = "QXZ_A_Temp";
             this.CO2_concentrationTb.Text = "0";
@@ -561,7 +560,7 @@
             // 
             // label9
             // 
-            this.label9.Location = new System.Drawing.Point(1047, 462);
+            this.label9.Location = new System.Drawing.Point(1059, 462);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(71, 39);
             this.label9.TabIndex = 87;
@@ -574,17 +573,6 @@
             this.label10.Size = new System.Drawing.Size(157, 32);
             this.label10.TabIndex = 87;
             this.label10.Text = "温湿度传感器";
-            // 
-            // label11
-            // 
-            this.label11.Location = new System.Drawing.Point(1142, 462);
-            this.label11.Name = "label11";
-            this.label11.Size = new System.Drawing.Size(72, 33);
-            this.label11.Suffix = "cm";
-            this.label11.TabIndex = 84;
-            this.label11.Tag = "QXZ_A_Gzqd";
-            this.label11.Text = "0";
-            this.label11.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // button4
             // 
@@ -661,7 +649,6 @@
             this.Controls.Add(this.CO2_concentrationTb);
             this.Controls.Add(this.EnviromentTemTB);
             this.Controls.Add(this.EnviromentHumTB);
-            this.Controls.Add(this.label11);
             this.Controls.Add(this.EnviromentlightTb);
             this.Controls.Add(this.ucConduit5);
             this.Controls.Add(this.ucConduit8);
@@ -755,7 +742,6 @@
         private AntdUI.Label label8;
         private AntdUI.Label label9;
         private AntdUI.Label label10;
-        private AntdUI.Label label11;
         private System.Windows.Forms.ContextMenuStrip contextMenuStrip1;
         private System.Windows.Forms.ToolStripMenuItem 温度调节ToolStripMenuItem;
         private System.Windows.Forms.ToolStripMenuItem 湿度ToolStripMenuItem;
