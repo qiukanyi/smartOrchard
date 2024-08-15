@@ -90,6 +90,8 @@
             this.timer2 = new System.Windows.Forms.Timer(this.components);
             this.timer3 = new System.Windows.Forms.Timer(this.components);
             this.timer4 = new System.Windows.Forms.Timer(this.components);
+            this.映射配置ToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
+            this.映射配置ToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             this.contextMenuStrip1.SuspendLayout();
@@ -137,9 +139,10 @@
             this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.温度调节ToolStripMenuItem,
-            this.湿度ToolStripMenuItem});
+            this.湿度ToolStripMenuItem,
+            this.映射配置ToolStripMenuItem});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(139, 52);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(139, 76);
             // 
             // 温度调节ToolStripMenuItem
             // 
@@ -172,9 +175,10 @@
             // 
             this.contextMenuStrip2.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.contextMenuStrip2.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.二氧化碳浓度调节ToolStripMenuItem});
+            this.二氧化碳浓度调节ToolStripMenuItem,
+            this.映射配置ToolStripMenuItem1});
             this.contextMenuStrip2.Name = "contextMenuStrip2";
-            this.contextMenuStrip2.Size = new System.Drawing.Size(199, 28);
+            this.contextMenuStrip2.Size = new System.Drawing.Size(199, 52);
             // 
             // 二氧化碳浓度调节ToolStripMenuItem
             // 
@@ -708,6 +712,18 @@
             this.timer4.Interval = 1000;
             this.timer4.Tick += new System.EventHandler(this.timer4_Tick);
             // 
+            // 映射配置ToolStripMenuItem
+            // 
+            this.映射配置ToolStripMenuItem.Name = "映射配置ToolStripMenuItem";
+            this.映射配置ToolStripMenuItem.Size = new System.Drawing.Size(138, 24);
+            this.映射配置ToolStripMenuItem.Text = "映射配置";
+            // 
+            // 映射配置ToolStripMenuItem1
+            // 
+            this.映射配置ToolStripMenuItem1.Name = "映射配置ToolStripMenuItem1";
+            this.映射配置ToolStripMenuItem1.Size = new System.Drawing.Size(198, 24);
+            this.映射配置ToolStripMenuItem1.Text = "映射配置";
+            // 
             // FormGreenhouse
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
@@ -851,5 +867,7 @@
         private System.Windows.Forms.Timer timer2;
         private System.Windows.Forms.Timer timer3;
         private System.Windows.Forms.Timer timer4;
+        private System.Windows.Forms.ToolStripMenuItem 映射配置ToolStripMenuItem;
+        private System.Windows.Forms.ToolStripMenuItem 映射配置ToolStripMenuItem1;
     }
 }

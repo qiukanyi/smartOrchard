@@ -80,7 +80,7 @@
             // panel1
             // 
             this.panel1.BackgroundImage = global::smartOrchard_view.Properties.Resources.主控;
-            this.panel1.Controls.Add(this.button3);
+//            this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label2);
             this.panel1.Location = new System.Drawing.Point(-5, 0);
