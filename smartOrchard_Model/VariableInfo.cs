@@ -13,6 +13,7 @@ namespace smartOrchard_Model
         public string? Name { get; set; }
 
         public VariableType? Type { get; set; }
+        public double? Value { get; set; }
 
         public double? HighLimit { get; set; }
 

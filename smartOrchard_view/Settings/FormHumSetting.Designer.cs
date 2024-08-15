@@ -34,7 +34,6 @@
             this.input2 = new AntdUI.Input();
             this.input1 = new AntdUI.Input();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.button3 = new AntdUI.Button();
             this.label3 = new AntdUI.Label();
             this.label2 = new AntdUI.Label();
             this.input4 = new AntdUI.Input();
@@ -47,10 +46,11 @@
             // 
             this.button1.Location = new System.Drawing.Point(12, 305);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(350, 54);
+            this.button1.Size = new System.Drawing.Size(134, 54);
             this.button1.TabIndex = 5;
             this.button1.Text = "启动";
             this.button1.Type = AntdUI.TTypeMini.Primary;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // input3
             // 
@@ -83,25 +83,13 @@
             // panel1
             // 
             this.panel1.BackgroundImage = global::smartOrchard_view.Properties.Resources.主控;
-            this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label2);
             this.panel1.Location = new System.Drawing.Point(0, -2);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(379, 39);
             this.panel1.TabIndex = 6;
-            // 
-            // button3
-            // 
-            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
-            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
-            this.button3.Location = new System.Drawing.Point(301, 3);
-            this.button3.Name = "button3";
-            this.button3.Shape = AntdUI.TShape.Circle;
-            this.button3.Size = new System.Drawing.Size(75, 36);
-            this.button3.TabIndex = 7;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
+            this.panel1.Paint += new System.Windows.Forms.PaintEventHandler(this.panel1_Paint);
             // 
             // label3
             // 
@@ -131,7 +119,7 @@
             // 
             this.input4.Location = new System.Drawing.Point(12, 139);
             this.input4.Name = "input4";
-            this.input4.PrefixText = "定时：";
+            this.input4.PrefixText = "维持：";
             this.input4.Size = new System.Drawing.Size(357, 67);
             this.input4.SuffixText = "min";
             this.input4.TabIndex = 3;
@@ -148,12 +136,13 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(12, 305);
+            this.button2.Location = new System.Drawing.Point(228, 305);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(350, 54);
+            this.button2.Size = new System.Drawing.Size(134, 54);
             this.button2.TabIndex = 5;
-            this.button2.Text = "启动";
+            this.button2.Text = "退出";
             this.button2.Type = AntdUI.TTypeMini.Primary;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // FormHumSetting
             // 
@@ -174,6 +163,7 @@
             this.ShowTitle = false;
             this.Text = "湿度调节";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 374, 380);
+            this.Load += new System.EventHandler(this.FormHumSetting_Load);
             this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
@@ -188,7 +178,6 @@
         private System.Windows.Forms.Panel panel1;
         private AntdUI.Label label2;
         private AntdUI.Label label3;
-        private AntdUI.Button button3;
         private AntdUI.Input input4;
         private AntdUI.Input input5;
         private AntdUI.Button button2;

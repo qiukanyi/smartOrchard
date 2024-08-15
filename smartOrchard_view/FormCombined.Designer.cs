@@ -509,7 +509,7 @@
             // EnviromentTemTB
             // 
             this.EnviromentTemTB.ContextMenuStrip = this.contextMenuStrip1;
-            this.EnviromentTemTB.Location = new System.Drawing.Point(44, 301);
+            this.EnviromentTemTB.Location = new System.Drawing.Point(44, 302);
             this.EnviromentTemTB.Name = "EnviromentTemTB";
             this.EnviromentTemTB.Size = new System.Drawing.Size(72, 33);
             this.EnviromentTemTB.Suffix = "℃";
@@ -683,6 +683,7 @@
             this.valve1.TabIndex = 11;
             this.valve1.TabStop = false;
             this.valve1.Tag = "PT1";
+            this.valve1.Click += new System.EventHandler(this.valve1_Click);
             // 
             // pictureBox12
             // 

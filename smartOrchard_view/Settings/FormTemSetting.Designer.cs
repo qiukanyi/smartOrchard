@@ -34,14 +34,15 @@
             this.input3 = new AntdUI.Input();
             this.button1 = new AntdUI.Button();
             this.panel1 = new AntdUI.Panel();
-            this.label2 = new AntdUI.Label();
             this.label3 = new AntdUI.Label();
+            this.label2 = new AntdUI.Label();
+            this.button2 = new AntdUI.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // input1
             // 
-            this.input1.Location = new System.Drawing.Point(22, 53);
+            this.input1.Location = new System.Drawing.Point(22, 56);
             this.input1.Name = "input1";
             this.input1.PrefixText = "当前温度：";
             this.input1.Size = new System.Drawing.Size(357, 80);
@@ -70,10 +71,11 @@
             // 
             this.button1.Location = new System.Drawing.Point(22, 324);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(348, 67);
+            this.button1.Size = new System.Drawing.Size(151, 67);
             this.button1.TabIndex = 1;
             this.button1.Text = "启动";
             this.button1.Type = AntdUI.TTypeMini.Primary;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // panel1
             // 
@@ -85,6 +87,18 @@
             this.panel1.Size = new System.Drawing.Size(401, 47);
             this.panel1.TabIndex = 2;
             this.panel1.Text = "panel1";
+            this.panel1.Click += new System.EventHandler(this.panel1_Click);
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(51, 10);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(127, 27);
+            this.label3.TabIndex = 8;
+            this.label3.Text = "温度调节界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             // 
             // label2
             // 
@@ -99,16 +113,15 @@
             this.label2.Text = "  ";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // label3
+            // button2
             // 
-            this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
-            this.label3.Location = new System.Drawing.Point(51, 10);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(127, 27);
-            this.label3.TabIndex = 8;
-            this.label3.Text = "温度调节界面";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
+            this.button2.Location = new System.Drawing.Point(228, 324);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(151, 67);
+            this.button2.TabIndex = 3;
+            this.button2.Text = "退出";
+            this.button2.Type = AntdUI.TTypeMini.Primary;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // FormTemSetting
             // 
@@ -116,6 +129,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(395, 403);
+            this.Controls.Add(this.button2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.input3);
@@ -126,6 +140,7 @@
             this.ShowTitle = false;
             this.Text = "温度调节";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 401, 464);
+            this.Load += new System.EventHandler(this.FormTemSetting_Load);
             this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
@@ -140,5 +155,6 @@
         private AntdUI.Panel panel1;
         private AntdUI.Label label2;
         private AntdUI.Label label3;
+        private AntdUI.Button button2;
     }
 }

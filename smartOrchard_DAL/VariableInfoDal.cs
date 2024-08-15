@@ -18,10 +18,12 @@ namespace smartOrchard_DAL
                 Code = row.Field<string>("Code"),
                 Name = row.Field<string>("Name"),
                 Type = (VariableType?)row.Field<long>("Type"),
+                Value = row.Field<double?>("Value"),
                 HighLimit = row.Field<double?>("High_Limit"),
                 HighHighLimit = row.Field<double?>("High_High_Limit"),
                 LowLimit = row.Field<double?>("Low_Limit"),
                 LowLowLimit = row.Field<double?>("Low_Low_Limit")
+                
             };
         }
 

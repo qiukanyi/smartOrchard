@@ -189,6 +189,7 @@
     <Compile Include="MessageExtension.cs" />
     <Compile Include="Models\AbstractSwitch.cs" />
     <Compile Include="Models\Environment.cs" />
+    <Compile Include="Models\Environment2.cs" />
     <Compile Include="Models\Lamp.cs" />
     <Compile Include="Models\Valve.cs" />
     <Compile Include="OpcHelper.cs" />
@@ -236,6 +237,7 @@
     <Compile Include="Settings\FormVariableMapping.Designer.cs">
       <DependentUpon>FormVariableMapping.cs</DependentUpon>
     </Compile>
+    <Compile Include="ToolClass.cs" />
     <Compile Include="WindowManager.cs" />
     <EmbeddedResource Include="FormAlarm.resx">
       <DependentUpon>FormAlarm.cs</DependentUpon>

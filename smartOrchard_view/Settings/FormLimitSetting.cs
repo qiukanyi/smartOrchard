@@ -16,7 +16,7 @@ namespace smartOrchard_view.Settings
     public partial class FormLimitSetting : UIForm
     {
         private  VariableInfoBll _variableInfoBll = new ();
-
+        
         private VariableInfo _variableInfo;
 
         public FormLimitSetting()

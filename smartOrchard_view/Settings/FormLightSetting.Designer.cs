@@ -34,20 +34,21 @@
             this.input2 = new AntdUI.Input();
             this.input1 = new AntdUI.Input();
             this.panel1 = new System.Windows.Forms.Panel();
-            this.label2 = new AntdUI.Label();
             this.label3 = new AntdUI.Label();
-            this.button3 = new AntdUI.Button();
+            this.label2 = new AntdUI.Label();
+            this.button2 = new AntdUI.Button();
             this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // button1
             // 
-            this.button1.Location = new System.Drawing.Point(116, 309);
+            this.button1.Location = new System.Drawing.Point(12, 304);
             this.button1.Name = "button1";
             this.button1.Size = new System.Drawing.Size(155, 67);
             this.button1.TabIndex = 5;
             this.button1.Text = "打开";
             this.button1.Type = AntdUI.TTypeMini.Primary;
+            this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
             // input3
             // 
@@ -79,13 +80,23 @@
             // panel1
             // 
             this.panel1.BackgroundImage = global::smartOrchard_view.Properties.Resources.主控;
-            this.panel1.Controls.Add(this.button3);
             this.panel1.Controls.Add(this.label3);
             this.panel1.Controls.Add(this.label2);
             this.panel1.Location = new System.Drawing.Point(1, -2);
             this.panel1.Name = "panel1";
             this.panel1.Size = new System.Drawing.Size(379, 43);
             this.panel1.TabIndex = 6;
+            // 
+            // label3
+            // 
+            this.label3.BackColor = System.Drawing.Color.Transparent;
+            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
+            this.label3.Location = new System.Drawing.Point(47, 0);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(127, 39);
+            this.label3.TabIndex = 7;
+            this.label3.Text = "光照调节界面";
+            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
             // 
             // label2
             // 
@@ -100,28 +111,15 @@
             this.label2.Text = "  ";
             this.label2.TextAlign = System.Drawing.ContentAlignment.MiddleCenter;
             // 
-            // label3
+            // button2
             // 
-            this.label3.BackColor = System.Drawing.Color.Transparent;
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
-            this.label3.Location = new System.Drawing.Point(47, 0);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(127, 39);
-            this.label3.TabIndex = 7;
-            this.label3.Text = "光照调节界面";
-            this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
-            // 
-            // button3
-            // 
-            this.button3.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Right)));
-            this.button3.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(22)))), ((int)(((byte)(119)))), ((int)(((byte)(255)))));
-            this.button3.ImageSvg = resources.GetString("button3.ImageSvg");
-            this.button3.Location = new System.Drawing.Point(304, 4);
-            this.button3.Name = "button3";
-            this.button3.Shape = AntdUI.TShape.Circle;
-            this.button3.Size = new System.Drawing.Size(75, 36);
-            this.button3.TabIndex = 8;
-            this.button3.Click += new System.EventHandler(this.button3_Click);
+            this.button2.Location = new System.Drawing.Point(212, 304);
+            this.button2.Name = "button2";
+            this.button2.Size = new System.Drawing.Size(155, 67);
+            this.button2.TabIndex = 7;
+            this.button2.Text = "退出";
+            this.button2.Type = AntdUI.TTypeMini.Primary;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // FormLightSetting
             // 
@@ -129,6 +127,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.BackColor = System.Drawing.Color.White;
             this.ClientSize = new System.Drawing.Size(379, 378);
+            this.Controls.Add(this.button2);
             this.Controls.Add(this.panel1);
             this.Controls.Add(this.button1);
             this.Controls.Add(this.input3);
@@ -139,6 +138,7 @@
             this.ShowTitle = false;
             this.Text = "FormLightSetting";
             this.ZoomScaleRect = new System.Drawing.Rectangle(19, 19, 379, 378);
+            this.Load += new System.EventHandler(this.FormLightSetting_Load);
             this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
@@ -153,6 +153,6 @@
         private System.Windows.Forms.Panel panel1;
         private AntdUI.Label label2;
         private AntdUI.Label label3;
-        private AntdUI.Button button3;
+        private AntdUI.Button button2;
     }
 }

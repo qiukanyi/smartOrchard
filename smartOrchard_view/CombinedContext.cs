@@ -12,6 +12,7 @@ public class CombinedContext
     /// 环境信息
     /// </summary>
     public static EnvironmentInfo EnvironmentInfo { get; private  set; }
+    public static EnvironmentInfo2 EnvironmentInfo2 { get; private set; }
     /// <summary>
     /// 阀门
     /// </summary>
@@ -24,6 +25,10 @@ public class CombinedContext
     public static void InitEnvironment(EnvironmentInfo environmentInfo)
     {
         EnvironmentInfo ??= environmentInfo;
+    }
+    public static void InitEnvironment(EnvironmentInfo2 environmentInfo)
+    {
+        EnvironmentInfo2 ??= environmentInfo;
     }
 
     public static void InitValve(params Valve[] valves)
@@ -54,5 +59,18 @@ public class CombinedContext
         EnvironmentInfo.Subscribed();
 
     }
-    
+    public static void Subscribe2()
+    {
+        foreach (var kv in Valves)
+        {
+            kv.Value.Subscribed();
+        }
+        foreach (var kv in Lamps)
+        {
+            kv.Value.Subscribed();
+        }
+        EnvironmentInfo2.Subscribed();
+
+    }
+
 }

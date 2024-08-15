@@ -97,16 +97,16 @@ namespace smartOrchard_view
             // 注册限制设置窗口，当需要时创建新的 FormLimitSetting 实例
             WindowManager.RegisterWindow(nameof(FormLimitSetting), () => new FormLimitSetting());
 
-            //注册温度调节界面
-            WindowManager.RegisterWindow(nameof(FormTemSetting), () => new FormTemSetting());
-            //注册湿度调节界面
-            WindowManager.RegisterWindow(nameof(FormHumSetting), () => new FormHumSetting());
-            //注册二氧化碳调节界面
-            WindowManager.RegisterWindow(nameof(FormCO2Setting), () => new FormCO2Setting());
-            //注册光照调节界面
-            WindowManager.RegisterWindow(nameof(FormLightSetting), () => new FormLightSetting());
-            //注册大棚界面
-            WindowManager.RegisterWindow(nameof(FormGreenhouse), () => new FormGreenhouse());
+            ////注册温度调节界面
+            //WindowManager.RegisterWindow(nameof(FormTemSetting), () => new FormTemSetting());
+            ////注册湿度调节界面
+            //WindowManager.RegisterWindow(nameof(FormHumSetting), () => new FormHumSetting());
+            ////注册二氧化碳调节界面
+            //WindowManager.RegisterWindow(nameof(FormCO2Setting), () => new FormCO2Setting());
+            ////注册光照调节界面
+            //WindowManager.RegisterWindow(nameof(FormLightSetting), () => new FormLightSetting());
+            ////注册大棚界面
+            //WindowManager.RegisterWindow(nameof(FormGreenhouse), () => new FormGreenhouse());
         }
 
         /// <summary>
