@@ -22,6 +22,7 @@ namespace smartOrchard_DAL
                 Fertilizer = row.Field<double>("Fertilizer"),
                 Electricity = row.Field<double?>("Electricity"),
                 Water = row.Field<double?>("Water"),
+                Pesticide = row.Field<double?>("Pesticide"),
                 Cost = row.Field<double?>("Cost"),
                 Revenue = row.Field<double?>("Revenue"),
                 Profit = row.Field<double?>("Profit")
@@ -54,6 +55,7 @@ namespace smartOrchard_DAL
             tb.Set(dataReport.Fertilizer != null, "fertilizer", dataReport.Fertilizer);
             tb.Set(dataReport.Electricity != null, "electricity", dataReport.Electricity);
             tb.Set(dataReport.Water != null, "water", dataReport.Water);
+            tb.Set(dataReport.Pesticide != null, "pesticide", dataReport.Pesticide);
             tb.Set(dataReport.Cost != null, "cost", dataReport.Cost);
             tb.Set(dataReport.Revenue != null, "revenue", dataReport.Revenue);
             tb.Set(dataReport.Profit != null, "profit", dataReport.Profit);

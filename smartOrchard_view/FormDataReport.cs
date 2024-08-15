@@ -62,6 +62,7 @@ namespace smartOrchard_view
                     dataReport.Fertilizer.ToString(),
                     dataReport.Electricity.ToString(),
                     dataReport.Water.ToString(),
+                    dataReport.Pesticide.ToString(),
                     dataReport.Cost.ToString(),
                     dataReport.Revenue.ToString(),
                     dataReport.Profit.ToString()
@@ -139,6 +140,7 @@ namespace smartOrchard_view
                 {
                     {"Fertilizer", "用肥量"},
                     {"Electricity", "耗电量"},
+                    {"Pesticide", "农药用量"},
                     {"Water", "用水量"}
                 };
 
@@ -201,6 +203,8 @@ namespace smartOrchard_view
 
                 if (!string.IsNullOrEmpty(waterTb.Text)) _dataReport.Water = double.Parse(waterTb.Text);
 
+                if (!string.IsNullOrEmpty(pesticideTb.Text)) _dataReport.Pesticide = double.Parse(pesticideTb.Text);
+
                 if (!string.IsNullOrEmpty(costTb.Text)) _dataReport.Cost = double.Parse(costTb.Text);
 
                 if (!string.IsNullOrEmpty(revenueTb.Text)) _dataReport.Revenue = double.Parse(revenueTb.Text);
@@ -224,6 +228,7 @@ namespace smartOrchard_view
                     Fertilizer = fertilizerTb.Text.ToDouble(),
                     Electricity = electricityTb.Text.ToDouble(),
                     Water = waterTb.Text.ToDouble(),
+                    Pesticide = pesticideTb.Text.ToDouble(),
                     Cost = costTb.Text.ToDouble(),
                     Revenue = revenueTb.Text.ToDouble()
                 };

@@ -82,9 +82,10 @@ namespace smartOrchard_DAL.Properties {
         ///    fertilizer real,--肥料用量
         ///    electricity real , -- 耗电量
         ///    water real , -- 用水量
+        ///    pesticide real , --农药用量
         ///    cost real , -- 成本
         ///    revenue real, -- 营收
-        ///		profit real -- 利润
+        ///    profit real -- 利润
         ///) 的本地化字符串。
         /// </summary>
         internal static string DDL_DATA_REPORT {
