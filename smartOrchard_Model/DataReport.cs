@@ -13,6 +13,7 @@ namespace smartOrchard_Model
         public double? Fertilizer { get; set; }//肥
         public double? Electricity { get; set; }//电
         public double? Water { get; set; }//水
+        public double? Pesticide { get; set; }//农药
         public double? Cost { get; set; }//成本
         public double? Revenue { get; set; }//营收
         public double? Profit { get; set; }//利润

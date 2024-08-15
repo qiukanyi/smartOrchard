@@ -28,14 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea1 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend1 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series1 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.timeValue = new System.Windows.Forms.DateTimePicker();
             this.idTb = new AntdUI.Input();
             this.fertilizerTb = new AntdUI.Input();
             this.button1 = new AntdUI.Button();
+            this.pesticideTb = new AntdUI.Input();
             this.waterTb = new AntdUI.Input();
             this.electricityTb = new AntdUI.Input();
             this.costTb = new AntdUI.Input();
@@ -47,28 +48,29 @@
             this.columnHeader3 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.columnHeader4 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.columnHeader5 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader6 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader7 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
-            this.columnHeader8 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeader9 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeader10 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeader11 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
+            this.columnHeader12 = ((System.Windows.Forms.ColumnHeader)(new System.Windows.Forms.ColumnHeader()));
             this.groupBox1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.chart1)).BeginInit();
             this.SuspendLayout();
             // 
             // groupBox1
             // 
-            this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left) 
-            | System.Windows.Forms.AnchorStyles.Right)));
+            this.groupBox1.Anchor = ((System.Windows.Forms.AnchorStyles)((System.Windows.Forms.AnchorStyles.Bottom | System.Windows.Forms.AnchorStyles.Left)));
             this.groupBox1.Controls.Add(this.timeValue);
             this.groupBox1.Controls.Add(this.idTb);
             this.groupBox1.Controls.Add(this.fertilizerTb);
             this.groupBox1.Controls.Add(this.button1);
+            this.groupBox1.Controls.Add(this.pesticideTb);
             this.groupBox1.Controls.Add(this.waterTb);
             this.groupBox1.Controls.Add(this.electricityTb);
             this.groupBox1.Controls.Add(this.costTb);
             this.groupBox1.Controls.Add(this.revenueTb);
             this.groupBox1.Location = new System.Drawing.Point(574, 284);
             this.groupBox1.Name = "groupBox1";
-            this.groupBox1.Size = new System.Drawing.Size(643, 390);
+            this.groupBox1.Size = new System.Drawing.Size(637, 390);
             this.groupBox1.TabIndex = 8;
             this.groupBox1.TabStop = false;
             this.groupBox1.Text = "数据填报";
@@ -107,9 +109,17 @@
             this.button1.Type = AntdUI.TTypeMini.Primary;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
+            // pesticideTb
+            // 
+            this.pesticideTb.Location = new System.Drawing.Point(324, 194);
+            this.pesticideTb.Name = "pesticideTb";
+            this.pesticideTb.PrefixText = "农药用量：";
+            this.pesticideTb.Size = new System.Drawing.Size(291, 50);
+            this.pesticideTb.TabIndex = 1;
+            // 
             // waterTb
             // 
-            this.waterTb.Location = new System.Drawing.Point(27, 255);
+            this.waterTb.Location = new System.Drawing.Point(27, 194);
             this.waterTb.Name = "waterTb";
             this.waterTb.PrefixText = "用水量：";
             this.waterTb.Size = new System.Drawing.Size(291, 50);
@@ -117,7 +127,7 @@
             // 
             // electricityTb
             // 
-            this.electricityTb.Location = new System.Drawing.Point(27, 194);
+            this.electricityTb.Location = new System.Drawing.Point(324, 133);
             this.electricityTb.Name = "electricityTb";
             this.electricityTb.PrefixText = "耗电量：";
             this.electricityTb.Size = new System.Drawing.Size(291, 50);
@@ -125,7 +135,7 @@
             // 
             // costTb
             // 
-            this.costTb.Location = new System.Drawing.Point(324, 194);
+            this.costTb.Location = new System.Drawing.Point(27, 255);
             this.costTb.Name = "costTb";
             this.costTb.PrefixText = "成本：";
             this.costTb.Size = new System.Drawing.Size(291, 50);
@@ -143,17 +153,17 @@
             // 
             this.chart1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            chartArea1.Name = "ChartArea1";
-            this.chart1.ChartAreas.Add(chartArea1);
-            legend1.Name = "Legend1";
-            this.chart1.Legends.Add(legend1);
+            chartArea2.Name = "ChartArea1";
+            this.chart1.ChartAreas.Add(chartArea2);
+            legend2.Name = "Legend1";
+            this.chart1.Legends.Add(legend2);
             this.chart1.Location = new System.Drawing.Point(35, 329);
             this.chart1.Name = "chart1";
-            series1.ChartArea = "ChartArea1";
-            series1.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
-            series1.Legend = "Legend1";
-            series1.Name = "Series1";
-            this.chart1.Series.Add(series1);
+            series2.ChartArea = "ChartArea1";
+            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
+            series2.Legend = "Legend1";
+            series2.Name = "Series1";
+            this.chart1.Series.Add(series2);
             this.chart1.Size = new System.Drawing.Size(478, 345);
             this.chart1.TabIndex = 7;
             this.chart1.Text = "chart1";
@@ -169,15 +179,16 @@
             this.columnHeader3,
             this.columnHeader4,
             this.columnHeader5,
-            this.columnHeader6,
-            this.columnHeader7,
-            this.columnHeader8});
+            this.columnHeader9,
+            this.columnHeader10,
+            this.columnHeader11,
+            this.columnHeader12});
             this.listView1.Font = new System.Drawing.Font("宋体", 20F);
             this.listView1.FullRowSelect = true;
             this.listView1.HideSelection = false;
             this.listView1.Location = new System.Drawing.Point(12, 12);
             this.listView1.Name = "listView1";
-            this.listView1.Size = new System.Drawing.Size(1205, 256);
+            this.listView1.Size = new System.Drawing.Size(1299, 256);
             this.listView1.TabIndex = 9;
             this.listView1.UseCompatibleStateImageBehavior = false;
             this.listView1.View = System.Windows.Forms.View.Details;
@@ -208,25 +219,30 @@
             this.columnHeader5.Text = "用水量";
             this.columnHeader5.Width = 120;
             // 
-            // columnHeader6
+            // columnHeader9
             // 
-            this.columnHeader6.Text = "成本";
-            this.columnHeader6.Width = 120;
+            this.columnHeader9.Text = "农药用量";
+            this.columnHeader9.Width = 150;
             // 
-            // columnHeader7
+            // columnHeader10
             // 
-            this.columnHeader7.Text = "营收";
-            this.columnHeader7.Width = 120;
+            this.columnHeader10.Text = "成本";
+            this.columnHeader10.Width = 120;
             // 
-            // columnHeader8
+            // columnHeader11
             // 
-            this.columnHeader8.Text = "利润";
-            this.columnHeader8.Width = 120;
+            this.columnHeader11.Text = "营收";
+            this.columnHeader11.Width = 120;
+            // 
+            // columnHeader12
+            // 
+            this.columnHeader12.Text = "利润";
+            this.columnHeader12.Width = 120;
             // 
             // FormDataReport
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1238, 694);
+            this.ClientSize = new System.Drawing.Size(1332, 694);
             this.Controls.Add(this.listView1);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.chart1);
@@ -254,11 +270,13 @@
         private System.Windows.Forms.ColumnHeader columnHeader3;
         private System.Windows.Forms.ColumnHeader columnHeader4;
         private System.Windows.Forms.ColumnHeader columnHeader5;
-        private System.Windows.Forms.ColumnHeader columnHeader6;
-        private System.Windows.Forms.ColumnHeader columnHeader7;
-        private System.Windows.Forms.ColumnHeader columnHeader8;
         private AntdUI.Input idTb;
         private System.Windows.Forms.DateTimePicker timeValue;
         private AntdUI.Input waterTb;
+        private System.Windows.Forms.ColumnHeader columnHeader9;
+        private System.Windows.Forms.ColumnHeader columnHeader10;
+        private System.Windows.Forms.ColumnHeader columnHeader11;
+        private System.Windows.Forms.ColumnHeader columnHeader12;
+        private AntdUI.Input pesticideTb;
     }
 }
