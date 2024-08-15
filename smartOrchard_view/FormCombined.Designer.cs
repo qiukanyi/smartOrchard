@@ -883,31 +883,37 @@
             // 
             // Count1
             // 
-            this.Count1.Location = new System.Drawing.Point(275, 739);
+            this.Count1.ContextMenuStrip = this.contextMenuStrip1;
+            this.Count1.Location = new System.Drawing.Point(288, 711);
             this.Count1.Name = "Count1";
             this.Count1.Size = new System.Drawing.Size(72, 33);
             this.Count1.Suffix = "只";
             this.Count1.TabIndex = 29;
+            this.Count1.Tag = "CQ1";
             this.Count1.Text = "0";
             this.Count1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // Count2
             // 
-            this.Count2.Location = new System.Drawing.Point(755, 742);
+            this.Count2.ContextMenuStrip = this.contextMenuStrip1;
+            this.Count2.Location = new System.Drawing.Point(763, 711);
             this.Count2.Name = "Count2";
             this.Count2.Size = new System.Drawing.Size(72, 33);
             this.Count2.Suffix = "只";
             this.Count2.TabIndex = 29;
+            this.Count2.Tag = "CQ2";
             this.Count2.Text = "0";
             this.Count2.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // Count3
             // 
-            this.Count3.Location = new System.Drawing.Point(1223, 742);
+            this.Count3.ContextMenuStrip = this.contextMenuStrip1;
+            this.Count3.Location = new System.Drawing.Point(1241, 711);
             this.Count3.Name = "Count3";
             this.Count3.Size = new System.Drawing.Size(72, 33);
             this.Count3.Suffix = "只";
             this.Count3.TabIndex = 29;
+            this.Count3.Tag = "CQ3";
             this.Count3.Text = "0";
             this.Count3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.Count3.Click += new System.EventHandler(this.Count3_Click);
@@ -928,7 +934,7 @@
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1636, 902);
+            this.ClientSize = new System.Drawing.Size(1556, 902);
             this.Controls.Add(this.uiSwitch1);
             this.Controls.Add(this.button3);
             this.Controls.Add(this.button5);
@@ -1001,7 +1007,7 @@
             this.Controls.Add(this.pictureBox14);
             this.Name = "FormCombined";
             this.Tag = "SFF";
-            this.Text = "FormCombined";
+            this.Text = "组态界面";
             this.Initialize += new System.EventHandler(this.FormCombined_Initialize);
             this.Load += new System.EventHandler(this.FormCombined_Load);
             this.contextMenuStrip1.ResumeLayout(false);

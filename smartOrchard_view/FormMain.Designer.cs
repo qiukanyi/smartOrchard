@@ -58,6 +58,7 @@
             this.uiTabControl1.TabBackColor = System.Drawing.Color.RoyalBlue;
             this.uiTabControl1.TabIndex = 0;
             this.uiTabControl1.TipsFont = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+    //        this.uiTabControl1.SelectedIndexChanged += new System.EventHandler(this.uiTabControl1_SelectedIndexChanged);
             // 
             // label1
             // 
@@ -90,7 +91,7 @@
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
             this.label3.Location = new System.Drawing.Point(219, -3);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(178, 39);
+            this.label3.Size = new System.Drawing.Size(206, 39);
             this.label3.TabIndex = 3;
             this.label3.Text = "username:    admin";
             this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
@@ -139,6 +140,7 @@
             this.Controls.Add(this.label1);
             this.Controls.Add(this.uiTabControl1);
             this.EscClose = true;
+            this.MaximumSize = new System.Drawing.Size(1920, 1080);
             this.Name = "FormMain";
             this.Padding = new System.Windows.Forms.Padding(0);
             this.ShowFullScreen = true;

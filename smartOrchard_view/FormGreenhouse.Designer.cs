@@ -529,7 +529,7 @@
             this.CO2_concentrationTb.Location = new System.Drawing.Point(688, 12);
             this.CO2_concentrationTb.Name = "CO2_concentrationTb";
             this.CO2_concentrationTb.Size = new System.Drawing.Size(72, 33);
-            this.CO2_concentrationTb.Suffix = "mg/m³";
+            this.CO2_concentrationTb.Suffix = "mg/kg";
             this.CO2_concentrationTb.TabIndex = 86;
             this.CO2_concentrationTb.Tag = "QXZ_A_Temp";
             this.CO2_concentrationTb.Text = "0";
@@ -762,7 +762,7 @@
             this.Controls.Add(this.pictureBox2);
             this.Controls.Add(this.pictureBox1);
             this.Name = "FormGreenhouse";
-            this.Text = "FormGreenhouse";
+            this.Text = "大棚界面";
             this.Initialize += new System.EventHandler(this.FormGreenhouse_Initialize);
             this.Load += new System.EventHandler(this.FormGreenhouse_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();

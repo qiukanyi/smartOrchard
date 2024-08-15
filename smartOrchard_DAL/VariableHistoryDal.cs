@@ -25,7 +25,6 @@ namespace smartOrchard_DAL
             };
         }
 
-
         public bool Save(VariableHistory variableHistory)
         {
             return DalHelper.Helper.InsertSelective(variableHistory) > 0;

@@ -13,7 +13,6 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Windows.Forms.DataVisualization.Charting;
-
 namespace smartOrchard_view
 {
     public partial class FormMonitor : UIPage
@@ -33,6 +32,7 @@ namespace smartOrchard_view
             {
                 if (variableTagsMapping.TagId?.Any() ?? false)
                 {
+                    //根据Tagid从OpcHelper.Properties中获取对应的属性项
                     var propertyItem = OpcHelper.Properties[variableTagsMapping.TagId];
                     if (propertyItem.IsSubscribed && variableTagsMapping.TagType == TagType.REGISTER)
                     {
@@ -43,8 +43,9 @@ namespace smartOrchard_view
                             Tag = propertyItem,
                             Width = flowPanel1.Width - 10
                         };
-                        this.Invoke (() => { cb.CheckedChanged += CbOnCheckedChanged;
-                            flowPanel1.Controls.Add(cb);
+                        this.Invoke (() => 
+                        { cb.CheckedChanged += CbOnCheckedChanged; // 为 CheckBox 的 CheckedChanged 事件添加处理函数
+                            flowPanel1.Controls.Add(cb);// 将 CheckBox 添加到 flowPanel1 中
                         });
                        
                     }

@@ -3,7 +3,6 @@ using smartOrchard_BLL;
 using smartOrchard_DAL;
 using System;
 using System.Windows.Forms;
-using AntdUI;
 using smartOrchard_BLL;
 namespace smartOrchard_view
 {
@@ -63,12 +62,24 @@ namespace smartOrchard_view
            // var userInfo = bll.Login(Username, Password);
             if (usernameTb.Text  =="admin"&&passwordTb.Text == "123")
             {
-                WindowManager.Toggle(this, nameof(FormMain));
+                WindowManager.Toggle(this, nameof(FormMain ));
             }
             else
             {
                 MessageBox.Show("登录失败: 用户名或密码错误");
             }
         }
+
+        private void FormLogin_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button3_Click(object sender, EventArgs e)
+        {
+            WindowManager.Toggle(this, nameof(FormFace ));
+        }
+
+       
     }
 }

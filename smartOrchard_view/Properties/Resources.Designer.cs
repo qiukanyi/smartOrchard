@@ -63,6 +63,36 @@ namespace smartOrchard_view.Properties {
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>
+        internal static System.Drawing.Bitmap _0c3e7ab50ef88c3a2e0407cd884802e {
+            get {
+                object obj = ResourceManager.GetObject("0c3e7ab50ef88c3a2e0407cd884802e", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap _6e1c068fa0bf1f4bfbc99fdf6e717dd {
+            get {
+                object obj = ResourceManager.GetObject("6e1c068fa0bf1f4bfbc99fdf6e717dd", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
+        internal static System.Drawing.Bitmap _9bf25f880624e8df267263b310a0a93 {
+            get {
+                object obj = ResourceManager.GetObject("9bf25f880624e8df267263b310a0a93", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   查找 System.Drawing.Bitmap 类型的本地化资源。
+        /// </summary>
         internal static System.Drawing.Bitmap back {
             get {
                 object obj = ResourceManager.GetObject("back", resourceCulture);
@@ -319,7 +349,7 @@ namespace smartOrchard_view.Properties {
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
-        
+
         /// <summary>
         ///   查找 System.Drawing.Bitmap 类型的本地化资源。
         /// </summary>

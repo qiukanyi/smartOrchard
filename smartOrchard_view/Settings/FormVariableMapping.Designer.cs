@@ -211,7 +211,7 @@
             this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(243)))), ((int)(((byte)(246)))), ((int)(((byte)(248)))));
             this.label3.Location = new System.Drawing.Point(47, -6);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(129, 39);
+            this.label3.Size = new System.Drawing.Size(143, 39);
             this.label3.TabIndex = 4;
             this.label3.Text = "变量映射界面";
             this.label3.TextAlign = System.Drawing.ContentAlignment.BottomCenter;
