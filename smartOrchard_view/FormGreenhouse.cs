@@ -12,6 +12,7 @@ using AntdUI;
 using HmExtension.Commons.Extensions;
 using smartOrchard_BLL;
 using smartOrchard_view.Models;
+using smartOrchard_view.Properties;
 using smartOrchard_view.Settings;
 using Sunny;
 using Sunny.UI;
@@ -28,8 +29,7 @@ public partial class FormGreenhouse : UIPage
 
     private void FormGreenhouse_Initialize(object sender, EventArgs e)
     {
-        //初始化环境信息
-        CombinedContext.InitEnvironment(new EnvironmentInfo2(EnviromentHumTB, CO2_concentrationTb, EnviromentlightTb, EnviromentTemTB));
+        
     }
 
     private void 湿度ToolStripMenuItem_Click(object sender, EventArgs e)
@@ -113,43 +113,19 @@ public partial class FormGreenhouse : UIPage
         form.SetParameter("variable", variableInfo);
     }
 
-    private void button2_Click(object sender, EventArgs e)
-    {
-        button2.Loading = true;
-        Thread.Sleep(200);
-        if (button2.Text == "关闭")
-        {
-            button2.Text = "开启";
-            button2.Type = TTypeMini.Success;
-        }
-        else
-        {
-            button2.Text = "关闭";
-            button2.Type = TTypeMini.Error;
-        }
-        button2.Loading = false;
-    }
-
-    private void button4_Click(object sender, EventArgs e)
-    {
-        button4.Loading = true;
-        Thread.Sleep(200);
-        if (button4.Text == "关闭")
-        {
-            button4.Text = "开启";
-            button4.Type = TTypeMini.Success;
-        }
-        else
-        {
-            button4.Text = "关闭";
-            button4.Type = TTypeMini.Error;
-        }
-        button4.Loading = false;
-    }
+    
 
     private void FormGreenhouse_Load(object sender, EventArgs e)
     {
+        //初始化开关
+        CombinedContext.InitValve(
+            new Valve(1, valve4, Resources.阀门打开, Resources.阀门关闭),
+            new Valve(2, valve5, Resources.阀门打开, Resources.阀门关闭),
+            new Valve(3, valve_Dp, Resources.阀门打开, Resources.阀门关闭)
+            );
 
+        //初始化环境信息
+        CombinedContext.InitEnvironment(new EnvironmentInfo2(EnviromentHumTB, CO2_concentrationTb, EnviromentlightTb, EnviromentTemTB));
     }
 
     private bool temIsCountingDown = false; // 是否正在计时
@@ -344,20 +320,81 @@ public partial class FormGreenhouse : UIPage
         });
     }
 
-    private void button1_Click(object sender, EventArgs e)
+
+
+
+
+    private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
     {
-        button1.Loading = true;
-        Thread.Sleep(200);
-        if (button1.Text == "关闭")
-        {         
-            button1.Text = "开启";
-            button1.Type = TTypeMini.Success;
-        }
-        else
+        var code = $"{contextMenuStrip1.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormVariableMapping));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 上下限设置ToolStripMenuItem_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip1.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormLimitSetting));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 映射配置ToolStripMenuItem2_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip2.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormVariableMapping));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 上下限设置ToolStripMenuItem1_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip2.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormLimitSetting));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 上下限设置ToolStripMenuItem2_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip3.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormLimitSetting));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 映射配置ToolStripMenuItem3_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip3.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormVariableMapping));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void 上下限设置ToolStripMenuItem3_Click(object sender, EventArgs e)
+    {
+        var code = $"{contextMenuStrip4.SourceControl.Tag}";
+        var variableInfoBll = new VariableInfoBll();
+        var variableInfo = variableInfoBll.Get(code);
+        var form = WindowManager.Show(nameof(FormLimitSetting));
+        form.SetParameter("variable", variableInfo);
+    }
+
+    private void uiSwitch1_ValueChanged(object sender, bool value)
+    {
+
+        Task.Run(() =>
         {
-            button1.Text = "关闭";
-            button1.Type = TTypeMini.Error;
-        }
-        button1.Loading = false;
+            CombinedContext.Subscribe2();
+
+        });
+        AbstractSwitch.IsAuto = value;
     }
 }

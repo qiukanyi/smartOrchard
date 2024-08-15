@@ -63,9 +63,9 @@ public class EnvironmentInfo2(Label EnviromentHumTB, Label CO2_concentrationTb, 
     public void Subscribed()
     {
         _EnviromentHumTB.Subscribed();
-        CO2_concentrationTb.Subscribed();
-        EnviromentlightTb.Subscribed();
-        EnviromentTemTB.Subscribed();
+        _CO2_concentrationTb.Subscribed();
+        _EnviromentlightTb.Subscribed();
+        _EnviromentTemTB.Subscribed();
 
 
     }

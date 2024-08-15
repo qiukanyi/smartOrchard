@@ -92,16 +92,12 @@
             this.pictureBox14 = new System.Windows.Forms.PictureBox();
             this.ucConduit16 = new HZH_Controls.Controls.UCConduit();
             this.ucConduit21 = new HZH_Controls.Controls.UCConduit();
-            this.button1 = new AntdUI.Button();
-            this.button2 = new AntdUI.Button();
-            this.button3 = new AntdUI.Button();
-            this.button4 = new AntdUI.Button();
-            this.button5 = new AntdUI.Button();
-            this.button6 = new AntdUI.Button();
             this.Count1 = new AntdUI.Label();
             this.Count2 = new AntdUI.Label();
             this.Count3 = new AntdUI.Label();
             this.uiSwitch1 = new Sunny.UI.UISwitch();
+            this.ucConduit24 = new HZH_Controls.Controls.UCConduit();
+            this.label10 = new System.Windows.Forms.Label();
             this.contextMenuStrip1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox7)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
@@ -127,7 +123,7 @@
             // 
             // ucConduit12
             // 
-            this.ucConduit12.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit12.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit12.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Left_None;
             this.ucConduit12.ConduitWidth = 50;
             this.ucConduit12.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -137,10 +133,11 @@
             this.ucConduit12.Name = "ucConduit12";
             this.ucConduit12.Size = new System.Drawing.Size(12, 60);
             this.ucConduit12.TabIndex = 60;
+            this.ucConduit12.Load += new System.EventHandler(this.ucConduit12_Load);
             // 
             // ucConduit20
             // 
-            this.ucConduit20.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit20.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit20.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_None_Right;
             this.ucConduit20.ConduitWidth = 50;
             this.ucConduit20.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -153,7 +150,7 @@
             // 
             // ucConduit1
             // 
-            this.ucConduit1.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit1.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(192)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit1.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Left_Right;
             this.ucConduit1.ConduitWidth = 50;
             this.ucConduit1.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -166,7 +163,7 @@
             // 
             // ucConduit15
             // 
-            this.ucConduit15.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit15.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit15.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_None_Right;
             this.ucConduit15.ConduitWidth = 50;
             this.ucConduit15.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -179,7 +176,7 @@
             // 
             // ucConduit10
             // 
-            this.ucConduit10.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit10.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit10.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Right_Right;
             this.ucConduit10.ConduitWidth = 50;
             this.ucConduit10.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -192,7 +189,7 @@
             // 
             // ucConduit7
             // 
-            this.ucConduit7.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit7.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit7.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Left_Left;
             this.ucConduit7.ConduitWidth = 50;
             this.ucConduit7.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -205,7 +202,7 @@
             // 
             // ucConduit6
             // 
-            this.ucConduit6.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit6.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit6.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_None_None;
             this.ucConduit6.ConduitWidth = 50;
             this.ucConduit6.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -218,7 +215,7 @@
             // 
             // ucConduit5
             // 
-            this.ucConduit5.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit5.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit5.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_None_None;
             this.ucConduit5.ConduitWidth = 50;
             this.ucConduit5.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -231,7 +228,7 @@
             // 
             // ucConduit19
             // 
-            this.ucConduit19.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit19.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit19.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit19.ConduitWidth = 50;
             this.ucConduit19.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -244,7 +241,7 @@
             // 
             // ucConduit8
             // 
-            this.ucConduit8.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit8.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit8.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit8.ConduitWidth = 50;
             this.ucConduit8.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -257,7 +254,7 @@
             // 
             // ucConduit22
             // 
-            this.ucConduit22.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit22.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit22.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit22.ConduitWidth = 50;
             this.ucConduit22.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -270,7 +267,7 @@
             // 
             // ucConduit23
             // 
-            this.ucConduit23.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit23.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit23.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit23.ConduitWidth = 50;
             this.ucConduit23.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -283,7 +280,7 @@
             // 
             // ucConduit4
             // 
-            this.ucConduit4.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit4.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit4.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit4.ConduitWidth = 50;
             this.ucConduit4.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -296,7 +293,7 @@
             // 
             // ucConduit3
             // 
-            this.ucConduit3.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit3.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit3.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit3.ConduitWidth = 50;
             this.ucConduit3.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -309,7 +306,7 @@
             // 
             // ucConduit18
             // 
-            this.ucConduit18.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit18.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit18.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit18.ConduitWidth = 50;
             this.ucConduit18.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -322,7 +319,7 @@
             // 
             // ucConduit14
             // 
-            this.ucConduit14.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit14.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit14.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit14.ConduitWidth = 50;
             this.ucConduit14.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -332,10 +329,11 @@
             this.ucConduit14.Name = "ucConduit14";
             this.ucConduit14.Size = new System.Drawing.Size(27, 12);
             this.ucConduit14.TabIndex = 53;
+            this.ucConduit14.Load += new System.EventHandler(this.ucConduit14_Load);
             // 
             // ucConduit11
             // 
-            this.ucConduit11.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit11.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit11.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit11.ConduitWidth = 50;
             this.ucConduit11.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -348,7 +346,7 @@
             // 
             // ucConduit17
             // 
-            this.ucConduit17.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit17.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit17.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit17.ConduitWidth = 50;
             this.ucConduit17.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -361,7 +359,7 @@
             // 
             // ucConduit13
             // 
-            this.ucConduit13.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit13.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit13.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit13.ConduitWidth = 50;
             this.ucConduit13.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -371,10 +369,11 @@
             this.ucConduit13.Name = "ucConduit13";
             this.ucConduit13.Size = new System.Drawing.Size(27, 12);
             this.ucConduit13.TabIndex = 56;
+            this.ucConduit13.Load += new System.EventHandler(this.ucConduit13_Load);
             // 
             // ucConduit9
             // 
-            this.ucConduit9.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit9.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit9.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit9.ConduitWidth = 50;
             this.ucConduit9.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -387,7 +386,7 @@
             // 
             // ucConduit2
             // 
-            this.ucConduit2.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit2.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit2.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
             this.ucConduit2.ConduitWidth = 50;
             this.ucConduit2.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -416,7 +415,7 @@
             // 
             // label16
             // 
-            this.label16.Location = new System.Drawing.Point(1201, 695);
+            this.label16.Location = new System.Drawing.Point(1455, 346);
             this.label16.Name = "label16";
             this.label16.Size = new System.Drawing.Size(34, 151);
             this.label16.TabIndex = 36;
@@ -424,7 +423,7 @@
             // 
             // label7
             // 
-            this.label7.Location = new System.Drawing.Point(729, 697);
+            this.label7.Location = new System.Drawing.Point(1084, 414);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(34, 151);
             this.label7.TabIndex = 35;
@@ -432,7 +431,7 @@
             // 
             // label17
             // 
-            this.label17.Location = new System.Drawing.Point(248, 698);
+            this.label17.Location = new System.Drawing.Point(584, 421);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(34, 151);
             this.label17.TabIndex = 34;
@@ -484,9 +483,9 @@
             // EnviromentlightTb
             // 
             this.EnviromentlightTb.ContextMenuStrip = this.contextMenuStrip1;
-            this.EnviromentlightTb.Location = new System.Drawing.Point(53, 265);
+            this.EnviromentlightTb.Location = new System.Drawing.Point(22, 265);
             this.EnviromentlightTb.Name = "EnviromentlightTb";
-            this.EnviromentlightTb.Size = new System.Drawing.Size(72, 33);
+            this.EnviromentlightTb.Size = new System.Drawing.Size(103, 33);
             this.EnviromentlightTb.Suffix = "Lux";
             this.EnviromentlightTb.TabIndex = 32;
             this.EnviromentlightTb.Tag = "QXZ_A_Gzqd";
@@ -497,7 +496,7 @@
             // SoilHumTb
             // 
             this.SoilHumTb.ContextMenuStrip = this.contextMenuStrip1;
-            this.SoilHumTb.Location = new System.Drawing.Point(121, 580);
+            this.SoilHumTb.Location = new System.Drawing.Point(96, 559);
             this.SoilHumTb.Name = "SoilHumTb";
             this.SoilHumTb.Size = new System.Drawing.Size(72, 33);
             this.SoilHumTb.Suffix = "%RH";
@@ -521,7 +520,7 @@
             // SoilTemTB
             // 
             this.SoilTemTB.ContextMenuStrip = this.contextMenuStrip1;
-            this.SoilTemTB.Location = new System.Drawing.Point(44, 580);
+            this.SoilTemTB.Location = new System.Drawing.Point(96, 520);
             this.SoilTemTB.Name = "SoilTemTB";
             this.SoilTemTB.Size = new System.Drawing.Size(72, 33);
             this.SoilTemTB.Suffix = "℃";
@@ -548,7 +547,7 @@
             // 
             // label9
             // 
-            this.label9.Location = new System.Drawing.Point(702, 124);
+            this.label9.Location = new System.Drawing.Point(729, 124);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(106, 33);
             this.label9.TabIndex = 26;
@@ -556,7 +555,7 @@
             // 
             // label8
             // 
-            this.label8.Location = new System.Drawing.Point(341, 483);
+            this.label8.Location = new System.Drawing.Point(343, 481);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(72, 33);
             this.label8.TabIndex = 25;
@@ -688,7 +687,7 @@
             // pictureBox12
             // 
             this.pictureBox12.Image = global::smartOrchard_view.Properties.Resources.气象站;
-            this.pictureBox12.Location = new System.Drawing.Point(-6, 105);
+            this.pictureBox12.Location = new System.Drawing.Point(0, 105);
             this.pictureBox12.Name = "pictureBox12";
             this.pictureBox12.Size = new System.Drawing.Size(193, 616);
             this.pictureBox12.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -699,7 +698,7 @@
             // 
             this.pictureBox20.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox20.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox20.Location = new System.Drawing.Point(1148, 739);
+            this.pictureBox20.Location = new System.Drawing.Point(1377, 385);
             this.pictureBox20.Name = "pictureBox20";
             this.pictureBox20.Size = new System.Drawing.Size(69, 92);
             this.pictureBox20.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -711,7 +710,7 @@
             // 
             this.pictureBox16.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox16.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox16.Location = new System.Drawing.Point(672, 741);
+            this.pictureBox16.Location = new System.Drawing.Point(1027, 458);
             this.pictureBox16.Name = "pictureBox16";
             this.pictureBox16.Size = new System.Drawing.Size(69, 92);
             this.pictureBox16.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -723,7 +722,7 @@
             // 
             this.pictureBox19.ContextMenuStrip = this.contextMenuStrip1;
             this.pictureBox19.Image = global::smartOrchard_view.Properties.Resources.虫情测报灯;
-            this.pictureBox19.Location = new System.Drawing.Point(193, 742);
+            this.pictureBox19.Location = new System.Drawing.Point(529, 465);
             this.pictureBox19.Name = "pictureBox19";
             this.pictureBox19.Size = new System.Drawing.Size(69, 92);
             this.pictureBox19.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -803,7 +802,7 @@
             // 
             // ucConduit16
             // 
-            this.ucConduit16.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit16.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit16.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Left_None;
             this.ucConduit16.ConduitWidth = 50;
             this.ucConduit16.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -813,10 +812,11 @@
             this.ucConduit16.Name = "ucConduit16";
             this.ucConduit16.Size = new System.Drawing.Size(12, 53);
             this.ucConduit16.TabIndex = 60;
+            this.ucConduit16.Load += new System.EventHandler(this.ucConduit16_Load);
             // 
             // ucConduit21
             // 
-            this.ucConduit21.ConduitColor = System.Drawing.Color.Lime;
+            this.ucConduit21.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
             this.ucConduit21.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Vertical_Left_None;
             this.ucConduit21.ConduitWidth = 50;
             this.ucConduit21.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
@@ -827,64 +827,10 @@
             this.ucConduit21.Size = new System.Drawing.Size(12, 53);
             this.ucConduit21.TabIndex = 60;
             // 
-            // button1
-            // 
-            this.button1.Location = new System.Drawing.Point(672, 704);
-            this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(56, 40);
-            this.button1.TabIndex = 61;
-            this.button1.Text = "开启";
-            this.button1.Type = AntdUI.TTypeMini.Success;
-            // 
-            // button2
-            // 
-            this.button2.Location = new System.Drawing.Point(193, 704);
-            this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(56, 40);
-            this.button2.TabIndex = 61;
-            this.button2.Text = "开启";
-            this.button2.Type = AntdUI.TTypeMini.Success;
-            // 
-            // button3
-            // 
-            this.button3.Location = new System.Drawing.Point(1148, 704);
-            this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(56, 40);
-            this.button3.TabIndex = 61;
-            this.button3.Text = "开启";
-            this.button3.Type = AntdUI.TTypeMini.Success;
-            // 
-            // button4
-            // 
-            this.button4.Location = new System.Drawing.Point(634, 193);
-            this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(56, 40);
-            this.button4.TabIndex = 61;
-            this.button4.Text = "开启";
-            this.button4.Type = AntdUI.TTypeMini.Success;
-            // 
-            // button5
-            // 
-            this.button5.Location = new System.Drawing.Point(781, 245);
-            this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(56, 40);
-            this.button5.TabIndex = 61;
-            this.button5.Text = "开启";
-            this.button5.Type = AntdUI.TTypeMini.Success;
-            // 
-            // button6
-            // 
-            this.button6.Location = new System.Drawing.Point(949, 1);
-            this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(56, 40);
-            this.button6.TabIndex = 61;
-            this.button6.Text = "开启";
-            this.button6.Type = AntdUI.TTypeMini.Success;
-            // 
             // Count1
             // 
             this.Count1.ContextMenuStrip = this.contextMenuStrip1;
-            this.Count1.Location = new System.Drawing.Point(288, 711);
+            this.Count1.Location = new System.Drawing.Point(624, 434);
             this.Count1.Name = "Count1";
             this.Count1.Size = new System.Drawing.Size(72, 33);
             this.Count1.Suffix = "只";
@@ -896,7 +842,7 @@
             // Count2
             // 
             this.Count2.ContextMenuStrip = this.contextMenuStrip1;
-            this.Count2.Location = new System.Drawing.Point(763, 711);
+            this.Count2.Location = new System.Drawing.Point(1118, 428);
             this.Count2.Name = "Count2";
             this.Count2.Size = new System.Drawing.Size(72, 33);
             this.Count2.Suffix = "只";
@@ -908,7 +854,7 @@
             // Count3
             // 
             this.Count3.ContextMenuStrip = this.contextMenuStrip1;
-            this.Count3.Location = new System.Drawing.Point(1241, 711);
+            this.Count3.Location = new System.Drawing.Point(1377, 346);
             this.Count3.Name = "Count3";
             this.Count3.Size = new System.Drawing.Size(72, 33);
             this.Count3.Suffix = "只";
@@ -931,17 +877,34 @@
             this.uiSwitch1.Text = "uiSwitch1";
             this.uiSwitch1.ValueChanged += new Sunny.UI.UISwitch.OnValueChanged(this.uiSwitch1_ValueChanged);
             // 
+            // ucConduit24
+            // 
+            this.ucConduit24.ConduitColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(255)))), ((int)(((byte)(255)))));
+            this.ucConduit24.ConduitStyle = HZH_Controls.Controls.ConduitStyle.Horizontal_None_None;
+            this.ucConduit24.ConduitWidth = 50;
+            this.ucConduit24.LiquidColor = System.Drawing.Color.FromArgb(((int)(((byte)(3)))), ((int)(((byte)(169)))), ((int)(((byte)(243)))));
+            this.ucConduit24.LiquidDirection = HZH_Controls.Controls.LiquidDirection.Forward;
+            this.ucConduit24.LiquidSpeed = 100;
+            this.ucConduit24.Location = new System.Drawing.Point(1323, 317);
+            this.ucConduit24.Name = "ucConduit24";
+            this.ucConduit24.Size = new System.Drawing.Size(232, 12);
+            this.ucConduit24.TabIndex = 51;
+            // 
+            // label10
+            // 
+            this.label10.AutoSize = true;
+            this.label10.Location = new System.Drawing.Point(1475, 281);
+            this.label10.Name = "label10";
+            this.label10.Size = new System.Drawing.Size(69, 20);
+            this.label10.TabIndex = 63;
+            this.label10.Text = "接大棚";
+            // 
             // FormCombined
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1556, 902);
+            this.ClientSize = new System.Drawing.Size(1556, 726);
+            this.Controls.Add(this.label10);
             this.Controls.Add(this.uiSwitch1);
-            this.Controls.Add(this.button3);
-            this.Controls.Add(this.button5);
-            this.Controls.Add(this.button6);
-            this.Controls.Add(this.button4);
-            this.Controls.Add(this.button2);
-            this.Controls.Add(this.button1);
             this.Controls.Add(this.ucConduit21);
             this.Controls.Add(this.ucConduit16);
             this.Controls.Add(this.ucConduit12);
@@ -956,6 +919,7 @@
             this.Controls.Add(this.ucConduit8);
             this.Controls.Add(this.ucConduit22);
             this.Controls.Add(this.ucConduit23);
+            this.Controls.Add(this.ucConduit24);
             this.Controls.Add(this.ucConduit4);
             this.Controls.Add(this.ucConduit3);
             this.Controls.Add(this.ucConduit18);
@@ -1032,6 +996,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox18)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox14)).EndInit();
             this.ResumeLayout(false);
+            this.PerformLayout();
 
         }
 
@@ -1097,12 +1062,6 @@
         private System.Windows.Forms.PictureBox pictureBox14;
         private HZH_Controls.Controls.UCConduit ucConduit16;
         private HZH_Controls.Controls.UCConduit ucConduit21;
-        private AntdUI.Button button1;
-        private AntdUI.Button button2;
-        private AntdUI.Button button3;
-        private AntdUI.Button button4;
-        private AntdUI.Button button5;
-        private AntdUI.Button button6;
         private AntdUI.Label label14;
         private AntdUI.Label label19;
         private AntdUI.Label label21;
@@ -1113,5 +1072,7 @@
         private AntdUI.Label Count3;
         private System.Windows.Forms.ToolStripMenuItem 映射配置ToolStripMenuItem;
         private Sunny.UI.UISwitch uiSwitch1;
+        private HZH_Controls.Controls.UCConduit ucConduit24;
+        private System.Windows.Forms.Label label10;
     }
 }

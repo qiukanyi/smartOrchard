@@ -42,12 +42,12 @@
             // 
             // selectMultiple1
             // 
-            this.selectMultiple1.Location = new System.Drawing.Point(862, 266);
+            this.selectMultiple1.Location = new System.Drawing.Point(863, 267);
             this.selectMultiple1.Margin = new System.Windows.Forms.Padding(4);
             this.selectMultiple1.Name = "selectMultiple1";
             this.selectMultiple1.PrefixText = "摄像头：";
             this.selectMultiple1.SelectedValue = new object[0];
-            this.selectMultiple1.Size = new System.Drawing.Size(280, 75);
+            this.selectMultiple1.Size = new System.Drawing.Size(335, 75);
             this.selectMultiple1.TabIndex = 0;
             // 
             // button1
@@ -55,7 +55,7 @@
             this.button1.Font = new System.Drawing.Font("宋体", 24F);
             this.button1.ImageSize = new System.Drawing.Size(20, 0);
             this.button1.ImageSvg = resources.GetString("button1.ImageSvg");
-            this.button1.Location = new System.Drawing.Point(1150, 266);
+            this.button1.Location = new System.Drawing.Point(1206, 267);
             this.button1.Margin = new System.Windows.Forms.Padding(4);
             this.button1.Name = "button1";
             this.button1.Shape = AntdUI.TShape.Circle;
@@ -66,7 +66,7 @@
             // 
             // button3
             // 
-            this.button3.Location = new System.Drawing.Point(913, 424);
+            this.button3.Location = new System.Drawing.Point(914, 425);
             this.button3.Margin = new System.Windows.Forms.Padding(4);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(326, 65);
@@ -77,10 +77,10 @@
             // 
             // pictureBox1
             // 
-            this.pictureBox1.Location = new System.Drawing.Point(228, 174);
+            this.pictureBox1.Location = new System.Drawing.Point(230, 147);
             this.pictureBox1.Margin = new System.Windows.Forms.Padding(4);
             this.pictureBox1.Name = "pictureBox1";
-            this.pictureBox1.Size = new System.Drawing.Size(595, 614);
+            this.pictureBox1.Size = new System.Drawing.Size(595, 599);
             this.pictureBox1.SizeMode = System.Windows.Forms.PictureBoxSizeMode.StretchImage;
             this.pictureBox1.TabIndex = 4;
             this.pictureBox1.TabStop = false;
@@ -91,7 +91,7 @@
             // 
             // button2
             // 
-            this.button2.Location = new System.Drawing.Point(913, 553);
+            this.button2.Location = new System.Drawing.Point(914, 554);
             this.button2.Margin = new System.Windows.Forms.Padding(4);
             this.button2.Name = "button2";
             this.button2.Size = new System.Drawing.Size(326, 69);

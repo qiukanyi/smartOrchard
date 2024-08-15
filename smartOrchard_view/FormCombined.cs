@@ -56,7 +56,9 @@ namespace smartOrchard_view
             CombinedContext.InitValve(
                 new Valve(1,valve1,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
-                new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭)
+                new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭),
+                new Valve(4, valve_Sff, Resources.阀门打开, Resources.阀门关闭)
+
                 );
             //初始化环境信息
             CombinedContext.InitEnvironment(new EnvironmentInfo(EnviromentTemTB,EnviromentlightTb,EnviromentHumTB,SoilHumTb,SoilTemTB));
@@ -90,6 +92,26 @@ namespace smartOrchard_view
         }
 
         private void valve1_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ucConduit12_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ucConduit13_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ucConduit14_Load(object sender, EventArgs e)
+        {
+
+        }
+
+        private void ucConduit16_Load(object sender, EventArgs e)
         {
 
         }
