@@ -57,7 +57,7 @@ namespace smartOrchard_view
                 new Valve(1,valve1,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(2,valve2,Resources.阀门打开,Resources.阀门关闭),
                 new Valve(3,valve3,Resources.阀门打开,Resources.阀门关闭),
-                new Valve(4, valve_Sff, Resources.阀门打开, Resources.阀门关闭)
+                new Valve(4,valve_Sff, Resources.阀门打开, Resources.阀门关闭)
 
                 );
             //初始化环境信息

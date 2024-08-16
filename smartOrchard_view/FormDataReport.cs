@@ -53,7 +53,14 @@ namespace smartOrchard_view
             var dataReports = datareportbll.FindAll();
             foreach (var dataReport in dataReports)
             {
-                dataReport.Profit = dataReport.Revenue - dataReport.Cost;
+                if(dataReport.Revenue == 0)
+                {
+                    dataReport.Profit = 0;
+                }
+                else
+                {
+                    dataReport.Profit = dataReport.Revenue - dataReport.Cost;
+                }
 
                 var listViewItem = new ListViewItem(new string[]
                  {
@@ -154,8 +161,12 @@ namespace smartOrchard_view
                     // 在映射字典中查找中文标签
                     if (propertyToChineseLabelMap.TryGetValue(label, out string chineseLabel))
                     {
-                        // 使用中文标签添加数据点
-                        series.Points.AddXY(chineseLabel, value);
+                        if(entry.Value != 0)
+                        {
+                            // 使用中文标签添加数据点
+                            series.Points.AddXY(chineseLabel, value);
+                        }
+                        
                     }
                     else
                     {

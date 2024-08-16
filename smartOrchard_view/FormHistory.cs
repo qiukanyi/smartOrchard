@@ -84,9 +84,9 @@ namespace smartOrchard_view
                 //设置系列的图表类型为折线图。
                 series.ChartType = SeriesChartType.Line;
 
-                var DATE_FROMAT = "yyyy-MM-dd HH:mm:ss";
+                var DATE_FORMAT = "yyyy-MM-dd HH:mm:ss";
                 // 使用Sort方法对历史数据列表按照时间升序排序
-                kv.Value.Sort((x, y) => DateTime.Compare(x.Time.ToDateTime(DATE_FROMAT), y.Time.ToDateTime(DATE_FROMAT)));
+                kv.Value.Sort((x, y) => DateTime.Compare(x.Time.ToDateTime(DATE_FORMAT), y.Time.ToDateTime(DATE_FORMAT)));
                 //遍历排序后的历史数据列表，将每个数据点添加到系列中
                 foreach (var variableHistory in kv.Value)
                 {

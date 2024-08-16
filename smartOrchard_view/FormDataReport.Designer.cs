@@ -28,9 +28,9 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea2 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
-            System.Windows.Forms.DataVisualization.Charting.Legend legend2 = new System.Windows.Forms.DataVisualization.Charting.Legend();
-            System.Windows.Forms.DataVisualization.Charting.Series series2 = new System.Windows.Forms.DataVisualization.Charting.Series();
+            System.Windows.Forms.DataVisualization.Charting.ChartArea chartArea6 = new System.Windows.Forms.DataVisualization.Charting.ChartArea();
+            System.Windows.Forms.DataVisualization.Charting.Legend legend6 = new System.Windows.Forms.DataVisualization.Charting.Legend();
+            System.Windows.Forms.DataVisualization.Charting.Series series6 = new System.Windows.Forms.DataVisualization.Charting.Series();
             this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.timeValue = new System.Windows.Forms.DateTimePicker();
             this.idTb = new AntdUI.Input();
@@ -95,7 +95,7 @@
             // 
             this.fertilizerTb.Location = new System.Drawing.Point(27, 133);
             this.fertilizerTb.Name = "fertilizerTb";
-            this.fertilizerTb.PrefixText = "肥料用量：";
+            this.fertilizerTb.PrefixText = "肥料支出：";
             this.fertilizerTb.Size = new System.Drawing.Size(291, 50);
             this.fertilizerTb.TabIndex = 1;
             // 
@@ -113,7 +113,7 @@
             // 
             this.pesticideTb.Location = new System.Drawing.Point(324, 194);
             this.pesticideTb.Name = "pesticideTb";
-            this.pesticideTb.PrefixText = "农药用量：";
+            this.pesticideTb.PrefixText = "农药支出：";
             this.pesticideTb.Size = new System.Drawing.Size(291, 50);
             this.pesticideTb.TabIndex = 1;
             // 
@@ -121,7 +121,7 @@
             // 
             this.waterTb.Location = new System.Drawing.Point(27, 194);
             this.waterTb.Name = "waterTb";
-            this.waterTb.PrefixText = "用水量：";
+            this.waterTb.PrefixText = "水费支出：";
             this.waterTb.Size = new System.Drawing.Size(291, 50);
             this.waterTb.TabIndex = 1;
             // 
@@ -129,7 +129,7 @@
             // 
             this.electricityTb.Location = new System.Drawing.Point(324, 133);
             this.electricityTb.Name = "electricityTb";
-            this.electricityTb.PrefixText = "耗电量：";
+            this.electricityTb.PrefixText = "电费支出：";
             this.electricityTb.Size = new System.Drawing.Size(291, 50);
             this.electricityTb.TabIndex = 1;
             // 
@@ -153,17 +153,17 @@
             // 
             this.chart1.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left)));
-            chartArea2.Name = "ChartArea1";
-            this.chart1.ChartAreas.Add(chartArea2);
-            legend2.Name = "Legend1";
-            this.chart1.Legends.Add(legend2);
+            chartArea6.Name = "ChartArea1";
+            this.chart1.ChartAreas.Add(chartArea6);
+            legend6.Name = "Legend1";
+            this.chart1.Legends.Add(legend6);
             this.chart1.Location = new System.Drawing.Point(35, 329);
             this.chart1.Name = "chart1";
-            series2.ChartArea = "ChartArea1";
-            series2.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
-            series2.Legend = "Legend1";
-            series2.Name = "Series1";
-            this.chart1.Series.Add(series2);
+            series6.ChartArea = "ChartArea1";
+            series6.ChartType = System.Windows.Forms.DataVisualization.Charting.SeriesChartType.Pie;
+            series6.Legend = "Legend1";
+            series6.Name = "Series1";
+            this.chart1.Series.Add(series6);
             this.chart1.Size = new System.Drawing.Size(478, 345);
             this.chart1.TabIndex = 7;
             this.chart1.Text = "chart1";
@@ -183,12 +183,12 @@
             this.columnHeader10,
             this.columnHeader11,
             this.columnHeader12});
-            this.listView1.Font = new System.Drawing.Font("宋体", 20F);
+            this.listView1.Font = new System.Drawing.Font("宋体", 16F);
             this.listView1.FullRowSelect = true;
             this.listView1.HideSelection = false;
             this.listView1.Location = new System.Drawing.Point(12, 12);
             this.listView1.Name = "listView1";
-            this.listView1.Size = new System.Drawing.Size(1299, 256);
+            this.listView1.Size = new System.Drawing.Size(1453, 256);
             this.listView1.TabIndex = 9;
             this.listView1.UseCompatibleStateImageBehavior = false;
             this.listView1.View = System.Windows.Forms.View.Details;
@@ -197,7 +197,7 @@
             // columnHeader1
             // 
             this.columnHeader1.Text = "编号";
-            this.columnHeader1.Width = 120;
+            this.columnHeader1.Width = 100;
             // 
             // columnHeader2
             // 
@@ -206,43 +206,43 @@
             // 
             // columnHeader3
             // 
-            this.columnHeader3.Text = "用肥量";
-            this.columnHeader3.Width = 120;
+            this.columnHeader3.Text = "肥料（万）";
+            this.columnHeader3.Width = 150;
             // 
             // columnHeader4
             // 
-            this.columnHeader4.Text = "耗电量";
-            this.columnHeader4.Width = 120;
+            this.columnHeader4.Text = "电费（万）";
+            this.columnHeader4.Width = 150;
             // 
             // columnHeader5
             // 
-            this.columnHeader5.Text = "用水量";
-            this.columnHeader5.Width = 120;
+            this.columnHeader5.Text = "水费（万）";
+            this.columnHeader5.Width = 150;
             // 
             // columnHeader9
             // 
-            this.columnHeader9.Text = "农药用量";
+            this.columnHeader9.Text = "农药（万）";
             this.columnHeader9.Width = 150;
             // 
             // columnHeader10
             // 
-            this.columnHeader10.Text = "成本";
-            this.columnHeader10.Width = 120;
+            this.columnHeader10.Text = "成本（万）";
+            this.columnHeader10.Width = 150;
             // 
             // columnHeader11
             // 
-            this.columnHeader11.Text = "营收";
-            this.columnHeader11.Width = 120;
+            this.columnHeader11.Text = "营收（万）";
+            this.columnHeader11.Width = 150;
             // 
             // columnHeader12
             // 
-            this.columnHeader12.Text = "利润";
-            this.columnHeader12.Width = 120;
+            this.columnHeader12.Text = "利润（万）";
+            this.columnHeader12.Width = 150;
             // 
             // FormDataReport
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
-            this.ClientSize = new System.Drawing.Size(1332, 694);
+            this.ClientSize = new System.Drawing.Size(1486, 694);
             this.Controls.Add(this.listView1);
             this.Controls.Add(this.groupBox1);
             this.Controls.Add(this.chart1);
