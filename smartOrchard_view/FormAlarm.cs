@@ -65,7 +65,7 @@ namespace smartOrchard_view
         private void FormAlarm_Initialize(object sender, EventArgs e)
         {
             var alarmHistories = _bll.GetAlarmHistory();
-            alarmHistories.Reverse();
+            alarmHistories.Reverse();//倒序
             foreach (var alarmHistory in alarmHistories)
             {
                 AddAlarm(alarmHistory);

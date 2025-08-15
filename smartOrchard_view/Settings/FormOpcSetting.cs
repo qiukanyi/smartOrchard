@@ -20,16 +20,25 @@ namespace smartOrchard_view.Settings
         {
             InitializeComponent();
         }
+        /// <summary>
+        /// ip地址
+        /// </summary>
         public string Host
         {
             get => input1.Text;
             set => input1.Text = value;
         }
+       /// <summary>
+       /// 服务列表
+       /// </summary>
         public string ProgId
         {
             get => $"{progIdSelect.SelectedValue}";
             set => progIdSelect.SelectedValue = value;
         }
+        /// <summary>
+        /// 获取标签
+        /// </summary>
         public string[] Tags
         {
             get => Properties.Settings.Default.OPC_TAGS?.Split(",") ?? [];
@@ -39,11 +48,15 @@ namespace smartOrchard_view.Settings
                 Properties.Settings.Default.Save();
             }
         }
+        /// <summary>
+        /// 刷新ProgId列表
         private void button1_Click(object sender, EventArgs e)
         {
             RefreshProgIds();
         }
 
+        /// <summary>
+        /// 刷新服务器列表
         private void RefreshProgIds()
         {
             Task.Run(() =>
@@ -65,24 +78,33 @@ namespace smartOrchard_view.Settings
 
         private void FormOpcSetting_Load(object sender, EventArgs e)
         {
-            var tags = Properties.Settings.Default.OPC_TAGS?.Split(",") ?? new string[0];
+            // 初始化标签
+            var tags = Properties.Settings.Default.OPC_TAGS?.Split(",") ?? new string[0];//加载了所有的标签
+            // 初始化树
             tree1.CheckedChanged += (o, item, value) =>
             {
                 var treeItems = tree1.GetCheckeds();
                 treeItems.Add(item);
                 Tags = treeItems.Select(x => ((PropertyItem)x.Tag)?.ItemName).ToArray();
             };
+          // 检查OPC_HOST是否不为空或仅包含空白字符
+          // 如果OPC_HOST存在，则调用RefreshProgIds方法来刷新程序标识
             if (!string.IsNullOrWhiteSpace(Properties.Settings.Default.OPC_HOST))
             {
                 RefreshProgIds();
             }
         }
-
+        //连接
         private void button2_Click(object sender, EventArgs e)
         {
             if(tree1.Items.Count==0) OpcHelper.Connected(Host, ProgId);
         }
 
+        /// <summary>
+        /// 初始化，不过没用
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void FormOpcSetting_Initialize(object sender, EventArgs e)
         {
             OpcHelper.OnConnectedChange += connected =>
@@ -104,10 +126,14 @@ namespace smartOrchard_view.Settings
                 }
             };
         }
-
+        /// <summary>
+        /// 创建树节点
+        /// </summary>
+        /// <param name="item"></param>
+        /// <returns></returns>
         private TreeItem CreateTreeItem(PropertyItem item)
         {
-            if (item.Name.StartsWith("_")) return null;
+            if (item.Name.StartsWith("_")) return null;//去掉开头为下划线的标签，因为默认的标签是自动生成的，有_的，要排除
             var treeItem = new TreeItem(item.Name)
             {
                 Tag = item,
@@ -122,7 +148,8 @@ namespace smartOrchard_view.Settings
             }
             return treeItem;
         }
-
+        
+       //点击节点，会在一旁显示具体信息
         private void tree1_SelectChanged(object sender, MouseEventArgs args, TreeItem item, Rectangle rect)
         {
             if (item?.Tag is PropertyItem { IsLeaf: true } propertyItem)

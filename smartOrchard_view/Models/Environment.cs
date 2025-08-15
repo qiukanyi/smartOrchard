@@ -6,6 +6,15 @@ using System.Text;
 using System.Threading.Tasks;
 
 namespace smartOrchard_view.Models;
+
+/// <summary>
+/// 专门封装的环境信息类
+/// </summary>
+/// <param name="EnviromentHumTB"></param>
+/// <param name="EnviromentlightTb"></param>
+/// <param name="EnviromentTemTB"></param>
+/// <param name="SoilHumTb"></param>
+/// <param name="SoilTemTB"></param>
 public class EnvironmentInfo(Label EnviromentHumTB,Label EnviromentlightTb,Label EnviromentTemTB,Label SoilHumTb,Label SoilTemTB)
 {
     private Label _EnviromentHumTB=EnviromentHumTB;

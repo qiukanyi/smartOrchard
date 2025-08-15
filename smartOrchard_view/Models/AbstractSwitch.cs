@@ -48,12 +48,13 @@ public abstract class AbstractSwitch
     }
 
 
+    //开关
     public bool IsOn
     {
         get => _pictureBox.Image== _OffImage;
         set
         {
-            if (!IsAuto)
+            if (!IsAuto)//判断是自动还是手动
             {
                 var variableTagsMappings = vtmb.Get($"{_pictureBox.Tag}");
                 var onTag = variableTagsMappings.FirstOrDefault(vtm=>vtm.TagType==TagType.ON);
@@ -70,7 +71,9 @@ public abstract class AbstractSwitch
 
         }
     }
-
+    /// <summary>
+    /// 更改状态
+    /// </summary>
     public void Subscribed()
     {
         var variableTagsMappings = vtmb.Get($"{_pictureBox.Tag}");
@@ -78,11 +81,10 @@ public abstract class AbstractSwitch
         var statusTag = variableTagsMappings.FirstOrDefault(vtm => vtm.TagType == TagType.STATUS);
         if (statusTag != null && OpcHelper.Properties.TryGetValue(statusTag.TagId ?? "", out var statusPropertyItem))
         {
-
             statusPropertyItem.OnValueChange += StatusPropertyItemOnOnValueChange;
         }
     }
-
+    //自动或手动的更改
     void StatusPropertyItemOnOnValueChange(TagValue ov, TagValue nv)
     {
         if (IsAuto)

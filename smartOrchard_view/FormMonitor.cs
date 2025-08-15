@@ -44,7 +44,8 @@ namespace smartOrchard_view
                             Width = flowPanel1.Width - 10
                         };
                         this.Invoke (() => 
-                        { cb.CheckedChanged += CbOnCheckedChanged; // 为 CheckBox 的 CheckedChanged 事件添加处理函数
+                        { 
+                            cb.CheckedChanged += CbOnCheckedChanged; // 为 CheckBox 的 CheckedChanged 事件添加处理函数
                             flowPanel1.Controls.Add(cb);// 将 CheckBox 添加到 flowPanel1 中
                         });
                        
@@ -52,13 +53,14 @@ namespace smartOrchard_view
                 }
             }
 
-            flowPanel1.Refresh();
+            flowPanel1.Refresh();//有新的控件要添加的话就会添加进来
 
-            chart1.ChartAreas[0].AxisX.LabelStyle.Format = "yyyy-MM-dd HH:mm:ss";
-           chart1.Series.Clear();
-           _series.Clear();
+            chart1.ChartAreas[0].AxisX.LabelStyle.Format = "yyyy-MM-dd HH:mm:ss";//设置x轴的标签格式
+           chart1.Series.Clear();//清空原数据
+           _series.Clear();//清空_series列表
         }
 
+        //
         private void OnValueChangedHandler(TagValue oldValue, TagValue newValue)
         {
             this.Invoke(() =>
@@ -67,12 +69,12 @@ namespace smartOrchard_view
                 if (_series.TryGetValue(itemName, out var series))
                 {
                     series.XValueType = ChartValueType.DateTime;
-                    series.Points.AddXY(newValue.Timestamp ?? DateTime.Now, newValue.Value);
-               }
+                    series.Points.AddXY(newValue.Timestamp ?? DateTime.Now, newValue.Value);//？？合并运算符，Timestamp是opcsharp自带的//设置数据点，newValue.Value为y轴的数据
+                }
             });
         }
 
-        private Dictionary<string, Series> _series = new();
+        private Dictionary<string, Series> _series = new();//Series是图表的对象
 
 
         void CbOnCheckedChanged(object o, EventArgs eventArgs)

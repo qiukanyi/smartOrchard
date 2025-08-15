@@ -4,6 +4,13 @@ using Label = AntdUI.Label;
 
 namespace smartOrchard_view.Models;
 
+/// <summary>
+/// 专门分装的大棚的环境信息类
+/// </summary>
+/// <param name="EnviromentHumTB"></param>
+/// <param name="CO2_concentrationTb"></param>
+/// <param name="EnviromentlightTb"></param>
+/// <param name="EnviromentTemTB"></param>
 public class EnvironmentInfo2(Label EnviromentHumTB, Label CO2_concentrationTb, Label EnviromentlightTb, Label EnviromentTemTB)
 {
     private Label _EnviromentHumTB = EnviromentHumTB;

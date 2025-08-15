@@ -68,24 +68,25 @@ namespace smartOrchard_view
                 new Lamp(2,Count2),
                 new Lamp(3,Count3)
                 );
-            Thread.Sleep(500);
+            Thread.Sleep(500);//防止切回此界面会导致线程冲突
+
             
         }
 
         private void 映射配置ToolStripMenuItem_Click(object sender, EventArgs e)
         {
-            var code = $"{contextMenuStrip1.SourceControl.Tag}";
+            var code = $"{contextMenuStrip1.SourceControl.Tag}";//获取当前选中控件的数据源
             var variableInfoBll = new VariableInfoBll();
-            var variableInfo = variableInfoBll.Get(code);
+            var variableInfo = variableInfoBll.Get(code);//业务层获取业务信息
             var form = WindowManager.Show(nameof(FormVariableMapping));
-            form.SetParameter("variable", variableInfo);
+            form.SetParameter("variable", variableInfo);//设置窗体参数
         }
 
         private void uiSwitch1_ValueChanged(object sender, bool value)
         {
             Task.Run(() =>
             {
-                CombinedContext.Subscribe();
+                CombinedContext.Subscribe();//订阅更改
                 
             });
             AbstractSwitch.IsAuto = value;

@@ -12,6 +12,7 @@ namespace smartOrchard_view
     /// </summary>
     public static  class WindowManager
     {
+        // 窗口工厂
         private static Dictionary<string, Func<Form>> _windowFactories = new Dictionary<string, Func<Form>>();
 
         private static Dictionary<string, Form> _windows = new Dictionary<string, Form>();

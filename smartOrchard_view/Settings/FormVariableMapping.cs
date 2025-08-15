@@ -67,6 +67,9 @@ namespace smartOrchard_view.Settings
         }
         #endregion
 
+        /// <summary>
+        /// 绑定数据
+        /// </summary>
         public FormVariableMapping()
         {
             InitializeComponent();
@@ -177,7 +180,7 @@ namespace smartOrchard_view.Settings
             var variableCode = Code;
             // 2. 准备映射关系
             var mappings = new List<VariableTagsMapping>();
-            if(Type == VariableType.REGISTER)
+            if(Type == VariableType.REGISTER)//如果类型为寄存器的话
             {
                 if(tagNameSelect.SelectedIndex > -1)
                 {

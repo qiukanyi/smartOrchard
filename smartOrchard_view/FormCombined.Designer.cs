@@ -454,7 +454,7 @@
             this.EnviromentHumTB.Suffix = "%RH";
             this.EnviromentHumTB.TabIndex = 39;
             this.EnviromentHumTB.Tag = "QXZ_A_Hum";
-            this.EnviromentHumTB.Text = "0";
+            this.EnviromentHumTB.Text = "50";
             this.EnviromentHumTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // contextMenuStrip1
@@ -489,7 +489,7 @@
             this.EnviromentlightTb.Suffix = "Lux";
             this.EnviromentlightTb.TabIndex = 32;
             this.EnviromentlightTb.Tag = "QXZ_A_Gzqd";
-            this.EnviromentlightTb.Text = "0";
+            this.EnviromentlightTb.Text = "10000";
             this.EnviromentlightTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.EnviromentlightTb.Click += new System.EventHandler(this.EnviromentlightTb_Click);
             // 
@@ -502,7 +502,7 @@
             this.SoilHumTb.Suffix = "%RH";
             this.SoilHumTb.TabIndex = 23;
             this.SoilHumTb.Tag = "QXZ_E_Hum";
-            this.SoilHumTb.Text = "0";
+            this.SoilHumTb.Text = "49";
             this.SoilHumTb.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // EnviromentTemTB
@@ -514,7 +514,7 @@
             this.EnviromentTemTB.Suffix = "℃";
             this.EnviromentTemTB.TabIndex = 30;
             this.EnviromentTemTB.Tag = "QXZ_A_Temp";
-            this.EnviromentTemTB.Text = "0";
+            this.EnviromentTemTB.Text = "15";
             this.EnviromentTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // SoilTemTB
@@ -526,7 +526,7 @@
             this.SoilTemTB.Suffix = "℃";
             this.SoilTemTB.TabIndex = 29;
             this.SoilTemTB.Tag = "QXZ_E_Temp";
-            this.SoilTemTB.Text = "0";
+            this.SoilTemTB.Text = "12";
             this.SoilTemTB.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // label5
@@ -836,7 +836,7 @@
             this.Count1.Suffix = "只";
             this.Count1.TabIndex = 29;
             this.Count1.Tag = "CQ1";
-            this.Count1.Text = "0";
+            this.Count1.Text = "3";
             this.Count1.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             // 
             // Count2
@@ -860,7 +860,7 @@
             this.Count3.Suffix = "只";
             this.Count3.TabIndex = 29;
             this.Count3.Tag = "CQ3";
-            this.Count3.Text = "0";
+            this.Count3.Text = "3";
             this.Count3.TextAlign = System.Drawing.ContentAlignment.MiddleRight;
             this.Count3.Click += new System.EventHandler(this.Count3_Click);
             // 

@@ -49,7 +49,7 @@ namespace smartOrchard_view
                 this.Close();
             }
         }
-
+        //定时器
         private void timer1_Tick(object sender, EventArgs e)
         {
             this.Invoke (() =>
